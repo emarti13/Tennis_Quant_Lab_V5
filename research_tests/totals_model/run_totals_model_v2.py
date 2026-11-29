@@ -110,8 +110,11 @@ def fit_sigmas(d: pd.DataFrame, levels: dict) -> dict:
         actual = float(((s["set1_score_a"] > s["set1_score_b"]) == (s["set2_score_a"] > s["set2_score_b"])).mean())
         car = []
         for sig in grid:
-            car.append(float(np.mean([ip.set_carryover(ip.solve_form(min(max(r.p_win, 0.02), 0.98), levels[f"{lv}|{r.surf}"], float(sig)))
-                                      for r in s.itertuples()])))
+            vals = []
+            for r in s.itertuples():
+                vals.append(ip.set_carryover(ip.solve_form(min(max(r.p_win, 0.02), 0.98), levels[f"{lv}|{r.surf}"], float(sig))))
+                _clear_caches()
+            car.append(float(np.mean(vals)))
         _clear_caches()
         sig = float(np.interp(actual, car, grid)) if car[0] <= actual <= car[-1] else float(grid[int(np.argmin(np.abs(np.array(car) - actual)))])
         out[lv] = {"sigma": round(sig, 4), "actual_carryover": round(actual, 4), "n_fit": int(len(s))}
