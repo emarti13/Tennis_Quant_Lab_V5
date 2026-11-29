@@ -25,7 +25,9 @@ market in the match-winner series and in the game-spread, total-games and set-wi
   nearest the best price on each side (YES bids and NO bids, "price:size;..."), and each side's total
   resting size. A row is written only when the book changed since the last row for that market.
 The match_suffix column (event ticker after the series, e.g. 26NOV06FRIALC) ties a spread, total or
-set market to its match-winner event.
+set market to its match-winner event. While an ATP or WTA match is in play, its spread, total-games and
+set-winner quotes are also recorded at every poll (10 s) in live_scores/props_live/YYYY-MM-DD.csv, to measure
+how long these thin markets take to follow the match-winner price.
 
 Output (append-only): market_history/kalshi/live_scores/YYYY-MM-DD.csv (UTC day), and
 market_history/kalshi/live_scores/state.json (milestones found, matches finished).
@@ -46,6 +48,9 @@ import requests
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE))
 from scripts.paper_trade_kalshi import Kalshi  # noqa: E402
+from scripts.alerts import InplayWatcher, WallWatcher  # noqa: E402
+
+INPLAY_ALERTS = InplayWatcher()                                   # live paper alerts (scripts/alerts.py)
 
 SERIES = ("KXATPMATCH", "KXATPCHALLENGERMATCH", "KXWTAMATCH", "KXWTACHALLENGERMATCH")
 OUT_DIR = BASE / "market_history" / "kalshi" / "live_scores"
@@ -170,6 +175,7 @@ def prematch_rows(series: str, markets: list[dict], state: dict, now: pd.Timesta
 
 def poll_once(api: Kalshi, state: dict, now: pd.Timestamp) -> dict:
     rows, failed, watched = [], 0, 0
+    live_suffixes: set[str] = set()                               # ATP / WTA matches in play: their thin markets are polled too
     last = state.get("last_prematch_utc")
     prematch_due = last is None or now - pd.Timestamp(last) >= pd.Timedelta(minutes=PREMATCH_EVERY_MIN)
     pre = []
@@ -211,6 +217,8 @@ def poll_once(api: Kalshi, state: dict, now: pd.Timestamp) -> dict:
                 continue
             e.pop("not_started_checked_utc", None)
             watched += 1
+            if series in ("KXATPMATCH", "KXWTAMATCH"):
+                live_suffixes.add(match_suffix(event))
             # re-read this match's quotes right after its score: the listing above can be tens of
             # seconds older, which made breaks look under-priced (docs/experiments/2026-11-03-inplay-breaks.md)
             fresh = []
@@ -225,11 +233,30 @@ def poll_once(api: Kalshi, state: dict, now: pd.Timestamp) -> dict:
     if rows:
         OUT_DIR.mkdir(parents=True, exist_ok=True)
         _append(OUT_DIR, f"{now:%Y-%m-%d}", pd.DataFrame(rows, columns=COLS))
+        try:
+            touched = INPLAY_ALERTS.add([r for r in rows if r["series"] in ("KXATPMATCH", "KXWTAMATCH", "KXATPCHALLENGERMATCH")])
+            INPLAY_ALERTS.check(api, touched, now)
+            INPLAY_ALERTS.forget_finished({ev for ev, e in state["events"].items() if e.get("finished")})
+        except Exception as exc:                                   # alerts never stop the logger
+            print(f"{now.isoformat()} alerts failed: {exc}", flush=True)
+    live_props = []
+    if live_suffixes:
+        # the spread, total-games and set-winner markets of matches in play, every poll (10 s), to measure how
+        # long they take to follow the match-winner price (the user's observation, 2026-11-25)
+        for es in EXTRA_SERIES:
+            try:
+                live_props += [prop_row(es, m, now) for m in api.open_markets(es) if match_suffix(m.get("event_ticker")) in live_suffixes]
+            except RuntimeError:
+                failed += 1
+    if live_props:
+        (OUT_DIR / "props_live").mkdir(parents=True, exist_ok=True)
+        _append(OUT_DIR / "props_live", f"{now:%Y-%m-%d}", pd.DataFrame(live_props, columns=PROP_COLS))
     if pre:
         (OUT_DIR / "prematch").mkdir(parents=True, exist_ok=True)
         _append(OUT_DIR / "prematch", f"{now:%Y-%m-%d}", pd.DataFrame(pre, columns=PRE_COLS))
         state["last_prematch_utc"] = now.isoformat()
-    return {"rows": len(rows), "live_matches": watched, "prematch_quotes": len(pre), "failures": failed, "api_calls": api.calls}
+    return {"rows": len(rows), "live_matches": watched, "prematch_quotes": len(pre), "live_prop_quotes": len(live_props),
+            "failures": failed, "api_calls": api.calls}
 
 
 def match_suffix(event_ticker: str) -> str:
@@ -293,16 +320,22 @@ def books_once(api: Kalshi, last_seen: dict, now: pd.Timestamp) -> dict:
     if books:
         (OUT_DIR / "orderbook").mkdir(parents=True, exist_ok=True)
         _append(OUT_DIR / "orderbook", day, pd.DataFrame(books, columns=BOOK_COLS))
-    return {"prop_quotes": len(props), "book_rows": len(books), "book_failures": failed}
+    return {"prop_quotes": len(props), "book_rows": len(books), "book_failures": failed, "rows": books}
 
 
 def books_loop(stop: threading.Event) -> None:
     api, last_seen = Kalshi(pause=API_PAUSE_S), {}
+    walls = WallWatcher()
     while not stop.is_set():
         started = time.time()
         now = pd.Timestamp.now(tz="UTC").floor("s")
         try:
-            print(f"{now.isoformat()} books {json.dumps(books_once(api, last_seen, now))}", flush=True)
+            info = books_once(api, last_seen, now)
+            try:
+                info["wall_alerts"] = walls.check(api, info.pop("rows", []), now)
+            except Exception as exc:                                   # alerts never stop the sweep
+                info["wall_alerts"] = f"failed: {exc}"
+            print(f"{now.isoformat()} books {json.dumps(info)}", flush=True)
         except Exception as exc:                               # keep going; the next sweep retries
             print(f"{now.isoformat()} books sweep failed: {exc}", flush=True)
         stop.wait(max(0.0, BOOK_EVERY_MIN * 60 - (time.time() - started)))

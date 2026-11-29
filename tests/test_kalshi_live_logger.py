@@ -143,7 +143,8 @@ def test_books_once_writes_props_and_only_changed_books(tmp_path, monkeypatch):
     monkeypatch.setattr(ll, "OUT_DIR", tmp_path)
     api, seen = FakeBooks(), {}
     a = ll.books_once(api, seen, pd.Timestamp("2026-11-06T12:00Z"))
-    assert a == {"prop_quotes": 1, "book_rows": 2, "book_failures": 0}
+    assert {k: a[k] for k in ("prop_quotes", "book_rows", "book_failures")} == {"prop_quotes": 1, "book_rows": 2, "book_failures": 0}
+    assert len(a["rows"]) == 2                                             # handed to the wall alerts
     b = ll.books_once(api, seen, pd.Timestamp("2026-11-06T12:05Z"))       # nothing changed: no new book rows
     assert b["book_rows"] == 0 and b["prop_quotes"] == 1
     props = pd.read_csv(tmp_path / "props" / "2026-11-06.csv")
@@ -151,3 +152,27 @@ def test_books_once_writes_props_and_only_changed_books(tmp_path, monkeypatch):
     assert props["match_suffix"].iloc[0] == "26NOV06FRIALC"
     books = pd.read_csv(tmp_path / "orderbook" / "2026-11-06.csv")
     assert len(books) == 2 and set(books["series"]) == {"KXATPMATCH", "KXATPGTOTAL"}
+
+
+def test_thin_markets_of_live_atp_wta_matches_are_logged_every_poll(tmp_path, monkeypatch):
+    monkeypatch.setattr(ll, "OUT_DIR", tmp_path)
+
+    class Api(FakeKalshi):
+        def open_markets(self, series):
+            if series == "KXATPMATCH":
+                return [{"ticker": "KXATPMATCH-26NOV30AAABBB-AAA", "event_ticker": "KXATPMATCH-26NOV30AAABBB",
+                         "custom_strike": {"tennis_competitor": "c-A"}, "yes_bid_dollars": "0.70", "yes_ask_dollars": "0.72"},
+                        {"ticker": "KXATPMATCH-26NOV30AAABBB-BBB", "event_ticker": "KXATPMATCH-26NOV30AAABBB",
+                         "custom_strike": {"tennis_competitor": "c-B"}, "yes_bid_dollars": "0.28", "yes_ask_dollars": "0.30"}]
+            if series == "KXATPGTOTAL":
+                return [{"ticker": "KXATPGTOTAL-26NOV30AAABBB-22", "event_ticker": "KXATPGTOTAL-26NOV30AAABBB", "floor_strike": 22.5,
+                         "yes_bid_dollars": "0.50", "yes_ask_dollars": "0.53"},
+                        {"ticker": "KXATPGTOTAL-26NOV30CCCDDD-22", "event_ticker": "KXATPGTOTAL-26NOV30CCCDDD", "floor_strike": 22.5,
+                         "yes_bid_dollars": "0.40", "yes_ask_dollars": "0.45"}]                       # a match not in play
+            return []
+    api = Api()
+    state = {"events": {}}
+    out = ll.poll_once(api, state, pd.Timestamp("2026-11-30T12:00:00Z"))
+    assert out["live_matches"] == 1 and out["live_prop_quotes"] == 1
+    lp = pd.read_csv(tmp_path / "props_live" / "2026-11-30.csv")
+    assert list(lp["ticker"]) == ["KXATPGTOTAL-26NOV30AAABBB-22"] and lp["line"].iloc[0] == 22.5
