@@ -34,3 +34,23 @@ def test_wall_alert_only_on_the_first_wall_before_the_last_hour(tmp_path, monkey
     assert w.check(Api(), [row], pd.Timestamp("2026-11-25T14:30Z")) == 0      # inside the last hour
     assert w.check(Api(), [row], pd.Timestamp("2026-11-25T10:00Z")) == 1
     assert w.check(Api(), [row], pd.Timestamp("2026-11-25T10:05Z")) == 0      # first wall only
+
+
+def test_discord_webhook_gets_the_alert_and_other_addresses_are_ignored(tmp_path, monkeypatch):
+    monkeypatch.setattr(A, "ALERT_DIR", tmp_path)
+    sent = []
+
+    class R:
+        ok = True
+
+    monkeypatch.setattr(A.requests, "post", lambda url, **kw: sent.append((url, kw)) or R())
+    monkeypatch.setattr(A, "topic", lambda: None)
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://discord.com/api/webhooks/1/abc")
+    assert A.send("breaker", "KXWTAMATCH-26NOV25AAABBB", "KXWTAMATCH-26NOV25AAABBB-AAA", "", 0.41, "sets 1-1 games 5-5", pd.Timestamp("2026-11-25T10:00Z"))
+    url, kw = sent[0]
+    assert url.endswith("/webhooks/1/abc") and "WTA breaker" in kw["json"]["content"] and "AAA" in kw["json"]["content"]
+    assert kw["json"]["allowed_mentions"] == {"parse": []}
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://example.com/hook")
+    sent.clear()
+    assert not A.send("breaker", "E-X", "E-X-A", "", 0.5, "x", pd.Timestamp("2026-11-25T10:01Z"))
+    assert sent == []

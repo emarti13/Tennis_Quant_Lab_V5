@@ -1,8 +1,9 @@
 """Live paper alerts: a phone notification the moment a registered rule fires (paper only, no orders).
 
-Sent through ntfy (https://ntfy.sh, free, no account): the server posts to a private topic name, and the
-user's ntfy app, subscribed to that topic, shows the alert. The topic is read from NTFY_TOPIC in ops/env
-(git-ignored, on the server only); without it nothing is sent. Every alert is also appended to
+Sent to a Discord channel through its webhook (DISCORD_WEBHOOK_URL in ops/env: Channel settings,
+Integrations, Webhooks, New Webhook, Copy Webhook URL), and/or through ntfy (https://ntfy.sh, free, no
+account: NTFY_TOPIC in ops/env, with the ntfy app subscribed to that topic). ops/env is git-ignored and
+lives on the server only; without either setting nothing is sent. Every alert is also appended to
 market_history/kalshi/live_scores/alerts/YYYY-MM-DD.csv, so alerts can be checked against the trackers.
 
 Rules alerted, with the trackers' own code and thresholds (one code path):
@@ -29,16 +30,28 @@ ALERT_COLS = ["sent_utc", "rule", "event", "ticker", "side", "price", "detail", 
 RULE_NAMES = {"fade": "In-play fade", "serve_out": "WTA serve-out", "breaker": "WTA breaker", "wall": "Order-book wall"}
 
 
-def topic() -> str | None:
-    t = os.environ.get("NTFY_TOPIC")
-    if t:
-        return t.strip()
+def setting(name: str) -> str | None:
+    v = os.environ.get(name)
+    if v:
+        return v.strip()
     env = BASE / "ops" / "env"
     if env.exists():
         for line in env.read_text().splitlines():
-            if line.startswith("NTFY_TOPIC="):
+            if line.startswith(f"{name}="):
                 v = line.split("=", 1)[1].split("#", 1)[0].strip().strip('"').strip("'")
                 return v or None
+    return None
+
+
+def topic() -> str | None:
+    return setting("NTFY_TOPIC")
+
+
+def discord_webhook() -> str | None:
+    """Only a Discord webhook address is used, so a typo can't post the alert anywhere else."""
+    u = setting("DISCORD_WEBHOOK_URL")
+    if u and (u.startswith("https://discord.com/api/webhooks/") or u.startswith("https://discordapp.com/api/webhooks/")):
+        return u
     return None
 
 
@@ -47,14 +60,21 @@ def send(rule: str, event: str, ticker: str, side: str, price: float, detail: st
     title = f"[paper] {RULE_NAMES.get(rule, rule)}"
     body = f"{detail}\nBack {ticker.rsplit('-', 1)[-1]}{' ' + side if side else ''} at {price:.2f} ({event.split('-', 1)[-1]})"
     pushed = False
+    hook = discord_webhook()
+    if hook:
+        try:
+            r = requests.post(hook, json={"content": f"**{title}**\n{body}", "allowed_mentions": {"parse": []}}, timeout=10)
+            pushed = r.ok or pushed
+        except requests.RequestException:
+            pass
     t = topic()
     if t:
         try:
             r = requests.post(f"https://ntfy.sh/{t}", data=body.encode("utf-8"),
                               headers={"Title": title, "Tags": "tennis", "Priority": "default"}, timeout=10)
-            pushed = r.ok
+            pushed = r.ok or pushed
         except requests.RequestException:
-            pushed = False
+            pass
     try:
         ALERT_DIR.mkdir(parents=True, exist_ok=True)
         path = ALERT_DIR / f"{now:%Y-%m-%d}.csv"
