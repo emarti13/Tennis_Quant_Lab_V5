@@ -48,6 +48,9 @@ import requests
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE))
 from scripts.paper_trade_kalshi import Kalshi  # noqa: E402
+from scripts.alerts import InplayWatcher, WallWatcher  # noqa: E402
+
+INPLAY_ALERTS = InplayWatcher()                                   # live paper alerts (scripts/alerts.py)
 
 SERIES = ("KXATPMATCH", "KXATPCHALLENGERMATCH", "KXWTAMATCH", "KXWTACHALLENGERMATCH")
 OUT_DIR = BASE / "market_history" / "kalshi" / "live_scores"
@@ -230,6 +233,12 @@ def poll_once(api: Kalshi, state: dict, now: pd.Timestamp) -> dict:
     if rows:
         OUT_DIR.mkdir(parents=True, exist_ok=True)
         _append(OUT_DIR, f"{now:%Y-%m-%d}", pd.DataFrame(rows, columns=COLS))
+        try:
+            touched = INPLAY_ALERTS.add([r for r in rows if r["series"] in ("KXATPMATCH", "KXWTAMATCH", "KXATPCHALLENGERMATCH")])
+            INPLAY_ALERTS.check(api, touched, now)
+            INPLAY_ALERTS.forget_finished({ev for ev, e in state["events"].items() if e.get("finished")})
+        except Exception as exc:                                   # alerts never stop the logger
+            print(f"{now.isoformat()} alerts failed: {exc}", flush=True)
     live_props = []
     if live_suffixes:
         # the spread, total-games and set-winner markets of matches in play, every poll (10 s), to measure how
@@ -311,16 +320,22 @@ def books_once(api: Kalshi, last_seen: dict, now: pd.Timestamp) -> dict:
     if books:
         (OUT_DIR / "orderbook").mkdir(parents=True, exist_ok=True)
         _append(OUT_DIR / "orderbook", day, pd.DataFrame(books, columns=BOOK_COLS))
-    return {"prop_quotes": len(props), "book_rows": len(books), "book_failures": failed}
+    return {"prop_quotes": len(props), "book_rows": len(books), "book_failures": failed, "rows": books}
 
 
 def books_loop(stop: threading.Event) -> None:
     api, last_seen = Kalshi(pause=API_PAUSE_S), {}
+    walls = WallWatcher()
     while not stop.is_set():
         started = time.time()
         now = pd.Timestamp.now(tz="UTC").floor("s")
         try:
-            print(f"{now.isoformat()} books {json.dumps(books_once(api, last_seen, now))}", flush=True)
+            info = books_once(api, last_seen, now)
+            try:
+                info["wall_alerts"] = walls.check(api, info.pop("rows", []), now)
+            except Exception as exc:                                   # alerts never stop the sweep
+                info["wall_alerts"] = f"failed: {exc}"
+            print(f"{now.isoformat()} books {json.dumps(info)}", flush=True)
         except Exception as exc:                               # keep going; the next sweep retries
             print(f"{now.isoformat()} books sweep failed: {exc}", flush=True)
         stop.wait(max(0.0, BOOK_EVERY_MIN * 60 - (time.time() - started)))
