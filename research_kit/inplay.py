@@ -234,3 +234,81 @@ def total_games_dist(pa: float, pb: float, best_of: int = 3, final_set_tb: int =
 
 def p_over(dist: dict, line: float) -> float:
     return float(sum(p for g, p in dist.items() if g > line))
+
+
+# ----------------------------------------------------------------- form on the day (2026-11-29)
+# Sets carry over far more than independent points at the pre-match strength allow: the set-1 winner wins
+# set 2 62-67% of the time, against 54-55% (docs/experiments/2026-11-21-totals-and-set-carryover.md).
+# Model: on the day, A's serve probability is level + g/2 + u and B's is level - g/2 - u, where u ~ N(0, sigma^2)
+# is unknown form (positive u favours A on serve and on return). The pre-match price is the average over u;
+# in play, what has happened (serve points won and lost) updates the belief about u.
+import numpy as _np
+
+_GH_X, _GH_W = _np.polynomial.hermite_e.hermegauss(9)
+_GH_W = _GH_W / _GH_W.sum()
+
+
+def form_nodes(g: float, level: float, sigma: float) -> list[tuple[float, float, float]]:
+    """(pA, pB, prior weight) at the quadrature nodes of u."""
+    out = []
+    for x, w in zip(_GH_X, _GH_W):
+        u = sigma * float(x)
+        pa = min(max(level + g / 2 + u, 0.05), 0.95)
+        pb = min(max(level - g / 2 - u, 0.05), 0.95)
+        out.append((round(pa, 10), round(pb, 10), float(w)))
+    return out
+
+
+def solve_form(p_pre: float, level: float, sigma: float, best_of: int = 3, final_set_tb: int = 7, tol: float = 1e-7) -> list:
+    """Nodes whose average pre-match chance for A equals p_pre (first server unknown)."""
+    if not 0.0 < p_pre < 1.0:
+        raise ValueError(f"pre-match probability must be strictly between 0 and 1, got {p_pre}")
+    if sigma <= 0:
+        pa, pb = solve_serve(p_pre, level, best_of, final_set_tb, tol)
+        return [(round(pa, 10), round(pb, 10), 1.0)]
+    lo, hi = -0.9, 0.9
+    nodes = None
+    for _ in range(100):
+        mid = (lo + hi) / 2
+        nodes = form_nodes(mid, level, sigma)
+        v = sum(w * p_match(pa, pb, best_of=best_of, final_set_tb=final_set_tb) for pa, pb, w in nodes)
+        if abs(v - p_pre) < tol:
+            break
+        lo, hi = (mid, hi) if v < p_pre else (lo, mid)
+    return nodes
+
+
+def posterior(nodes: list, evidence: tuple | None) -> list:
+    """Reweight the nodes by serve points so far: evidence = (A's serve points won, lost, B's won, lost)."""
+    if not evidence:
+        return nodes
+    wa, la, wb, lb = evidence
+    logw = [_np.log(w) + wa * _np.log(pa) + la * _np.log(1 - pa) + wb * _np.log(pb) + lb * _np.log(1 - pb) for pa, pb, w in nodes]
+    m = max(logw)
+    ws = [float(_np.exp(v - m)) for v in logw]
+    s = sum(ws)
+    return [(pa, pb, w / s) for (pa, pb, _), w in zip(nodes, ws)]
+
+
+def p_match_form(nodes: list, sets=(0, 0), games=(0, 0), points=(0, 0), a_serves=None, best_of: int = 3,
+                 final_set_tb: int = 7, evidence: tuple | None = None) -> float:
+    """A's chance from the score, averaging over form, updated by the evidence so far."""
+    return float(sum(w * p_match(pa, pb, sets, games, points, a_serves, best_of, final_set_tb) for pa, pb, w in posterior(nodes, evidence)))
+
+
+def total_games_dist_form(nodes: list, best_of: int = 3, final_set_tb: int = 7) -> dict:
+    out: dict = {}
+    for pa, pb, w in nodes:
+        for k, v in total_games_dist(pa, pb, best_of, final_set_tb).items():
+            out[k] = out.get(k, 0.0) + w * v
+    return out
+
+
+def set_carryover(nodes: list) -> float:
+    """Chance the winner of set 1 also wins set 2 (first server of each set averaged)."""
+    tot = 0.0
+    for pa, pb, w in nodes:
+        x, y = _set_dist(pa, pb, 0, 0, True, 7), _set_dist(pa, pb, 0, 0, False, 7)
+        ps = 0.5 * (x[0] + x[1] + y[0] + y[1])
+        tot += w * (ps * ps + (1 - ps) * (1 - ps))
+    return tot

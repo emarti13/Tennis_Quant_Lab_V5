@@ -79,3 +79,17 @@ def test_total_games_distribution_is_a_distribution_and_consistent():
     assert ip.p_over(even, 22.5) > ip.p_over(d, 22.5)
     five = ip.total_games_dist(0.64, 0.64, best_of=5, final_set_tb=10)
     assert sum(five.values()) == pytest.approx(1.0, abs=1e-9) and mean(five) > mean(even) + 8
+
+
+def test_form_model_reproduces_the_price_and_raises_carryover():
+    n0 = ip.solve_form(0.65, 0.62, 0.0)
+    n1 = ip.solve_form(0.65, 0.62, 0.05)
+    assert ip.p_match_form(n1) == pytest.approx(0.65, abs=1e-5)
+    assert ip.set_carryover(n1) > ip.set_carryover(n0) + 0.03            # form makes sets carry over
+    # winning serve points raises A's chance more under form than under independent points
+    ev = (30, 10, 20, 20)                                                # A served 30-10, B 20-20
+    plain = ip.p_match(n0[0][0], n0[0][1], (1, 0), (0, 0), (0, 0), True)
+    formed = ip.p_match_form(n1, (1, 0), (0, 0), (0, 0), True, evidence=ev)
+    assert formed > plain
+    d = ip.total_games_dist_form(n1)
+    assert sum(d.values()) == pytest.approx(1.0, abs=1e-9)
