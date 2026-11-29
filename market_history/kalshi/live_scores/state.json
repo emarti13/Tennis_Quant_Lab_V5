@@ -10013,7 +10013,7 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28ALVAAND": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "835aa07e-63fb-4383-a372-0c7f42eafbb2",
     "start_date": "2026-11-28T20:00:00Z",
@@ -10021,7 +10021,7 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28ARNHEN": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "fa8e4e0d-1ece-4dd0-9dfa-31971aec0e7d",
     "start_date": "2026-11-28T09:10:00Z",
@@ -10029,7 +10029,7 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28COPDEB": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "d36c805e-3d54-4dfd-9d3c-7f5f43b31d3e",
     "start_date": "2026-11-28T10:00:00Z",
@@ -10037,7 +10037,7 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28DEDFAU": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "8799c497-2488-4724-8707-d87b8cbd5e61",
     "start_date": "2026-11-28T09:10:00Z",
@@ -10045,15 +10045,23 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28DURDON": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "a4e72f48-1c09-47d1-bf1a-f683f073ee11",
     "start_date": "2026-11-28T08:00:00Z",
     "type": "tennis_tournament_singles"
    }
   },
+  "KXATPCHALLENGERMATCH-26NOV28LEGMIG": {
+   "finished": true,
+   "milestone": {
+    "id": "f90a2838-3555-4f4b-8541-7048875d9ce2",
+    "start_date": "2026-11-28T22:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
   "KXATPCHALLENGERMATCH-26NOV28MARMEL": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "3a768cbc-3462-4cd3-8b9b-b4d414685361",
     "start_date": "2026-11-28T14:00:00Z",
@@ -10061,15 +10069,23 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28MAROVC": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "919d31f8-605c-4726-bf9e-e69c32d564ef",
     "start_date": "2026-11-28T08:00:00Z",
     "type": "tennis_tournament_singles"
    }
   },
+  "KXATPCHALLENGERMATCH-26NOV28MATIMA": {
+   "finished": true,
+   "milestone": {
+    "id": "853f7d28-a4e4-4f06-8989-62456f5bf53c",
+    "start_date": "2026-11-29T02:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
   "KXATPCHALLENGERMATCH-26NOV28PANTAB": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "1b356ed5-609c-48f6-a23b-0cc140654f3c",
     "start_date": "2026-11-28T11:10:00Z",
@@ -10077,10 +10093,586 @@
    }
   },
   "KXATPCHALLENGERMATCH-26NOV28RIBLA": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "a891792c-7f8c-4601-8394-a22061895771",
     "start_date": "2026-11-28T15:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV28SWESCH": {
+   "finished": true,
+   "milestone": {
+    "id": "861c098f-b933-4058-a0fb-2c190cfb68a5",
+    "start_date": "2026-11-29T00:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29AGUCOS": {
+   "finished": false,
+   "milestone": {
+    "id": "62ec59b0-1c4a-4908-b5c1-79ffa2189b2c",
+    "start_date": "2026-11-29T18:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29BARCOS": {
+   "finished": false,
+   "milestone": {
+    "id": "fc937cea-34a7-4883-b1a8-93d2d522c0c1",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29BATBEC": {
+   "finished": false,
+   "milestone": {
+    "id": "0ef0bad5-98bd-4a28-bd34-d6b9b5086ba4",
+    "start_date": "2026-11-29T18:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29BELVOE": {
+   "finished": false,
+   "milestone": {
+    "id": "ec120d40-2680-4a33-9947-3cc3ccd54d8a",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29BORKRA": {
+   "finished": false,
+   "milestone": {
+    "id": "c9a03f92-8bd8-49cb-a138-f97598975b58",
+    "start_date": "2026-11-29T11:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29BRATIU": {
+   "finished": false,
+   "milestone": {
+    "id": "104efe1f-264c-4a22-8f2d-fc2818206f84",
+    "start_date": "2026-11-29T13:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29CARFER": {
+   "finished": false,
+   "milestone": {
+    "id": "c42b7c5d-9d45-4c13-9fc4-99e3844e8e68",
+    "start_date": "2026-11-29T17:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29CASKAJ": {
+   "finished": false,
+   "milestone": {
+    "id": "c82ce0c0-5b17-4c6b-b9da-e3b6e264a287",
+    "start_date": "2026-11-29T09:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29CHAKOU": {
+   "finished": false,
+   "milestone": {
+    "id": "c123886c-c292-43c3-98b0-789d9598a65a",
+    "start_date": "2026-11-29T08:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29CIZKAL": {
+   "finished": false,
+   "milestone": {
+    "id": "3852cb65-6079-424e-9ba5-a8993d1b2068",
+    "start_date": "2026-11-29T08:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29DALPAP": {
+   "finished": false,
+   "milestone": {
+    "id": "e2866aeb-85c9-47bc-867c-d2d90e03d4f6",
+    "start_date": "2026-11-29T12:50:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29DEBTAB": {
+   "finished": false,
+   "milestone": {
+    "id": "2caedd8a-c141-4ab7-a3a5-11cccef9526a",
+    "start_date": "2026-11-29T10:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29EHAIBR": {
+   "finished": false,
+   "milestone": {
+    "id": "3362c571-840b-4817-8eff-1c3f291d592d",
+    "start_date": "2026-11-29T11:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29FAUDUR": {
+   "finished": false,
+   "milestone": {
+    "id": "1a144d7b-ad70-46bb-95a0-f13ea7f4ba87",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29FEKBOZ": {
+   "finished": false,
+   "milestone": {
+    "id": "d6066f5e-619f-4f19-9572-ad5b312adab4",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29FRAZEB": {
+   "finished": false,
+   "milestone": {
+    "id": "cc2f2cd5-5dad-4530-be0a-c4891ba680b8",
+    "start_date": "2026-11-29T18:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29FRYCOL": {
+   "finished": false,
+   "milestone": {
+    "id": "f31f1f13-b491-4b52-96ae-7fa727949355",
+    "start_date": "2026-11-29T10:50:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GALARI": {
+   "finished": false,
+   "milestone": {
+    "id": "d6313fb8-d0e5-48d5-be39-ced0e2611f97",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GANURR": {
+   "finished": false,
+   "milestone": {
+    "id": "bb25c381-d7f4-4a35-9959-f5f7e55266bc",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GARHIG": {
+   "finished": false,
+   "milestone": {
+    "id": "59c4e91a-db23-4ad5-ba78-0ee1cfbb20d3",
+    "start_date": "2026-11-29T10:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GENOKO": {
+   "finished": false,
+   "milestone": {
+    "id": "ad4e9890-eceb-47ad-9880-91ad2c06b5d4",
+    "start_date": "2026-11-29T09:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GONMAL": {
+   "finished": false,
+   "milestone": {
+    "id": "a117f758-3592-47f3-8e7b-bd9549ba335a",
+    "start_date": "2026-11-29T12:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GUNILK": {
+   "finished": false,
+   "milestone": {
+    "id": "4025d8d0-7921-4060-a96a-69ab70803e9b",
+    "start_date": "2026-11-29T10:50:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29GUTCRI": {
+   "finished": false,
+   "milestone": {
+    "id": "6b28d3de-c73c-432f-aa46-4603ecfd46c7",
+    "start_date": "2026-11-29T08:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29HOMBAU": {
+   "finished": false,
+   "milestone": {
+    "id": "67700a98-c1b9-43c0-88e1-0def1432e0c9",
+    "start_date": "2026-11-29T14:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29JAIBER": {
+   "finished": false,
+   "milestone": {
+    "id": "dd1ba08a-475d-48f1-afea-6bb34d1d4568",
+    "start_date": "2026-11-29T17:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29JONMAR": {
+   "finished": false,
+   "milestone": {
+    "id": "f6372533-499f-4755-97c2-2688c76ac763",
+    "start_date": "2026-11-29T08:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29JONTAR": {
+   "finished": false,
+   "milestone": {
+    "id": "9976cd2f-5d95-42ca-9ab9-09ffcde3b189",
+    "start_date": "2026-11-29T10:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29KISREC": {
+   "finished": false,
+   "milestone": {
+    "id": "f96bf612-40ed-405c-bf44-239b6bb16a07",
+    "start_date": "2026-11-29T11:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29KYPBIL": {
+   "finished": false,
+   "milestone": {
+    "id": "3cdec7b0-0fa7-4edb-9ce2-8de42ebcc277",
+    "start_date": "2026-11-29T09:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29LAMEL": {
+   "finished": false,
+   "milestone": {
+    "id": "de672046-46b3-417f-bb72-7955c7d3fa05",
+    "start_date": "2026-11-29T15:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29LEGALVA": {
+   "finished": false,
+   "milestone": {
+    "id": "dc400e01-106d-49db-afad-e6e58876d323",
+    "start_date": "2026-11-29T18:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29LEIREB": {
+   "finished": false,
+   "milestone": {
+    "id": "acb819ff-6d9a-4368-b7da-79303271e5cd",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29LOPMIT": {
+   "finished": false,
+   "milestone": {
+    "id": "b1751190-566d-4c8e-ad61-bb8bb69cb090",
+    "start_date": "2026-11-29T09:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29MACJON": {
+   "finished": false,
+   "milestone": {
+    "id": "bd1391c3-4d72-482a-9900-c5d3ce5cf980",
+    "start_date": "2026-11-29T10:50:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29MARVAA": {
+   "finished": false,
+   "milestone": {
+    "id": "c617ee28-3ca0-4bc5-a8a9-f82ae3aee985",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29MAUBEA": {
+   "finished": false,
+   "milestone": {
+    "id": "1417b35f-003f-46d0-8247-a0fefa4e1947",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29MELKLO": {
+   "finished": false,
+   "milestone": {
+    "id": "7d96cff4-1b28-4030-8216-6c3d69f3bbb8",
+    "start_date": "2026-11-29T09:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29MOLJUS": {
+   "finished": false,
+   "milestone": {
+    "id": "59d42af8-5c31-47b1-88a5-9212796ae4e6",
+    "start_date": "2026-11-29T12:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29NEFBLA": {
+   "finished": false,
+   "milestone": {
+    "id": "6e7900f9-ac0b-4620-9ff1-386889ed8f31",
+    "start_date": "2026-11-29T17:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29OLIHER": {
+   "finished": false,
+   "milestone": {
+    "id": "c9aa8233-934f-4941-9ccf-b3f14844ca7b",
+    "start_date": "2026-11-29T17:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29OLIMON": {
+   "finished": false,
+   "milestone": {
+    "id": "c6b4f6d2-909c-4576-9282-6ba215c5c52e",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29ORTDRE": {
+   "finished": false,
+   "milestone": {
+    "id": "61446ad0-81b0-44a9-ad89-5a54a48599e4",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29OVCHEN": {
+   "finished": false,
+   "milestone": {
+    "id": "f6ac9fbc-c193-453f-b011-f5306a19a82d",
+    "start_date": "2026-11-29T08:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29OZDTAL": {
+   "finished": false,
+   "milestone": {
+    "id": "578797e2-1857-420a-a7e3-47d02525e98b",
+    "start_date": "2026-11-29T12:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29PALPOR": {
+   "finished": false,
+   "milestone": {
+    "id": "bf2c3b9e-e1b2-4724-9d92-fae97926b1eb",
+    "start_date": "2026-11-29T12:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29PELVRB": {
+   "finished": false,
+   "milestone": {
+    "id": "ad0e9f8e-24a1-4ed2-9598-15510fba35a7",
+    "start_date": "2026-11-29T10:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29PERREN": {
+   "finished": false,
+   "milestone": {
+    "id": "c936e631-c52c-4be2-887b-7dd3326feb0b",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29PIECOM": {
+   "finished": false,
+   "milestone": {
+    "id": "9408f05a-3b1d-4524-9729-e7f35f009a5f",
+    "start_date": "2026-11-29T09:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29PIESCH": {
+   "finished": false,
+   "milestone": {
+    "id": "e7ae582c-5e8f-458f-aee6-82e6d3226d8a",
+    "start_date": "2026-11-29T10:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29RADMAN": {
+   "finished": false,
+   "milestone": {
+    "id": "a11cc9d3-b5aa-4e8c-bce2-6343d51e8074",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29RAQWHI": {
+   "finished": false,
+   "milestone": {
+    "id": "0107d672-1886-4998-9357-f9a5b7ae549e",
+    "start_date": "2026-11-29T10:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29REIMAR": {
+   "finished": false,
+   "milestone": {
+    "id": "ccc48419-1f33-4412-83b0-bff70d883627",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29ROCALV": {
+   "finished": false,
+   "milestone": {
+    "id": "5766698e-47ae-40f6-9532-9af18480a24f",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29ROLCUR": {
+   "finished": false,
+   "milestone": {
+    "id": "b1774568-1388-4e94-8ba6-db57826d69a3",
+    "start_date": "2026-11-29T09:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29ROTGLI": {
+   "finished": false,
+   "milestone": {
+    "id": "c0591410-3656-4fcb-837f-81dfb93237f6",
+    "start_date": "2026-11-29T08:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SCIAGO": {
+   "finished": false,
+   "milestone": {
+    "id": "6fbcdf46-bacc-4904-9f50-63fc93a4ed1a",
+    "start_date": "2026-11-29T10:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SHAAGA": {
+   "finished": false,
+   "milestone": {
+    "id": "ef44d693-a10e-43a2-82c7-9ccedeb71ed7",
+    "start_date": "2026-11-29T12:50:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SHEJOV": {
+   "finished": false,
+   "milestone": {
+    "id": "15e057e2-2ef7-4231-940d-79bee8abb663",
+    "start_date": "2026-11-29T12:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SIMHAU": {
+   "finished": false,
+   "milestone": {
+    "id": "6b278fab-4f5e-486b-a0c3-0795258ad679",
+    "start_date": "2026-11-29T09:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SPEAMB": {
+   "finished": false,
+   "milestone": {
+    "id": "417e8573-bbf5-4ef9-ade7-0175695593bf",
+    "start_date": "2026-11-29T13:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29SZYKIR": {
+   "finished": false,
+   "milestone": {
+    "id": "c584805c-f7c1-45bf-a340-85206b16970a",
+    "start_date": "2026-11-29T11:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29TALSAV": {
+   "finished": false,
+   "milestone": {
+    "id": "75b8cf26-f7db-4271-ab42-83cb7f9f9479",
+    "start_date": "2026-11-29T12:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29TENSER": {
+   "finished": false,
+   "milestone": {
+    "id": "b99a1133-6ac8-4c28-9d32-7c5c9fdc7ff3",
+    "start_date": "2026-11-29T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29TRUHOL": {
+   "finished": false,
+   "milestone": {
+    "id": "35e344d7-029b-40e3-8106-0e292c7b198c",
+    "start_date": "2026-11-29T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29UZVPUJ": {
+   "finished": false,
+   "milestone": {
+    "id": "a0534e77-d275-48e4-90f2-efd0b4d9d9ef",
+    "start_date": "2026-11-29T11:30:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29VASCHE": {
+   "finished": false,
+   "milestone": {
+    "id": "4d35edb0-1171-4405-baea-cd6ca9369022",
+    "start_date": "2026-11-29T11:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29VILPER": {
+   "finished": false,
+   "milestone": {
+    "id": "064ebee6-1176-48cd-afd5-2693afdc3915",
+    "start_date": "2026-11-29T17:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29VOLFON": {
+   "finished": false,
+   "milestone": {
+    "id": "ca8b2abc-9442-4a19-ae6f-2f2ae37cc3ef",
+    "start_date": "2026-11-29T10:20:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29YOUBLA": {
+   "finished": false,
+   "milestone": {
+    "id": "f672636f-81be-438f-a6c7-3a52fec04a00",
+    "start_date": "2026-11-29T10:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26NOV29ZHUAUN": {
+   "finished": false,
+   "milestone": {
+    "id": "02daca72-a726-4c02-906b-7b88eb741eb9",
+    "start_date": "2026-11-29T10:30:00Z",
     "type": "tennis_tournament_singles"
    }
   },
@@ -11623,7 +12215,7 @@
    }
   },
   "KXWTACHALLENGERMATCH-26NOV28ERJRIE": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "a3a03d42-4996-4507-9548-76e022277c37",
     "start_date": "2026-11-28T17:00:00Z",
@@ -11631,10 +12223,18 @@
    }
   },
   "KXWTACHALLENGERMATCH-26NOV28MARLEP": {
-   "finished": false,
+   "finished": true,
    "milestone": {
     "id": "95f00182-5a52-4320-bf03-f91f7c3b0c84",
     "start_date": "2026-11-28T15:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXWTACHALLENGERMATCH-26NOV29ERJMAR": {
+   "finished": false,
+   "milestone": {
+    "id": "ca06dade-b251-4634-80af-d3231a5e9f3a",
+    "start_date": "2026-11-29T16:00:00Z",
     "type": "tennis_tournament_singles"
    }
   },
@@ -12784,5 +13384,5 @@
    }
   }
  },
- "last_prematch_utc": "2026-11-28T08:30:13+00:00"
+ "last_prematch_utc": "2026-11-29T07:15:18+00:00"
 }
