@@ -112,14 +112,21 @@ def fit_sigmas(d: pd.DataFrame, levels: dict) -> dict:
         for sig in grid:
             car.append(float(np.mean([ip.set_carryover(ip.solve_form(min(max(r.p_win, 0.02), 0.98), levels[f"{lv}|{r.surf}"], float(sig)))
                                       for r in s.itertuples()])))
+        _clear_caches()
         sig = float(np.interp(actual, car, grid)) if car[0] <= actual <= car[-1] else float(grid[int(np.argmin(np.abs(np.array(car) - actual)))])
         out[lv] = {"sigma": round(sig, 4), "actual_carryover": round(actual, 4), "n_fit": int(len(s))}
     return out
 
 
+def _clear_caches():
+    for f in (ip._game, ip._tb, ip._set_dist, ip._match):
+        f.cache_clear()
+
+
 def _one(job):
     p_win, level, sigma, bo, ftb, line = job
     dist = model_row(p_win, level, sigma, bo, ftb)
+    _clear_caches()                                              # each match has its own strengths: unbounded caches ran out of memory
     return ip.p_over(dist, line), sum(k * v for k, v in dist.items())
 
 
