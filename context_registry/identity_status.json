@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-11-29T15:15:21+00:00",
-  "as_of": "2026-11-29",
+  "generated_utc": "2026-11-30T18:38:56+00:00",
+  "as_of": "2026-11-30",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
-    "confirmed": 671,
-    "auto": 91,
-    "review": 23,
+    "confirmed": 701,
+    "auto": 73,
+    "review": 18,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
-    "confirmed": 1094,
-    "no_history": 964,
+    "confirmed": 1099,
+    "no_history": 968,
     "auto": 653,
     "placeholder": 30,
     "user": 15,
@@ -22,6 +22,16 @@
     "rejected": 5
   },
   "flags": [
+    {
+      "flag": "UPCOMING_UNMATCHED",
+      "detail": "WTA 125K Angers, France Women Singles from 2026-11-30: unmatched",
+      "candidates": ""
+    },
+    {
+      "flag": "UPCOMING_UNMATCHED",
+      "detail": "WTA 125k Quito, Ecuador Women Singles from 2026-11-30: unmatched",
+      "candidates": ""
+    },
     {
       "flag": "REVIEW_OPEN",
       "detail": "tournament oddspapi 52454@2026-10-25 WTA 125K Curitiba, Brazil Women Singles: unmatched"
@@ -68,51 +78,31 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-7742@2026-10-19 Del Monte Lisboa Belém Open: unmatched; candidates: Lisbon (Lisbon, 2026-10-19) | Cali (Cali, 2026-10-19) | Fort Worth (Fort Worth, 2026-10-19) | Guangzhou (Nansha) (Guangzhou, 2026-10-19) | Florence (Florence, 2026-10-19) | suggested by results: CHALLENGER|2026-10-19|lisbon|lisbon (29 shared matches)"
+      "detail": "tournament oddspapi 35326@2026-11-30 WTA 125K Angers, France Women Singles: unmatched"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-2951@2026-10-26 MarketBeat Open: unmatched; candidates: Seoul (Seoul, 2026-10-26) | Brest (Brest, 2026-10-26) | Sioux Falls (Sioux Falls, 2026-10-26) | Guayaquil (Guayaquil, 2026-10-26) | Ningbo (Ningbo, 2026-10-26) | suggested by results: CHALLENGER|2026-10-26|sioux-falls|sioux-falls (27 shared matches)"
+      "detail": "tournament oddspapi 48281@2026-11-30 WTA 125k Quito, Ecuador Women Singles: unmatched"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-2278@2026-11-02 TAIWAN SANTAIZI CHALLENGER: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02) | suggested by results: CHALLENGER|2026-11-02|taipei|taipei (31 shared matches)"
+      "detail": "tournament tennismylife 2026-3191@2026-11-02 Taranto: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-444@2026-11-02 Slovak Open: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02) | suggested by results: CHALLENGER|2026-11-02|bratislava-2|bratislava (31 shared matches)"
+      "detail": "tournament tennismylife 2026-3199@2026-11-23 San Salvador: unmatched; candidates: Florianopolis (Florianopolis, 2026-11-23) | Playford (Playford, 2026-11-23) | Yokohama (Yokohama, 2026-11-23) | Hersonissos 4 (Hersonissos, 2026-11-23) | Monastir 2 (Monastir, 2026-11-23)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-6055@2026-11-02 Jonathan Fried Men's Pro Challenger: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02) | suggested by results: CHALLENGER|2026-11-02|charlottesville|charlottesville (25 shared matches)"
+      "detail": "tournament tennismylife 2026-3205@2026-11-23 Ankara: unmatched; candidates: Florianopolis (Florianopolis, 2026-11-23) | Playford (Playford, 2026-11-23) | Yokohama (Yokohama, 2026-11-23) | Hersonissos 4 (Hersonissos, 2026-11-23) | Monastir 2 (Monastir, 2026-11-23)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-6579@2026-11-09 Igma Open: unmatched; candidates: Orleans (Orleans, 2026-11-09) | Brisbane 3 (Brisbane, 2026-11-09) | Knoxville (Knoxville, 2026-11-09) | Lima (Lima, 2026-11-09) | Matsuyama (Matsuyama, 2026-11-09) | Hersonissos 3 (Hersonissos, 2026-11-09) | Monastir 1 (Monastir, 2026-11-09) | suggested by results: CHALLENGER|2026-11-09|lima|lima (30 shared matches)"
+      "detail": "tournament tennismylife 2026-3039@2026-11-30 SOMABAY OPEN 2: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|soma-bay|soma-bay (3 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-2817@2026-11-16 NSW Open: unmatched; candidates: Helsinki (Helsinki, 2026-11-16) | Metz (Metz, 2026-11-16) | Drummondville (Drummondville, 2026-11-16) | Kobe (Kobe, 2026-11-16) | Montevideo (Montevideo, 2026-11-16) | Sydney (Sydney, 2026-11-16) | Champaign (Champaign, 2026-11-16) | suggested by results: CHALLENGER|2026-11-16|sydney|sydney (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-544@2026-11-16 Uruguay Open: unmatched; candidates: Helsinki (Helsinki, 2026-11-16) | Metz (Metz, 2026-11-16) | Drummondville (Drummondville, 2026-11-16) | Kobe (Kobe, 2026-11-16) | Montevideo (Montevideo, 2026-11-16) | Sydney (Sydney, 2026-11-16) | Champaign (Champaign, 2026-11-16) | suggested by results: CHALLENGER|2026-11-16|montevideo|montevideo (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-7397@2026-11-16 Hyogo Noah Challenger: unmatched; candidates: Helsinki (Helsinki, 2026-11-16) | Metz (Metz, 2026-11-16) | Drummondville (Drummondville, 2026-11-16) | Kobe (Kobe, 2026-11-16) | Montevideo (Montevideo, 2026-11-16) | Sydney (Sydney, 2026-11-16) | Champaign (Champaign, 2026-11-16) | suggested by results: CHALLENGER|2026-11-16|kobe|kobe (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3199@2026-11-23 El Salvador Open presentado por Diana: unmatched; candidates: Florianopolis (Florianopolis, 2026-11-23) | Playford (Playford, 2026-11-23) | Yokohama (Yokohama, 2026-11-23) | Hersonissos 4 (Hersonissos, 2026-11-23) | Monastir 2 (Monastir, 2026-11-23)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3205@2026-11-23 ANKARA CHALLENGER BY ATAK PRO: unmatched; candidates: Florianopolis (Florianopolis, 2026-11-23) | Playford (Playford, 2026-11-23) | Yokohama (Yokohama, 2026-11-23) | Hersonissos 4 (Hersonissos, 2026-11-23) | Monastir 2 (Monastir, 2026-11-23)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-9651@2026-11-23 Engie Open: unmatched; candidates: Florianopolis (Florianopolis, 2026-11-23) | Playford (Playford, 2026-11-23) | Yokohama (Yokohama, 2026-11-23) | Hersonissos 4 (Hersonissos, 2026-11-23) | Monastir 2 (Monastir, 2026-11-23) | suggested by results: CHALLENGER|2026-11-23|florianopolis|florianopolis (27 shared matches)"
+      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30)"
     },
     {
       "flag": "REVIEW_OPEN",
