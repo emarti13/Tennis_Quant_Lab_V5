@@ -1,16 +1,16 @@
 {
  "registration": "docs/registrations/2026-11-03-kalshi-longshot-favourite.md",
- "decisions": 330,
- "settled": 291,
+ "decisions": 352,
+ "settled": 329,
  "min_matches": 300,
  "window_end": "2027-01-31",
- "cents_per_contract": -1.473,
+ "cents_per_contract": -0.559,
  "range_cents": [
-  -5.182,
-  2.4
+  -4.331,
+  2.649
  ],
- "favourite_won": 0.866,
- "mean_price": 0.8731,
- "dollars_at_100_contracts": -428.53,
- "status": "running"
+ "favourite_won": 0.8784,
+ "mean_price": 0.8766,
+ "dollars_at_100_contracts": -184.07,
+ "status": "FAIL"
 }

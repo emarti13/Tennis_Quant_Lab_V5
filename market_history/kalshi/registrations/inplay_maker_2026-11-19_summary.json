@@ -3,24 +3,24 @@
  "min_matches": 300,
  "window_end": "2027-06-30",
  "status": "running",
- "settled": 172,
- "dollars_per_match": -1.129,
+ "settled": 211,
+ "dollars_per_match": -1.092,
  "range_dollars_per_match": [
-  -2.217,
-  -0.053
+  -2.11,
+  -0.102
  ],
- "cents_per_contract": -1.962,
+ "cents_per_contract": -1.828,
  "range_cents": [
-  -3.854,
-  -0.092
+  -3.531,
+  -0.17
  ],
- "markout_60s_cents_per_contract": -0.859,
+ "markout_60s_cents_per_contract": -0.923,
  "reported, not scored (ATP / WTA, with maker fee)": {
   "matches": 2,
   "dollars_per_match": 0.956,
   "cents_per_contract": 6.372
  },
- "feed lag: share of the price move made before this feed shows the point": 0.315,
- "feed lag points": 33711,
- "note": "172 scored matches; -1.962c per contract"
+ "feed lag: share of the price move made before this feed shows the point": 0.321,
+ "feed lag points": 37708,
+ "note": "211 scored matches; -1.828c per contract"
 }
