@@ -1,18 +1,36 @@
 {
  "events": {
+  "KXATPCHALLENGERMATCH-26DEC01ABOALV": {
+   "milestone": {
+    "id": "7751cb25-dc84-45f9-aeee-e206b8ee3214",
+    "start_date": "2026-12-01T19:10:00Z",
+    "type": "tennis_tournament_singles"
+   },
+   "status": null,
+   "stop_at": null
+  },
   "KXATPCHALLENGERMATCH-26DEC01ALBILK": {
    "milestone": {
     "id": "5942948b-af33-4ed1-832a-54f26e82d902",
     "start_date": "2026-12-01T08:30:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": "not_started",
-   "stop_at": null
+   "status": "not_started/not_started",
+   "stop_at": "2026-12-01T08:29:03+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC01AMBHER": {
    "milestone": {
     "id": "ac961a47-cb96-43b4-ae48-6347400177d0",
     "start_date": "2026-12-01T16:10:00Z",
+    "type": "tennis_tournament_singles"
+   },
+   "status": null,
+   "stop_at": null
+  },
+  "KXATPCHALLENGERMATCH-26DEC01ANDROD": {
+   "milestone": {
+    "id": "e959dde8-e637-4aa3-88e7-6d31279adf06",
+    "start_date": "2026-12-01T19:10:00Z",
     "type": "tennis_tournament_singles"
    },
    "status": null,
@@ -42,7 +60,7 @@
     "start_date": "2026-12-01T10:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01BINZHU": {
@@ -69,7 +87,7 @@
     "start_date": "2026-12-01T10:00:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01CLAALV": {
@@ -153,6 +171,15 @@
    "status": null,
    "stop_at": null
   },
+  "KXATPCHALLENGERMATCH-26DEC01GANAGA": {
+   "milestone": {
+    "id": "60b6f190-e651-49ef-bde1-e0f1306168e4",
+    "start_date": "2026-12-01T19:10:00Z",
+    "type": "tennis_tournament_singles"
+   },
+   "status": null,
+   "stop_at": null
+  },
   "KXATPCHALLENGERMATCH-26DEC01GEEVAS": {
    "milestone": {
     "id": "51ac5575-cc6e-4042-a3d5-443dc9730f02",
@@ -177,7 +204,7 @@
     "start_date": "2026-12-01T09:40:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01HEMMIY": {
@@ -186,7 +213,7 @@
     "start_date": "2026-12-01T10:00:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01HUSMAR": {
@@ -195,7 +222,7 @@
     "start_date": "2026-12-01T10:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01IVAYEV": {
@@ -204,7 +231,7 @@
     "start_date": "2026-12-01T09:40:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01MAKSCI": {
@@ -231,8 +258,8 @@
     "start_date": "2026-12-01T08:30:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": "not_started",
-   "stop_at": null
+   "status": "not_started/not_started",
+   "stop_at": "2026-12-01T08:29:03+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC01MENCOV": {
    "milestone": {
@@ -312,8 +339,8 @@
     "start_date": "2026-12-01T08:30:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": "not_started",
-   "stop_at": null
+   "status": "not_started/not_started",
+   "stop_at": "2026-12-01T08:29:03+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC01ROTBOI": {
    "milestone": {
@@ -348,7 +375,7 @@
     "start_date": "2026-12-01T09:40:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01SELHAM": {
@@ -357,7 +384,7 @@
     "start_date": "2026-12-01T10:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01SHERIN": {
@@ -429,7 +456,7 @@
     "start_date": "2026-12-01T09:15:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01VILAGU": {
@@ -456,7 +483,7 @@
     "start_date": "2026-12-01T10:00:00Z",
     "type": "tennis_tournament_singles"
    },
-   "status": null,
+   "status": "not_started",
    "stop_at": null
   },
   "KXATPCHALLENGERMATCH-26DEC01YILARZ": {
@@ -14113,57 +14140,107 @@
    "stop_at": "2026-10-31T03:59:26+00:00"
   }
  },
- "last_poll": "2026-12-01T07:14:37+00:00",
+ "last_poll": "2026-12-01T08:49:27+00:00",
  "markets": {
+  "KXATPCHALLENGERMATCH-26DEC01ABOALV-ABO": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01ABOALV",
+   "join": {
+    "ask": 0.61,
+    "ask_ahead": 140.39,
+    "ask_depth": 140.39,
+    "bid": 0.6,
+    "bid_ahead": 5.0,
+    "bid_depth": 5.0
+   },
+   "last_trade_ts": null,
+   "player": "Valerio Aboian",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.61,
+    "best_bid": 0.6,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 0.01
+  },
+  "KXATPCHALLENGERMATCH-26DEC01ABOALV-ALV": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01ABOALV",
+   "join": {
+    "ask": 0.4,
+    "ask_ahead": 59.09,
+    "ask_depth": 59.09,
+    "bid": 0.39,
+    "bid_ahead": 3.89,
+    "bid_depth": 3.89
+   },
+   "last_trade_ts": null,
+   "player": "Mateus Alves",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.4,
+    "best_bid": 0.39,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 1.0
+  },
   "KXATPCHALLENGERMATCH-26DEC01ALBILK-ALB": {
    "cutoff": "2026-12-01T08:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01ALBILK",
    "join": {
     "ask": 0.58,
-    "ask_ahead": 341.4299999999999,
-    "ask_depth": 5653.89,
+    "ask_ahead": 0.0,
+    "ask_depth": 9372.1,
     "bid": 0.57,
     "bid_ahead": 2430.57,
-    "bid_depth": 3803.69
+    "bid_depth": 3576.57
    },
-   "last_trade_ts": "2026-12-01T07:01:34.489645Z",
+   "last_trade_ts": "2026-12-01T08:21:30.887919Z",
    "player": "Radu Albot",
    "pos": {
     "0.03": -18.41,
     "0.05": 0.0,
-    "join": -54.61
+    "join": -158.29000000000002
    },
    "snapshot": {
     "best_ask": 0.58,
     "best_bid": 0.57,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 1596.24
+   "volume": 5037.29
   },
   "KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK": {
    "cutoff": "2026-12-01T08:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01ALBILK",
    "join": {
     "ask": 0.43,
-    "ask_ahead": 2836.85,
-    "ask_depth": 4567.05,
+    "ask_ahead": 2256.0800000000004,
+    "ask_depth": 3675.92,
     "bid": 0.42,
     "bid_ahead": 0.0,
-    "bid_depth": 2812.53
+    "bid_depth": 2666.37
    },
-   "last_trade_ts": "2026-12-01T07:12:47.171933Z",
+   "last_trade_ts": "2026-12-01T08:26:59.520544Z",
    "player": "Cem Ilkel",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -35.64000000000001
+    "join": 80.37
    },
    "snapshot": {
     "best_ask": 0.43,
     "best_bid": 0.42,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 3506.03
+   "volume": 8904.2
   },
   "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB": {
    "cutoff": "2026-12-01T16:09:00+00:00",
@@ -14171,10 +14248,10 @@
    "join": {
     "ask": 0.71,
     "ask_ahead": 372.0,
-    "ask_depth": 372.0,
-    "bid": 0.67,
-    "bid_ahead": 1.0,
-    "bid_depth": 26.0
+    "ask_depth": 529.1,
+    "bid": 0.68,
+    "bid_ahead": 5.0,
+    "bid_depth": 5.0
    },
    "last_trade_ts": "2026-12-01T04:24:00.738013Z",
    "player": "Luciano Emanuel Ambrogi",
@@ -14185,8 +14262,8 @@
    },
    "snapshot": {
     "best_ask": 0.71,
-    "best_bid": 0.67,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.68,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 10.0
   },
@@ -14196,10 +14273,10 @@
    "join": {
     "ask": 0.3,
     "ask_ahead": 7.0,
-    "ask_depth": 7.0,
+    "ask_depth": 37.0,
     "bid": 0.28,
-    "bid_ahead": 16.0,
-    "bid_depth": 17.0
+    "bid_ahead": 5.0,
+    "bid_depth": 30.0
    },
    "last_trade_ts": "2026-12-01T05:29:55.644767Z",
    "player": "Samuel Heredia",
@@ -14211,34 +14288,84 @@
    "snapshot": {
     "best_ask": 0.3,
     "best_bid": 0.28,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 15.25
+  },
+  "KXATPCHALLENGERMATCH-26DEC01ANDROD-AND": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01ANDROD",
+   "join": {
+    "ask": 0.65,
+    "ask_ahead": 73.15,
+    "ask_depth": 94.3,
+    "bid": 0.61,
+    "bid_ahead": 15.0,
+    "bid_depth": 33.0
+   },
+   "last_trade_ts": null,
+   "player": "Lucas Andrade Da Silva",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.65,
+    "best_bid": 0.61,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 0.0
+  },
+  "KXATPCHALLENGERMATCH-26DEC01ANDROD-ROD": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01ANDROD",
+   "join": {
+    "ask": 0.37,
+    "ask_ahead": 81.72,
+    "ask_depth": 121.72,
+    "bid": 0.33,
+    "bid_ahead": 11.0,
+    "bid_depth": 116.0
+   },
+   "last_trade_ts": null,
+   "player": "Johan Alexander Rodriguez Rodriguez",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.37,
+    "best_bid": 0.33,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 0.0
   },
   "KXATPCHALLENGERMATCH-26DEC01BARBEC-BAR": {
    "cutoff": "2026-12-01T17:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BARBEC",
    "join": {
-    "ask": 0.84,
-    "ask_ahead": 0.0,
-    "ask_depth": 34.0,
+    "ask": 0.85,
+    "ask_ahead": 141.07,
+    "ask_depth": 142.07,
     "bid": 0.83,
     "bid_ahead": 4.0,
     "bid_depth": 4.0
    },
-   "last_trade_ts": "2026-12-01T05:42:31.297504Z",
+   "last_trade_ts": "2026-12-01T08:46:02.555422Z",
    "player": "Javier Barranco Cosano",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -35.65
+    "join": -66.58
    },
    "snapshot": {
-    "best_ask": 0.84,
+    "best_ask": 0.85,
     "best_bid": 0.83,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 309.01
+   "volume": 358.94
   },
   "KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC": {
    "cutoff": "2026-12-01T17:19:00+00:00",
@@ -14247,9 +14374,9 @@
     "ask": 0.17,
     "ask_ahead": 3.0,
     "ask_depth": 67.0,
-    "bid": 0.14,
-    "bid_ahead": 23.0,
-    "bid_depth": 23.0
+    "bid": 0.13,
+    "bid_ahead": 63.0,
+    "bid_depth": 63.0
    },
    "last_trade_ts": null,
    "player": "Ignacio Antonio Becerra Otarola",
@@ -14260,8 +14387,8 @@
    },
    "snapshot": {
     "best_ask": 0.17,
-    "best_bid": 0.14,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.13,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -14269,64 +14396,64 @@
    "cutoff": "2026-12-01T08:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BARDUR",
    "join": {
-    "ask": 0.55,
-    "ask_ahead": 2164.5900000000006,
-    "ask_depth": 2197.53,
-    "bid": 0.54,
-    "bid_ahead": 876.0,
-    "bid_depth": 1176.02
+    "ask": 0.56,
+    "ask_ahead": 1967.4,
+    "ask_depth": 5554.57,
+    "bid": 0.55,
+    "bid_ahead": 442.03,
+    "bid_depth": 653.03
    },
-   "last_trade_ts": "2026-12-01T07:09:46.7307Z",
+   "last_trade_ts": "2026-12-01T08:38:42.006923Z",
    "player": "Petr Bar Biryukov",
    "pos": {
     "0.03": 3.86,
     "0.05": 0.0,
-    "join": -256.9100000000002
+    "join": -300.0
    },
    "snapshot": {
-    "best_ask": 0.55,
-    "best_bid": 0.54,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.56,
+    "best_bid": 0.55,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 5001.09
+   "volume": 8636.95
   },
   "KXATPCHALLENGERMATCH-26DEC01BARDUR-DUR": {
    "cutoff": "2026-12-01T08:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BARDUR",
    "join": {
     "ask": 0.46,
-    "ask_ahead": 1.0,
-    "ask_depth": 2258.0,
+    "ask_ahead": 0.0,
+    "ask_depth": 4561.75,
     "bid": 0.45,
-    "bid_ahead": 1256.97,
-    "bid_depth": 1568.11
+    "bid_ahead": 317.97,
+    "bid_depth": 317.97
    },
-   "last_trade_ts": "2026-12-01T04:56:09.062794Z",
+   "last_trade_ts": "2026-12-01T08:11:11.278732Z",
    "player": "Viktor Durasovic",
    "pos": {
     "0.03": -43.82,
     "0.05": -42.0,
-    "join": -116.5
+    "join": -216.5
    },
    "snapshot": {
     "best_ask": 0.46,
     "best_bid": 0.45,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 471.21
+   "volume": 601.15
   },
   "KXATPCHALLENGERMATCH-26DEC01BENKAN-BEN": {
    "cutoff": "2026-12-01T10:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BENKAN",
    "join": {
     "ask": 0.73,
-    "ask_ahead": 67.0,
-    "ask_depth": 10940.01,
+    "ask_ahead": 65.8,
+    "ask_depth": 5047.09,
     "bid": 0.72,
     "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "bid_depth": 105.0
    },
-   "last_trade_ts": "2026-12-01T05:45:18.750647Z",
+   "last_trade_ts": "2026-12-01T08:12:44.417087Z",
    "player": "Karim Bennani",
    "pos": {
     "0.03": 0.0,
@@ -14336,22 +14463,22 @@
    "snapshot": {
     "best_ask": 0.73,
     "best_bid": 0.72,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 101.3
+   "volume": 114.3
   },
   "KXATPCHALLENGERMATCH-26DEC01BENKAN-KAN": {
    "cutoff": "2026-12-01T10:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BENKAN",
    "join": {
     "ask": 0.28,
-    "ask_ahead": 746.32,
-    "ask_depth": 746.32,
+    "ask_ahead": 646.32,
+    "ask_depth": 1149.0,
     "bid": 0.27,
     "bid_ahead": 2467.98,
-    "bid_depth": 2467.98
+    "bid_depth": 3023.23
    },
-   "last_trade_ts": "2026-11-30T23:15:44.373162Z",
+   "last_trade_ts": "2026-12-01T07:28:35.66911Z",
    "player": "Omar Kandil",
    "pos": {
     "0.03": 0.0,
@@ -14361,72 +14488,72 @@
    "snapshot": {
     "best_ask": 0.28,
     "best_bid": 0.27,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 404.14
+   "volume": 504.14
   },
   "KXATPCHALLENGERMATCH-26DEC01BINZHU-BIN": {
    "cutoff": "2026-12-01T08:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BINZHU",
    "join": {
-    "ask": 0.53,
-    "ask_ahead": 0.0,
-    "ask_depth": 671.0,
-    "bid": 0.52,
-    "bid_ahead": 0.02,
-    "bid_depth": 0.02
+    "ask": 0.58,
+    "ask_ahead": 13.01,
+    "ask_depth": 202.67,
+    "bid": 0.57,
+    "bid_ahead": 0.0,
+    "bid_depth": 0.0
    },
-   "last_trade_ts": "2026-12-01T07:02:16.372922Z",
+   "last_trade_ts": "2026-12-01T08:43:59.719625Z",
    "player": "Alexander Binda",
    "pos": {
-    "0.03": 0.0,
+    "0.03": -17.23,
     "0.05": 0.0,
-    "join": -265.27
+    "join": -300.0
    },
    "snapshot": {
-    "best_ask": 0.53,
-    "best_bid": 0.52,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.58,
+    "best_bid": 0.57,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 3252.36
+   "volume": 5883.46
   },
   "KXATPCHALLENGERMATCH-26DEC01BINZHU-ZHU": {
    "cutoff": "2026-12-01T08:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BINZHU",
    "join": {
-    "ask": 0.49,
-    "ask_ahead": 250.0,
-    "ask_depth": 250.0,
-    "bid": 0.48,
-    "bid_ahead": 85.0,
-    "bid_depth": 85.0
+    "ask": 0.43,
+    "ask_ahead": 91.57,
+    "ask_depth": 124.82,
+    "bid": 0.42,
+    "bid_ahead": 131.01,
+    "bid_depth": 131.01
    },
-   "last_trade_ts": "2026-12-01T07:07:02.894971Z",
+   "last_trade_ts": "2026-12-01T08:44:54.169717Z",
    "player": "Maxim Zhukov",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -246.12
+    "join": 74.48999999999997
    },
    "snapshot": {
-    "best_ask": 0.49,
-    "best_bid": 0.48,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.43,
+    "best_bid": 0.42,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 4215.22
+   "volume": 6414.48
   },
   "KXATPCHALLENGERMATCH-26DEC01BROSOT-BRO": {
    "cutoff": "2026-12-01T17:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BROSOT",
    "join": {
     "ask": 0.12,
-    "ask_ahead": 72.0,
-    "ask_depth": 77.0,
+    "ask_ahead": 43.0,
+    "ask_depth": 78.0,
     "bid": 0.07,
-    "bid_ahead": 5.0,
-    "bid_depth": 10.0
+    "bid_ahead": 133.0,
+    "bid_depth": 133.0
    },
-   "last_trade_ts": null,
+   "last_trade_ts": "2026-12-01T08:18:48.258714Z",
    "player": "Preston Brown",
    "pos": {
     "0.03": 0.0,
@@ -14436,9 +14563,9 @@
    "snapshot": {
     "best_ask": 0.12,
     "best_bid": 0.07,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 0.0
+   "volume": 17.0
   },
   "KXATPCHALLENGERMATCH-26DEC01BROSOT-SOT": {
    "cutoff": "2026-12-01T17:19:00+00:00",
@@ -14446,10 +14573,10 @@
    "join": {
     "ask": 0.92,
     "ask_ahead": 4.0,
-    "ask_depth": 59.0,
+    "ask_depth": 139.0,
     "bid": 0.87,
-    "bid_ahead": 5.0,
-    "bid_depth": 16.0
+    "bid_ahead": 65.0,
+    "bid_depth": 65.0
    },
    "last_trade_ts": null,
    "player": "Matias Soto",
@@ -14461,7 +14588,7 @@
    "snapshot": {
     "best_ask": 0.92,
     "best_bid": 0.87,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -14470,13 +14597,13 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01BRUSAV",
    "join": {
     "ask": 0.78,
-    "ask_ahead": 108.0,
-    "ask_depth": 5671.0,
+    "ask_ahead": 99.0,
+    "ask_depth": 1788.0,
     "bid": 0.77,
     "bid_ahead": 587.15,
-    "bid_depth": 1983.09
+    "bid_depth": 1681.09
    },
-   "last_trade_ts": "2026-11-30T23:26:15.050233Z",
+   "last_trade_ts": "2026-12-01T08:02:49.682913Z",
    "player": "Petr Brunclik",
    "pos": {
     "0.03": 0.0,
@@ -14486,22 +14613,22 @@
    "snapshot": {
     "best_ask": 0.78,
     "best_bid": 0.77,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 279.86
+   "volume": 291.86
   },
   "KXATPCHALLENGERMATCH-26DEC01BRUSAV-SAV": {
    "cutoff": "2026-12-01T09:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01BRUSAV",
    "join": {
     "ask": 0.23,
-    "ask_ahead": 597.42,
-    "ask_depth": 3282.42,
+    "ask_ahead": 516.88,
+    "ask_depth": 3308.06,
     "bid": 0.22,
-    "bid_ahead": 2073.0,
-    "bid_depth": 3073.0
+    "bid_ahead": 1040.0,
+    "bid_depth": 1040.0
    },
-   "last_trade_ts": "2026-12-01T06:49:12.48129Z",
+   "last_trade_ts": "2026-12-01T08:21:33.706572Z",
    "player": "Michael Savano",
    "pos": {
     "0.03": -13.0,
@@ -14511,9 +14638,9 @@
    "snapshot": {
     "best_ask": 0.23,
     "best_bid": 0.22,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 5570.73
+   "volume": 5653.23
   },
   "KXATPCHALLENGERMATCH-26DEC01CLAALV-ALV": {
    "cutoff": "2026-12-01T16:09:00+00:00",
@@ -14523,8 +14650,8 @@
     "ask_ahead": 9.06,
     "ask_depth": 14.06,
     "bid": 0.07,
-    "bid_ahead": 100.0,
-    "bid_depth": 100.0
+    "bid_ahead": 60.0,
+    "bid_depth": 60.0
    },
    "last_trade_ts": "2026-12-01T05:26:18.389982Z",
    "player": "Patricio Alvarado",
@@ -14536,7 +14663,7 @@
    "snapshot": {
     "best_ask": 0.1,
     "best_bid": 0.07,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 195.16
   },
@@ -14544,12 +14671,12 @@
    "cutoff": "2026-12-01T16:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01CLAALV",
    "join": {
-    "ask": 0.93,
-    "ask_ahead": 88.0,
-    "ask_depth": 443.0,
+    "ask": 0.91,
+    "ask_ahead": 165.0,
+    "ask_depth": 165.0,
     "bid": 0.87,
     "bid_ahead": 18.0,
-    "bid_depth": 125.0
+    "bid_depth": 38.0
    },
    "last_trade_ts": null,
    "player": "Lorenzo Claverie",
@@ -14559,9 +14686,9 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.93,
+    "best_ask": 0.91,
     "best_bid": 0.87,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -14571,10 +14698,10 @@
    "join": {
     "ask": 0.39,
     "ask_ahead": 4.080000000000012,
-    "ask_depth": 3236.31,
+    "ask_depth": 3643.96,
     "bid": 0.38,
     "bid_ahead": 2.62,
-    "bid_depth": 2.62
+    "bid_depth": 434.62
    },
    "last_trade_ts": "2026-12-01T04:00:06.238205Z",
    "player": "Daniel de Jonge",
@@ -14586,7 +14713,7 @@
    "snapshot": {
     "best_ask": 0.39,
     "best_bid": 0.38,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 99.26
   },
@@ -14595,38 +14722,38 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01DEVIS",
    "join": {
     "ask": 0.62,
-    "ask_ahead": 28.0,
-    "ask_depth": 182.0,
+    "ask_ahead": 0.0,
+    "ask_depth": 504.16,
     "bid": 0.61,
     "bid_ahead": 916.0,
-    "bid_depth": 1225.0
+    "bid_depth": 1591.0
    },
-   "last_trade_ts": "2026-12-01T05:26:12.602262Z",
+   "last_trade_ts": "2026-12-01T08:44:54.821049Z",
    "player": "Niels Visker",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -152.0
+    "join": -175.84
    },
    "snapshot": {
     "best_ask": 0.62,
     "best_bid": 0.61,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 4536.87
+   "volume": 4588.71
   },
   "KXATPCHALLENGERMATCH-26DEC01DICFER-DIC": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01DICFER",
    "join": {
     "ask": 0.5,
-    "ask_ahead": 10.0,
+    "ask_ahead": 5.0,
     "ask_depth": 10.0,
     "bid": 0.49,
-    "bid_ahead": 2.0,
-    "bid_depth": 3.0
+    "bid_ahead": 0.0,
+    "bid_depth": 5.0
    },
-   "last_trade_ts": "2026-12-01T06:41:00.924558Z",
+   "last_trade_ts": "2026-12-01T07:46:51.400457Z",
    "player": "Ryan Dickerson",
    "pos": {
     "0.03": 0.0,
@@ -14636,20 +14763,20 @@
    "snapshot": {
     "best_ask": 0.5,
     "best_bid": 0.49,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 383.93
+   "volume": 421.84
   },
   "KXATPCHALLENGERMATCH-26DEC01DICFER-FER": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01DICFER",
    "join": {
-    "ask": 0.51,
-    "ask_ahead": 2.0,
-    "ask_depth": 89.8,
+    "ask": 0.5,
+    "ask_ahead": 49.0,
+    "ask_depth": 49.0,
     "bid": 0.49,
     "bid_ahead": 1.0,
-    "bid_depth": 1.0
+    "bid_depth": 6.0
    },
    "last_trade_ts": "2026-12-01T05:59:16.899244Z",
    "player": "Bruno Fernandez",
@@ -14659,9 +14786,9 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.51,
+    "best_ask": 0.5,
     "best_bid": 0.49,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 27.9
   },
@@ -14674,7 +14801,7 @@
     "ask_depth": 90.0,
     "bid": 0.16,
     "bid_ahead": 2.0,
-    "bid_depth": 46.0
+    "bid_depth": 32.0
    },
    "last_trade_ts": null,
    "player": "Bautista de la Pena",
@@ -14686,7 +14813,7 @@
    "snapshot": {
     "best_ask": 0.2,
     "best_bid": 0.16,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -14695,11 +14822,11 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01DREDE",
    "join": {
     "ask": 0.81,
-    "ask_ahead": 26.0,
-    "ask_depth": 60.0,
-    "bid": 0.79,
-    "bid_ahead": 2.0,
-    "bid_depth": 28.0
+    "ask_ahead": 0.0,
+    "ask_depth": 0.0,
+    "bid": 0.8,
+    "bid_ahead": 0.0,
+    "bid_depth": 2.0
    },
    "last_trade_ts": "2026-12-01T07:02:09.339879Z",
    "player": "Ivan Dreycopp",
@@ -14710,8 +14837,8 @@
    },
    "snapshot": {
     "best_ask": 0.81,
-    "best_bid": 0.79,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.8,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 114.09
   },
@@ -14724,7 +14851,7 @@
     "ask_depth": 50.0,
     "bid": 0.65,
     "bid_ahead": 1.0,
-    "bid_depth": 174.0
+    "bid_depth": 74.0
    },
    "last_trade_ts": "2026-11-30T23:45:50.161923Z",
    "player": "Matyas Cerny",
@@ -14736,7 +14863,7 @@
    "snapshot": {
     "best_ask": 0.67,
     "best_bid": 0.65,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 32.66
   },
@@ -14746,10 +14873,10 @@
    "join": {
     "ask": 0.33,
     "ask_ahead": 1.0,
-    "ask_depth": 17.0,
+    "ask_depth": 13.0,
     "bid": 0.32,
     "bid_ahead": 1.06,
-    "bid_depth": 51.06
+    "bid_depth": 41.06
    },
    "last_trade_ts": "2026-12-01T03:06:56.663748Z",
    "player": "Yurii Dzhavakian",
@@ -14761,7 +14888,7 @@
    "snapshot": {
     "best_ask": 0.33,
     "best_bid": 0.32,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 146.26
   },
@@ -14774,7 +14901,7 @@
     "ask_depth": 58.0,
     "bid": 0.15,
     "bid_ahead": 39.0,
-    "bid_depth": 1440.0
+    "bid_depth": 2396.35
    },
    "last_trade_ts": "2026-12-01T04:56:02.396024Z",
    "player": "Marwan Ehab",
@@ -14786,7 +14913,7 @@
    "snapshot": {
     "best_ask": 0.16,
     "best_bid": 0.15,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 3295.21
   },
@@ -14796,10 +14923,10 @@
    "join": {
     "ask": 0.85,
     "ask_ahead": 0.0,
-    "ask_depth": 2347.69,
+    "ask_depth": 9723.15,
     "bid": 0.84,
-    "bid_ahead": 105.05,
-    "bid_depth": 264.05
+    "bid_ahead": 5.0,
+    "bid_depth": 5.0
    },
    "last_trade_ts": "2026-12-01T06:46:04.196214Z",
    "player": "Ivan Marrero Curbelo",
@@ -14811,7 +14938,7 @@
    "snapshot": {
     "best_ask": 0.85,
     "best_bid": 0.84,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 208.16
   },
@@ -14821,10 +14948,10 @@
    "join": {
     "ask": 0.23,
     "ask_ahead": 25.95,
-    "ask_depth": 63.95,
+    "ask_depth": 68.95,
     "bid": 0.21,
-    "bid_ahead": 173.0,
-    "bid_depth": 178.0
+    "bid_ahead": 5.0,
+    "bid_depth": 5.0
    },
    "last_trade_ts": null,
    "player": "Thomas Fancutt",
@@ -14836,7 +14963,7 @@
    "snapshot": {
     "best_ask": 0.23,
     "best_bid": 0.21,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -14847,7 +14974,7 @@
     "ask": 0.78,
     "ask_ahead": 431.0,
     "ask_depth": 436.0,
-    "bid": 0.76,
+    "bid": 0.77,
     "bid_ahead": 39.0,
     "bid_depth": 39.0
    },
@@ -14860,8 +14987,8 @@
    },
    "snapshot": {
     "best_ask": 0.78,
-    "best_bid": 0.76,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.77,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 4.53
   },
@@ -14869,51 +14996,51 @@
    "cutoff": "2026-12-01T11:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01FELDUR",
    "join": {
-    "ask": 0.21,
-    "ask_ahead": 7.105427357601002e-15,
-    "ask_depth": 124.0,
-    "bid": 0.2,
-    "bid_ahead": 200.0,
-    "bid_depth": 1680.58
+    "ask": 0.22,
+    "ask_ahead": 659.0,
+    "ask_depth": 659.0,
+    "bid": 0.21,
+    "bid_ahead": 1020.78,
+    "bid_depth": 1060.78
    },
-   "last_trade_ts": "2026-12-01T06:25:08.366542Z",
+   "last_trade_ts": "2026-12-01T08:38:08.423942Z",
    "player": "Tuncay Duran",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -125.32000000000001
+    "join": -249.1
    },
    "snapshot": {
-    "best_ask": 0.21,
-    "best_bid": 0.2,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.22,
+    "best_bid": 0.21,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 803.69
+   "volume": 1119.1
   },
   "KXATPCHALLENGERMATCH-26DEC01FELDUR-FEL": {
    "cutoff": "2026-12-01T11:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01FELDUR",
    "join": {
-    "ask": 0.8,
-    "ask_ahead": 316.62,
-    "ask_depth": 2876.38,
-    "bid": 0.79,
-    "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "ask": 0.79,
+    "ask_ahead": 1115.0,
+    "ask_depth": 1146.44,
+    "bid": 0.78,
+    "bid_ahead": 543.76,
+    "bid_depth": 543.76
    },
-   "last_trade_ts": null,
+   "last_trade_ts": "2026-12-01T08:15:08.810282Z",
    "player": "Kilian Feldbausch",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": 5.0
    },
    "snapshot": {
-    "best_ask": 0.8,
-    "best_bid": 0.79,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.79,
+    "best_bid": 0.78,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 7.06
+   "volume": 12.06
   },
   "KXATPCHALLENGERMATCH-26DEC01FERBRA-BRA": {
    "cutoff": "2026-12-01T14:59:00+00:00",
@@ -14923,8 +15050,8 @@
     "ask_ahead": 4.0,
     "ask_depth": 5.0,
     "bid": 0.07,
-    "bid_ahead": 81.0,
-    "bid_depth": 81.0
+    "bid_ahead": 10.0,
+    "bid_depth": 70.0
    },
    "last_trade_ts": null,
    "player": "Victor Braga",
@@ -14936,7 +15063,7 @@
    "snapshot": {
     "best_ask": 0.1,
     "best_bid": 0.07,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 1.08
   },
@@ -14945,13 +15072,13 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01FERBRA",
    "join": {
     "ask": 0.91,
-    "ask_ahead": 3.99,
-    "ask_depth": 9.99,
+    "ask_ahead": 3.89,
+    "ask_depth": 6.0,
     "bid": 0.88,
     "bid_ahead": 1.0,
     "bid_depth": 1.0
    },
-   "last_trade_ts": "2026-12-01T05:21:36.913596Z",
+   "last_trade_ts": "2026-12-01T08:17:23.340368Z",
    "player": "Diego Fernandez Flores",
    "pos": {
     "0.03": 0.0,
@@ -14961,9 +15088,59 @@
    "snapshot": {
     "best_ask": 0.91,
     "best_bid": 0.88,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1.09
+   "volume": 1.19
+  },
+  "KXATPCHALLENGERMATCH-26DEC01GANAGA-AGA": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01GANAGA",
+   "join": {
+    "ask": 0.72,
+    "ask_ahead": 6.0,
+    "ask_depth": 6.0,
+    "bid": 0.68,
+    "bid_ahead": 10.0,
+    "bid_depth": 10.0
+   },
+   "last_trade_ts": null,
+   "player": "Franco Agamenone",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.72,
+    "best_bid": 0.68,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 0.0
+  },
+  "KXATPCHALLENGERMATCH-26DEC01GANAGA-GAN": {
+   "cutoff": "2026-12-01T19:09:00+00:00",
+   "event": "KXATPCHALLENGERMATCH-26DEC01GANAGA",
+   "join": {
+    "ask": 0.29,
+    "ask_ahead": 1.08,
+    "ask_depth": 71.57,
+    "bid": 0.26,
+    "bid_ahead": 2.0,
+    "bid_depth": 7.0
+   },
+   "last_trade_ts": null,
+   "player": "Adhithya Ganesan",
+   "pos": {
+    "0.03": 0.0,
+    "0.05": 0.0,
+    "join": 0.0
+   },
+   "snapshot": {
+    "best_ask": 0.29,
+    "best_bid": 0.26,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
+   },
+   "volume": 0.0
   },
   "KXATPCHALLENGERMATCH-26DEC01GEEVAS-GEE": {
    "cutoff": "2026-12-01T09:09:00+00:00",
@@ -14971,10 +15148,10 @@
    "join": {
     "ask": 0.56,
     "ask_ahead": 6112.96,
-    "ask_depth": 8184.96,
+    "ask_depth": 7924.69,
     "bid": 0.55,
     "bid_ahead": 658.03,
-    "bid_depth": 2725.03
+    "bid_depth": 2447.12
    },
    "last_trade_ts": "2026-12-01T07:02:41.778138Z",
    "player": "Michael Geerts",
@@ -14986,7 +15163,7 @@
    "snapshot": {
     "best_ask": 0.56,
     "best_bid": 0.55,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 2778.66
   },
@@ -14995,13 +15172,13 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01GEEVAS",
    "join": {
     "ask": 0.45,
-    "ask_ahead": 597.9499999999999,
-    "ask_depth": 3054.47,
+    "ask_ahead": 516.5499999999998,
+    "ask_depth": 2787.05,
     "bid": 0.44,
-    "bid_ahead": 2258.02,
-    "bid_depth": 2258.02
+    "bid_ahead": 2256.34,
+    "bid_depth": 2556.34
    },
-   "last_trade_ts": "2026-12-01T07:03:20.50662Z",
+   "last_trade_ts": "2026-12-01T08:43:05.573281Z",
    "player": "Jacopo Vasami",
    "pos": {
     "0.03": -5.16,
@@ -15011,20 +15188,20 @@
    "snapshot": {
     "best_ask": 0.45,
     "best_bid": 0.44,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 21448.38
+   "volume": 21651.75
   },
   "KXATPCHALLENGERMATCH-26DEC01GOMMEL-GOM": {
    "cutoff": "2026-12-01T17:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01GOMMEL",
    "join": {
-    "ask": 0.1,
-    "ask_ahead": 66.0,
-    "ask_depth": 66.0,
-    "bid": 0.06,
-    "bid_ahead": 0.0,
-    "bid_depth": 10.0
+    "ask": 0.08,
+    "ask_ahead": 7.0,
+    "ask_depth": 7.0,
+    "bid": 0.07,
+    "bid_ahead": 7.0,
+    "bid_depth": 7.0
    },
    "last_trade_ts": "2026-12-01T06:59:50.8116Z",
    "player": "Juan Sebastian Gomez",
@@ -15034,9 +15211,9 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.1,
-    "best_bid": 0.06,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.08,
+    "best_bid": 0.07,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 32.76
   },
@@ -15045,11 +15222,11 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01GOMMEL",
    "join": {
     "ask": 0.93,
-    "ask_ahead": 103.99,
-    "ask_depth": 158.99,
-    "bid": 0.9,
-    "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "ask_ahead": 38.0,
+    "ask_depth": 159.0,
+    "bid": 0.92,
+    "bid_ahead": 0.0,
+    "bid_depth": 0.0
    },
    "last_trade_ts": "2026-12-01T06:45:14.474802Z",
    "player": "Felipe Meligeni Alves",
@@ -15060,8 +15237,8 @@
    },
    "snapshot": {
     "best_ask": 0.93,
-    "best_bid": 0.9,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.92,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 26.43
   },
@@ -15069,26 +15246,26 @@
    "cutoff": "2026-12-01T09:39:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01GUTFAU",
    "join": {
-    "ask": 0.86,
-    "ask_ahead": 0.09999999999999999,
-    "ask_depth": 861.0,
-    "bid": 0.85,
-    "bid_ahead": 460.0,
-    "bid_depth": 1607.84
+    "ask": 0.87,
+    "ask_ahead": 1084.0,
+    "ask_depth": 1091.01,
+    "bid": 0.86,
+    "bid_ahead": 1000.82,
+    "bid_depth": 1302.91
    },
-   "last_trade_ts": "2026-12-01T06:39:50.080266Z",
+   "last_trade_ts": "2026-12-01T07:44:42.247693Z",
    "player": "Thomas Faurel",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -11.61
+    "join": -66.52
    },
    "snapshot": {
-    "best_ask": 0.86,
-    "best_bid": 0.85,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.87,
+    "best_bid": 0.86,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 455.17
+   "volume": 2771.94
   },
   "KXATPCHALLENGERMATCH-26DEC01GUTFAU-GUT": {
    "cutoff": "2026-12-01T09:39:00+00:00",
@@ -15096,10 +15273,10 @@
    "join": {
     "ask": 0.14,
     "ask_ahead": 62.0,
-    "ask_depth": 93.0,
+    "ask_depth": 2554.63,
     "bid": 0.13,
     "bid_ahead": 24.0,
-    "bid_depth": 3295.0
+    "bid_depth": 1097.01
    },
    "last_trade_ts": "2026-12-01T06:02:38.833718Z",
    "player": "Niklas Guttau",
@@ -15111,7 +15288,7 @@
    "snapshot": {
     "best_ask": 0.14,
     "best_bid": 0.13,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 305.32
   },
@@ -15120,38 +15297,38 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01HEMMIY",
    "join": {
     "ask": 0.55,
-    "ask_ahead": 160.87000000000003,
-    "ask_depth": 475.46,
-    "bid": 0.54,
-    "bid_ahead": 0.0,
-    "bid_depth": 0.02
+    "ask_ahead": 55.01,
+    "ask_depth": 55.01,
+    "bid": 0.52,
+    "bid_ahead": 234.0,
+    "bid_depth": 236.0
    },
-   "last_trade_ts": "2026-12-01T06:58:16.885074Z",
+   "last_trade_ts": "2026-12-01T08:39:55.360005Z",
    "player": "Calvin Hemery",
    "pos": {
     "0.03": -7.36,
     "0.05": -7.36,
-    "join": -177.89999999999998
+    "join": -300.0
    },
    "snapshot": {
     "best_ask": 0.55,
-    "best_bid": 0.54,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.52,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 2432.12
+   "volume": 3389.23
   },
   "KXATPCHALLENGERMATCH-26DEC01HEMMIY-MIY": {
    "cutoff": "2026-12-01T09:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01HEMMIY",
    "join": {
     "ask": 0.46,
-    "ask_ahead": 66.21,
-    "ask_depth": 1673.94,
+    "ask_ahead": 32.69999999999999,
+    "ask_depth": 139.46,
     "bid": 0.45,
     "bid_ahead": 56.0,
-    "bid_depth": 350.0
+    "bid_depth": 56.0
    },
-   "last_trade_ts": "2026-12-01T07:13:40.106031Z",
+   "last_trade_ts": "2026-12-01T08:27:38.818775Z",
    "player": "Kenta Miyoshi (b. 2004)",
    "pos": {
     "0.03": -48.04,
@@ -15161,47 +15338,47 @@
    "snapshot": {
     "best_ask": 0.46,
     "best_bid": 0.45,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 7384.37
+   "volume": 7438.82
   },
   "KXATPCHALLENGERMATCH-26DEC01HUSMAR-HUS": {
    "cutoff": "2026-12-01T10:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01HUSMAR",
    "join": {
-    "ask": 0.75,
-    "ask_ahead": 43.8,
-    "ask_depth": 2517.48,
-    "bid": 0.74,
-    "bid_ahead": 438.0,
-    "bid_depth": 483.0
+    "ask": 0.74,
+    "ask_ahead": 1127.21,
+    "ask_depth": 1249.21,
+    "bid": 0.73,
+    "bid_ahead": 587.92,
+    "bid_depth": 587.92
    },
-   "last_trade_ts": "2026-12-01T06:52:02.495176Z",
+   "last_trade_ts": "2026-12-01T08:12:41.61044Z",
    "player": "Giles Hussey",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": 5.0
    },
    "snapshot": {
-    "best_ask": 0.75,
-    "best_bid": 0.74,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.74,
+    "best_bid": 0.73,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 245.52
+   "volume": 282.73
   },
   "KXATPCHALLENGERMATCH-26DEC01HUSMAR-MAR": {
    "cutoff": "2026-12-01T10:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01HUSMAR",
    "join": {
-    "ask": 0.25,
-    "ask_ahead": 43.62,
-    "ask_depth": 84.76,
-    "bid": 0.24,
-    "bid_ahead": 438.0,
-    "bid_depth": 2839.29
+    "ask": 0.27,
+    "ask_ahead": 1206.2,
+    "ask_depth": 1206.2,
+    "bid": 0.26,
+    "bid_ahead": 890.0,
+    "bid_depth": 1140.0
    },
-   "last_trade_ts": "2026-12-01T06:00:06.003846Z",
+   "last_trade_ts": "2026-12-01T07:55:45.45865Z",
    "player": "Wojciech Marek",
    "pos": {
     "0.03": 0.0,
@@ -15209,11 +15386,11 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.25,
-    "best_bid": 0.24,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.27,
+    "best_bid": 0.26,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 314.24
+   "volume": 314.41
   },
   "KXATPCHALLENGERMATCH-26DEC01IVAYEV-IVA": {
    "cutoff": "2026-12-01T09:39:00+00:00",
@@ -15221,10 +15398,10 @@
    "join": {
     "ask": 0.54,
     "ask_ahead": 0.0,
-    "ask_depth": 7250.92,
+    "ask_depth": 2023.62,
     "bid": 0.53,
     "bid_ahead": 6.84,
-    "bid_depth": 6.84
+    "bid_depth": 931.97
    },
    "last_trade_ts": "2026-12-01T07:04:26.850698Z",
    "player": "Kalin Ivanovski",
@@ -15236,22 +15413,22 @@
    "snapshot": {
     "best_ask": 0.54,
     "best_bid": 0.53,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1599.68
+   "volume": 1617.62
   },
   "KXATPCHALLENGERMATCH-26DEC01IVAYEV-YEV": {
    "cutoff": "2026-12-01T09:39:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01IVAYEV",
    "join": {
     "ask": 0.47,
-    "ask_ahead": 67.97,
-    "ask_depth": 286.23,
+    "ask_ahead": 61.82,
+    "ask_depth": 1268.57,
     "bid": 0.46,
     "bid_ahead": 834.52,
-    "bid_depth": 6364.72
+    "bid_depth": 1524.73
    },
-   "last_trade_ts": "2026-12-01T06:22:32.631137Z",
+   "last_trade_ts": "2026-12-01T07:16:10.920215Z",
    "player": "Denis Yevseyev",
    "pos": {
     "0.03": 0.0,
@@ -15261,9 +15438,9 @@
    "snapshot": {
     "best_ask": 0.47,
     "best_bid": 0.46,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1366.49
+   "volume": 1372.64
   },
   "KXATPCHALLENGERMATCH-26DEC01MAKSCI-MAK": {
    "cutoff": "2026-12-01T08:59:00+00:00",
@@ -15271,10 +15448,10 @@
    "join": {
     "ask": 0.74,
     "ask_ahead": 151.15999999999997,
-    "ask_depth": 3203.51,
+    "ask_depth": 2332.52,
     "bid": 0.73,
     "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "bid_depth": 5.01
    },
    "last_trade_ts": "2026-12-01T06:42:19.566827Z",
    "player": "Peter Makk",
@@ -15286,7 +15463,7 @@
    "snapshot": {
     "best_ask": 0.74,
     "best_bid": 0.73,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 140.5
   },
@@ -15296,10 +15473,10 @@
    "join": {
     "ask": 0.27,
     "ask_ahead": 15.0,
-    "ask_depth": 180.0,
+    "ask_depth": 139.01,
     "bid": 0.26,
     "bid_ahead": 438.0,
-    "bid_depth": 2061.45
+    "bid_depth": 1763.71
    },
    "last_trade_ts": "2026-12-01T00:03:53.594296Z",
    "player": "Matteo Sciahbasi",
@@ -15311,7 +15488,7 @@
    "snapshot": {
     "best_ask": 0.27,
     "best_bid": 0.26,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 130.22
   },
@@ -15321,10 +15498,10 @@
    "join": {
     "ask": 0.4,
     "ask_ahead": 12.0,
-    "ask_depth": 12.0,
+    "ask_depth": 512.0,
     "bid": 0.39,
     "bid_ahead": 438.26,
-    "bid_depth": 1216.0
+    "bid_depth": 5318.56
    },
    "last_trade_ts": "2026-12-01T05:34:41.94731Z",
    "player": "Cannon Kingsley",
@@ -15336,7 +15513,7 @@
    "snapshot": {
     "best_ask": 0.4,
     "best_bid": 0.39,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 1492.39
   },
@@ -15349,7 +15526,7 @@
     "ask_depth": 306.0,
     "bid": 0.59,
     "bid_ahead": 475.08,
-    "bid_depth": 475.08
+    "bid_depth": 1499.08
    },
    "last_trade_ts": "2026-12-01T04:49:30.334203Z",
    "player": "Lui Maxted",
@@ -15361,7 +15538,7 @@
    "snapshot": {
     "best_ask": 0.6,
     "best_bid": 0.59,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 130.29
   },
@@ -15371,10 +15548,10 @@
    "join": {
     "ask": 0.73,
     "ask_ahead": 0.0,
-    "ask_depth": 1059.93,
+    "ask_depth": 1485.39,
     "bid": 0.72,
     "bid_ahead": 4.0,
-    "bid_depth": 577.49
+    "bid_depth": 5.0
    },
    "last_trade_ts": "2026-12-01T06:04:25.482051Z",
    "player": "Aidan McHugh",
@@ -15386,22 +15563,22 @@
    "snapshot": {
     "best_ask": 0.73,
     "best_bid": 0.72,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 48.07
+   "volume": 2612.34
   },
   "KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE": {
    "cutoff": "2026-12-01T08:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01MCHPIE",
    "join": {
     "ask": 0.28,
-    "ask_ahead": 1304.15,
-    "ask_depth": 1326.48,
+    "ask_ahead": 0.0,
+    "ask_depth": 6.0,
     "bid": 0.27,
     "bid_ahead": 2.0,
-    "bid_depth": 45.0
+    "bid_depth": 787.0
    },
-   "last_trade_ts": "2026-12-01T07:02:51.300826Z",
+   "last_trade_ts": "2026-12-01T08:21:28.499047Z",
    "player": "Rares Teodor Pieleanu",
    "pos": {
     "0.03": 0.0,
@@ -15411,9 +15588,9 @@
    "snapshot": {
     "best_ask": 0.28,
     "best_bid": 0.27,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 116.02
+   "volume": 673.91
   },
   "KXATPCHALLENGERMATCH-26DEC01MENCOV-COV": {
    "cutoff": "2026-12-01T14:59:00+00:00",
@@ -15421,10 +15598,10 @@
    "join": {
     "ask": 0.1,
     "ask_ahead": 0.0,
-    "ask_depth": 64.53,
-    "bid": 0.08,
-    "bid_ahead": 11.0,
-    "bid_depth": 11.0
+    "ask_depth": 52.0,
+    "bid": 0.07,
+    "bid_ahead": 1.0,
+    "bid_depth": 4.0
    },
    "last_trade_ts": "2026-12-01T06:59:31.370592Z",
    "player": "Matteo Covato",
@@ -15435,23 +15612,23 @@
    },
    "snapshot": {
     "best_ask": 0.1,
-    "best_bid": 0.08,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.07,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 108.68
+   "volume": 111.21
   },
   "KXATPCHALLENGERMATCH-26DEC01MENCOV-MEN": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01MENCOV",
    "join": {
     "ask": 0.91,
-    "ask_ahead": 50.0,
-    "ask_depth": 179.0,
-    "bid": 0.88,
-    "bid_ahead": 10.0,
-    "bid_depth": 10.0
+    "ask_ahead": 49.9,
+    "ask_depth": 178.9,
+    "bid": 0.89,
+    "bid_ahead": 25.14,
+    "bid_depth": 47.4
    },
-   "last_trade_ts": "2026-12-01T05:21:16.082567Z",
+   "last_trade_ts": "2026-12-01T08:13:56.713241Z",
    "player": "Facundo Mena",
    "pos": {
     "0.03": 0.0,
@@ -15460,21 +15637,21 @@
    },
    "snapshot": {
     "best_ask": 0.91,
-    "best_bid": 0.88,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.89,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 10.71
+   "volume": 10.81
   },
   "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR": {
    "cutoff": "2026-12-01T16:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01MONFAR",
    "join": {
-    "ask": 0.42,
-    "ask_ahead": 82.38,
-    "ask_depth": 82.38,
-    "bid": 0.38,
-    "bid_ahead": 5.0,
-    "bid_depth": 25.0
+    "ask": 0.41,
+    "ask_ahead": 5.0,
+    "ask_depth": 5.0,
+    "bid": 0.39,
+    "bid_ahead": 40.0,
+    "bid_depth": 40.0
    },
    "last_trade_ts": null,
    "player": "Tomas Farjat",
@@ -15484,9 +15661,9 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.42,
-    "best_bid": 0.38,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.41,
+    "best_bid": 0.39,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -15494,39 +15671,39 @@
    "cutoff": "2026-12-01T16:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01MONFAR",
    "join": {
-    "ask": 0.6,
-    "ask_ahead": 64.33999999999999,
-    "ask_depth": 72.27,
-    "bid": 0.58,
-    "bid_ahead": 9.0,
-    "bid_depth": 9.0
+    "ask": 0.59,
+    "ask_ahead": 124.0,
+    "ask_depth": 124.0,
+    "bid": 0.57,
+    "bid_ahead": 46.03,
+    "bid_depth": 46.03
    },
-   "last_trade_ts": "2026-12-01T05:52:57.784885Z",
+   "last_trade_ts": "2026-12-01T07:32:22.79621Z",
    "player": "Ignacio Monzon",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": 1.97
    },
    "snapshot": {
-    "best_ask": 0.6,
-    "best_bid": 0.58,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.59,
+    "best_bid": 0.57,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 22.56
+   "volume": 29.59
   },
   "KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF": {
    "cutoff": "2026-12-01T18:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01NEFPAG",
    "join": {
-    "ask": 0.72,
-    "ask_ahead": 101.91,
-    "ask_depth": 106.91,
+    "ask": 0.7,
+    "ask_ahead": 5.0,
+    "ask_depth": 5.0,
     "bid": 0.66,
-    "bid_ahead": 2.0,
-    "bid_depth": 7.0
+    "bid_ahead": 17.0,
+    "bid_depth": 17.0
    },
-   "last_trade_ts": null,
+   "last_trade_ts": "2026-12-01T07:39:04.822311Z",
    "player": "Axel Nefve",
    "pos": {
     "0.03": 0.0,
@@ -15534,22 +15711,22 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.72,
+    "best_ask": 0.7,
     "best_bid": 0.66,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 0.0
+   "volume": 11.31
   },
   "KXATPCHALLENGERMATCH-26DEC01NEFPAG-PAG": {
    "cutoff": "2026-12-01T18:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01NEFPAG",
    "join": {
     "ask": 0.31,
-    "ask_ahead": 78.96,
-    "ask_depth": 83.96,
-    "bid": 0.25,
-    "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "ask_ahead": 55.0,
+    "ask_depth": 55.0,
+    "bid": 0.27,
+    "bid_ahead": 60.0,
+    "bid_depth": 62.0
    },
    "last_trade_ts": null,
    "player": "Victor Pagotto",
@@ -15560,8 +15737,8 @@
    },
    "snapshot": {
     "best_ask": 0.31,
-    "best_bid": 0.25,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.27,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -15570,36 +15747,36 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01NIKKOZ",
    "join": {
     "ask": 0.7,
-    "ask_ahead": 0.0,
-    "ask_depth": 30.67,
-    "bid": 0.67,
-    "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "ask_ahead": 27.0,
+    "ask_depth": 27.0,
+    "bid": 0.68,
+    "bid_ahead": 1.78,
+    "bid_depth": 18.98
    },
-   "last_trade_ts": "2026-12-01T06:16:47.76352Z",
+   "last_trade_ts": "2026-12-01T08:14:28.685096Z",
    "player": "Stefan Kozlov",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": -5.0
    },
    "snapshot": {
     "best_ask": 0.7,
-    "best_bid": 0.67,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.68,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 303.01
+   "volume": 473.19
   },
   "KXATPCHALLENGERMATCH-26DEC01NIKKOZ-NIK": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01NIKKOZ",
    "join": {
-    "ask": 0.31,
-    "ask_ahead": 5.0,
-    "ask_depth": 33.96,
+    "ask": 0.3,
+    "ask_ahead": 52.0,
+    "ask_depth": 78.56,
     "bid": 0.28,
-    "bid_ahead": 723.0,
-    "bid_depth": 760.0
+    "bid_ahead": 708.0,
+    "bid_depth": 714.0
    },
    "last_trade_ts": "2026-12-01T03:29:24.848699Z",
    "player": "Johan Nikles",
@@ -15609,24 +15786,24 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.31,
+    "best_ask": 0.3,
     "best_bid": 0.28,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 20.0
+   "volume": 34.71
   },
   "KXATPCHALLENGERMATCH-26DEC01OETJUB-JUB": {
    "cutoff": "2026-12-01T11:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01OETJUB",
    "join": {
     "ask": 0.87,
-    "ask_ahead": 100.0,
-    "ask_depth": 978.44,
+    "ask_ahead": 99.72,
+    "ask_depth": 2511.38,
     "bid": 0.86,
     "bid_ahead": 33.05,
-    "bid_depth": 476.05
+    "bid_depth": 443.0
    },
-   "last_trade_ts": "2026-12-01T03:06:45.432741Z",
+   "last_trade_ts": "2026-12-01T07:49:44.067478Z",
    "player": "Paul Jubb",
    "pos": {
     "0.03": 0.0,
@@ -15636,22 +15813,22 @@
    "snapshot": {
     "best_ask": 0.87,
     "best_bid": 0.86,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 218.13
+   "volume": 218.41
   },
   "KXATPCHALLENGERMATCH-26DEC01OETJUB-OET": {
    "cutoff": "2026-12-01T11:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01OETJUB",
    "join": {
     "ask": 0.14,
-    "ask_ahead": 422.0,
-    "ask_depth": 1338.0,
+    "ask_ahead": 345.1400000000001,
+    "ask_depth": 1708.92,
     "bid": 0.13,
     "bid_ahead": 11.0,
-    "bid_depth": 556.0
+    "bid_depth": 2049.0
    },
-   "last_trade_ts": "2026-12-01T00:06:52.668343Z",
+   "last_trade_ts": "2026-12-01T08:42:12.064882Z",
    "player": "Adrian Oetzbach",
    "pos": {
     "0.03": 0.0,
@@ -15661,22 +15838,22 @@
    "snapshot": {
     "best_ask": 0.14,
     "best_bid": 0.13,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 324.92
+   "volume": 401.78
   },
   "KXATPCHALLENGERMATCH-26DEC01OSOTOB-OSO": {
    "cutoff": "2026-12-01T17:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01OSOTOB",
    "join": {
-    "ask": 0.22,
-    "ask_ahead": 1.0,
-    "ask_depth": 81.63,
+    "ask": 0.21,
+    "ask_ahead": 56.0,
+    "ask_depth": 56.0,
     "bid": 0.18,
     "bid_ahead": 6.0,
-    "bid_depth": 27.0
+    "bid_depth": 6.0
    },
-   "last_trade_ts": null,
+   "last_trade_ts": "2026-12-01T08:18:48.031419Z",
    "player": "Juan Sebastian Osorio",
    "pos": {
     "0.03": 0.0,
@@ -15684,19 +15861,19 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.22,
+    "best_ask": 0.21,
     "best_bid": 0.18,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 0.0
+   "volume": 11.0
   },
   "KXATPCHALLENGERMATCH-26DEC01OSOTOB-TOB": {
    "cutoff": "2026-12-01T17:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01OSOTOB",
    "join": {
     "ask": 0.81,
-    "ask_ahead": 109.61,
-    "ask_depth": 114.61,
+    "ask_ahead": 77.67,
+    "ask_depth": 115.67,
     "bid": 0.78,
     "bid_ahead": 2.0,
     "bid_depth": 7.0
@@ -15711,7 +15888,7 @@
    "snapshot": {
     "best_ask": 0.81,
     "best_bid": 0.78,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -15719,89 +15896,89 @@
    "cutoff": "2026-12-01T11:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PALIVA",
    "join": {
-    "ask": 0.42,
-    "ask_ahead": 48.43,
-    "ask_depth": 1562.94,
-    "bid": 0.41,
-    "bid_ahead": 7.94,
-    "bid_depth": 999.0
+    "ask": 0.41,
+    "ask_ahead": 1577.14,
+    "ask_depth": 1577.14,
+    "bid": 0.4,
+    "bid_ahead": 1264.0,
+    "bid_depth": 1560.0
    },
-   "last_trade_ts": "2026-12-01T04:00:21.82413Z",
+   "last_trade_ts": "2026-12-01T08:12:19.097612Z",
    "player": "Ivan Ivanov",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": 8.0
    },
    "snapshot": {
-    "best_ask": 0.42,
-    "best_bid": 0.41,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.41,
+    "best_bid": 0.4,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 76.12
+   "volume": 157.3
   },
   "KXATPCHALLENGERMATCH-26DEC01PALIVA-PAL": {
    "cutoff": "2026-12-01T11:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PALIVA",
    "join": {
-    "ask": 0.59,
-    "ask_ahead": 497.74,
-    "ask_depth": 995.0,
-    "bid": 0.58,
-    "bid_ahead": 300.0,
-    "bid_depth": 778.12
+    "ask": 0.6,
+    "ask_ahead": 1165.49,
+    "ask_depth": 1879.4,
+    "bid": 0.59,
+    "bid_ahead": 850.0,
+    "bid_depth": 859.0
    },
-   "last_trade_ts": "2026-12-01T05:58:47.349973Z",
+   "last_trade_ts": "2026-12-01T08:37:59.75576Z",
    "player": "Oskari Paldanius",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -65.0
+    "join": -165.0
    },
    "snapshot": {
-    "best_ask": 0.59,
-    "best_bid": 0.58,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.6,
+    "best_bid": 0.59,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 827.22
+   "volume": 1979.23
   },
   "KXATPCHALLENGERMATCH-26DEC01PETVRB-PET": {
    "cutoff": "2026-12-01T11:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PETVRB",
    "join": {
-    "ask": 0.55,
-    "ask_ahead": 5.23,
-    "ask_depth": 1720.31,
-    "bid": 0.54,
-    "bid_ahead": 0.0,
-    "bid_depth": 797.86
+    "ask": 0.54,
+    "ask_ahead": 165.83,
+    "ask_depth": 211.52,
+    "bid": 0.53,
+    "bid_ahead": 1762.86,
+    "bid_depth": 2254.86
    },
-   "last_trade_ts": "2026-12-01T07:05:41.489179Z",
+   "last_trade_ts": "2026-12-01T07:59:40.818288Z",
    "player": "Mika Petkovic",
    "pos": {
     "0.03": -101.0,
     "0.05": 0.0,
-    "join": -300.0
+    "join": -276.97
    },
    "snapshot": {
-    "best_ask": 0.55,
-    "best_bid": 0.54,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.54,
+    "best_bid": 0.53,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 6464.92
+   "volume": 6578.22
   },
   "KXATPCHALLENGERMATCH-26DEC01PETVRB-VRB": {
    "cutoff": "2026-12-01T11:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PETVRB",
    "join": {
     "ask": 0.46,
-    "ask_ahead": 1991.88,
-    "ask_depth": 1991.88,
-    "bid": 0.44,
-    "bid_ahead": 2051.35,
-    "bid_depth": 2185.25
+    "ask_ahead": 124.0,
+    "ask_depth": 124.0,
+    "bid": 0.45,
+    "bid_ahead": 1791.14,
+    "bid_depth": 2606.29
    },
-   "last_trade_ts": "2026-12-01T06:35:53.387191Z",
+   "last_trade_ts": "2026-12-01T07:53:16.046722Z",
    "player": "Michael Vrbensky",
    "pos": {
     "0.03": 0.0,
@@ -15810,23 +15987,23 @@
    },
    "snapshot": {
     "best_ask": 0.46,
-    "best_bid": 0.44,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.45,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 2375.94
+   "volume": 2423.55
   },
   "KXATPCHALLENGERMATCH-26DEC01PRIMON-MON": {
    "cutoff": "2026-12-01T08:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PRIMON",
    "join": {
-    "ask": 0.67,
-    "ask_ahead": 2587.46,
-    "ask_depth": 2587.46,
-    "bid": 0.66,
-    "bid_ahead": 938.0,
-    "bid_depth": 1998.82
+    "ask": 0.66,
+    "ask_ahead": 1123.08,
+    "ask_depth": 1123.08,
+    "bid": 0.65,
+    "bid_ahead": 948.0,
+    "bid_depth": 1376.76
    },
-   "last_trade_ts": "2026-12-01T07:05:27.215281Z",
+   "last_trade_ts": "2026-12-01T08:18:34.925848Z",
    "player": "Johannus Monday",
    "pos": {
     "0.03": 0.0,
@@ -15834,24 +16011,24 @@
     "join": 7.94
    },
    "snapshot": {
-    "best_ask": 0.67,
-    "best_bid": 0.66,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.66,
+    "best_bid": 0.65,
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 854.91
+   "volume": 5730.93
   },
   "KXATPCHALLENGERMATCH-26DEC01PRIMON-PRI": {
    "cutoff": "2026-12-01T08:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01PRIMON",
    "join": {
-    "ask": 0.34,
-    "ask_ahead": 1052.1200000000001,
-    "ask_depth": 2375.35,
-    "bid": 0.33,
-    "bid_ahead": 2189.0,
-    "bid_depth": 3140.83
+    "ask": 0.35,
+    "ask_ahead": 959.54,
+    "ask_depth": 1155.39,
+    "bid": 0.34,
+    "bid_ahead": 1221.94,
+    "bid_depth": 1559.29
    },
-   "last_trade_ts": "2026-12-01T07:03:36.188795Z",
+   "last_trade_ts": "2026-12-01T08:21:05.803169Z",
    "player": "Oleg Prihodko",
    "pos": {
     "0.03": 0.0,
@@ -15859,11 +16036,11 @@
     "join": 87.63
    },
    "snapshot": {
-    "best_ask": 0.34,
-    "best_bid": 0.33,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.35,
+    "best_bid": 0.34,
+    "polled_utc": "2026-12-01T08:27:24+00:00"
    },
-   "volume": 1098.5
+   "volume": 6522.31
   },
   "KXATPCHALLENGERMATCH-26DEC01ROTBOI-BOI": {
    "cutoff": "2026-12-01T10:49:00+00:00",
@@ -15871,10 +16048,10 @@
    "join": {
     "ask": 0.67,
     "ask_ahead": 86.13999999999999,
-    "ask_depth": 1074.96,
+    "ask_depth": 1578.96,
     "bid": 0.66,
     "bid_ahead": 40.07,
-    "bid_depth": 804.57
+    "bid_depth": 1259.57
    },
    "last_trade_ts": "2026-12-01T02:09:11.66153Z",
    "player": "Gabi Adrian Boitan",
@@ -15886,7 +16063,7 @@
    "snapshot": {
     "best_ask": 0.67,
     "best_bid": 0.66,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 478.42
   },
@@ -15896,10 +16073,10 @@
    "join": {
     "ask": 0.34,
     "ask_ahead": 0.0,
-    "ask_depth": 1310.79,
+    "ask_depth": 1759.79,
     "bid": 0.33,
     "bid_ahead": 5.66,
-    "bid_depth": 611.66
+    "bid_depth": 1106.66
    },
    "last_trade_ts": "2026-12-01T04:04:15.459073Z",
    "player": "Lorenzo Rottoli",
@@ -15911,7 +16088,7 @@
    "snapshot": {
     "best_ask": 0.34,
     "best_bid": 0.33,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 1468.75
   },
@@ -15920,8 +16097,8 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01SANBAK",
    "join": {
     "ask": 0.12,
-    "ask_ahead": 53.07,
-    "ask_depth": 54.07,
+    "ask_ahead": 14.07,
+    "ask_depth": 14.07,
     "bid": 0.11,
     "bid_ahead": 0.45,
     "bid_depth": 413.45
@@ -15936,7 +16113,7 @@
    "snapshot": {
     "best_ask": 0.12,
     "best_bid": 0.11,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 182.82
   },
@@ -15944,37 +16121,37 @@
    "cutoff": "2026-12-01T11:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01SANBAK",
    "join": {
-    "ask": 0.89,
-    "ask_ahead": 208.89999999999998,
-    "ask_depth": 1058.91,
-    "bid": 0.88,
-    "bid_ahead": 10.0,
-    "bid_depth": 10.0
+    "ask": 0.88,
+    "ask_ahead": 22.0,
+    "ask_depth": 44.0,
+    "bid": 0.87,
+    "bid_ahead": 460.86,
+    "bid_depth": 460.86
    },
-   "last_trade_ts": "2026-12-01T03:07:18.620825Z",
+   "last_trade_ts": "2026-12-01T08:18:48.69327Z",
    "player": "Benito Sanchez Martinez",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": 5.0
    },
    "snapshot": {
-    "best_ask": 0.89,
-    "best_bid": 0.88,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.88,
+    "best_bid": 0.87,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1.11
+   "volume": 6.21
   },
   "KXATPCHALLENGERMATCH-26DEC01SARAVE-AVE": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01SARAVE",
    "join": {
-    "ask": 0.66,
-    "ask_ahead": 28.18,
-    "ask_depth": 28.18,
-    "bid": 0.65,
-    "bid_ahead": 29.0,
-    "bid_depth": 68.0
+    "ask": 0.65,
+    "ask_ahead": 5.0,
+    "ask_depth": 5.0,
+    "bid": 0.64,
+    "bid_ahead": 28.0,
+    "bid_depth": 28.0
    },
    "last_trade_ts": "2026-12-01T04:07:50.186092Z",
    "player": "Alafia Ayeni",
@@ -15984,9 +16161,9 @@
     "join": -11.96
    },
    "snapshot": {
-    "best_ask": 0.66,
-    "best_bid": 0.65,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.65,
+    "best_bid": 0.64,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 148.76
   },
@@ -15994,39 +16171,39 @@
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01SARAVE",
    "join": {
-    "ask": 0.35,
-    "ask_ahead": 31.0,
-    "ask_depth": 197.0,
+    "ask": 0.36,
+    "ask_ahead": 38.0,
+    "ask_depth": 38.0,
     "bid": 0.34,
-    "bid_ahead": 14.0,
-    "bid_depth": 14.0
+    "bid_ahead": 24.0,
+    "bid_depth": 35.0
    },
-   "last_trade_ts": "2026-12-01T03:49:47.466219Z",
+   "last_trade_ts": "2026-12-01T08:18:49.163259Z",
    "player": "Paulo Andre Saraiva Dos Santos",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -3.0
+    "join": -8.0
    },
    "snapshot": {
-    "best_ask": 0.35,
+    "best_ask": 0.36,
     "best_bid": 0.34,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 41.92
+   "volume": 48.92
   },
   "KXATPCHALLENGERMATCH-26DEC01SCHTAL-SCH": {
    "cutoff": "2026-12-01T09:39:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01SCHTAL",
    "join": {
     "ask": 0.8,
-    "ask_ahead": 100.0,
-    "ask_depth": 1193.0,
+    "ask_ahead": 88.0,
+    "ask_depth": 1279.01,
     "bid": 0.79,
-    "bid_ahead": 1017.02,
-    "bid_depth": 1017.02
+    "bid_ahead": 977.02,
+    "bid_depth": 1198.05
    },
-   "last_trade_ts": "2026-12-01T05:52:05.640493Z",
+   "last_trade_ts": "2026-12-01T07:42:06.18138Z",
    "player": "Patrick Schoen",
    "pos": {
     "0.03": 0.0,
@@ -16036,9 +16213,9 @@
    "snapshot": {
     "best_ask": 0.8,
     "best_bid": 0.79,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1771.68
+   "volume": 1783.68
   },
   "KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL": {
    "cutoff": "2026-12-01T09:39:00+00:00",
@@ -16046,10 +16223,10 @@
    "join": {
     "ask": 0.2,
     "ask_ahead": 0.0,
-    "ask_depth": 186.67,
+    "ask_depth": 279.68,
     "bid": 0.19,
     "bid_ahead": 0.26,
-    "bid_depth": 2639.24
+    "bid_depth": 2435.27
    },
    "last_trade_ts": "2026-12-01T06:22:24.572611Z",
    "player": "Luka Talan Lopatic",
@@ -16061,7 +16238,7 @@
    "snapshot": {
     "best_ask": 0.2,
     "best_bid": 0.19,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 502.68
   },
@@ -16071,10 +16248,10 @@
    "join": {
     "ask": 0.34,
     "ask_ahead": 115.88,
-    "ask_depth": 272.29,
+    "ask_depth": 349.37,
     "bid": 0.33,
     "bid_ahead": 5.15,
-    "bid_depth": 1629.65
+    "bid_depth": 2563.65
    },
    "last_trade_ts": "2026-12-01T04:36:07.192185Z",
    "player": "Samir Hamza Reguig",
@@ -16086,7 +16263,7 @@
    "snapshot": {
     "best_ask": 0.34,
     "best_bid": 0.33,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 176.5
   },
@@ -16096,7 +16273,7 @@
    "join": {
     "ask": 0.67,
     "ask_ahead": 1235.78,
-    "ask_depth": 2433.78,
+    "ask_depth": 3188.7,
     "bid": 0.66,
     "bid_ahead": 455.0,
     "bid_depth": 2724.24
@@ -16111,7 +16288,7 @@
    "snapshot": {
     "best_ask": 0.67,
     "best_bid": 0.66,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 17.29
   },
@@ -16123,10 +16300,10 @@
     "ask_ahead": 578.0,
     "ask_depth": 672.8,
     "bid": 0.85,
-    "bid_ahead": 1.08,
-    "bid_depth": 6.08
+    "bid_ahead": 0.08000000000000007,
+    "bid_depth": 5.08
    },
-   "last_trade_ts": "2026-12-01T03:08:18.704935Z",
+   "last_trade_ts": "2026-12-01T08:18:49.63945Z",
    "player": "Daniel Rincon",
    "pos": {
     "0.03": 0.0,
@@ -16136,20 +16313,20 @@
    "snapshot": {
     "best_ask": 0.86,
     "best_bid": 0.85,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1.13
+   "volume": 2.13
   },
   "KXATPCHALLENGERMATCH-26DEC01SHERIN-SHE": {
    "cutoff": "2026-12-01T11:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01SHERIN",
    "join": {
     "ask": 0.16,
-    "ask_ahead": 2210.15,
-    "ask_depth": 2255.27,
+    "ask_ahead": 2090.39,
+    "ask_depth": 2217.27,
     "bid": 0.14,
     "bid_ahead": 500.0,
-    "bid_depth": 500.0
+    "bid_depth": 511.0
    },
    "last_trade_ts": "2026-12-01T06:09:32.063476Z",
    "player": "Joshua Sheehy",
@@ -16161,7 +16338,7 @@
    "snapshot": {
     "best_ask": 0.16,
     "best_bid": 0.14,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 240.86
   },
@@ -16171,10 +16348,10 @@
    "join": {
     "ask": 0.19,
     "ask_ahead": 0.0,
-    "ask_depth": 124.0,
+    "ask_depth": 405.0,
     "bid": 0.18,
     "bid_ahead": 0.0,
-    "bid_depth": 5499.44
+    "bid_depth": 5234.44
    },
    "last_trade_ts": "2026-12-01T03:57:10.938316Z",
    "player": "John Sperle",
@@ -16186,7 +16363,7 @@
    "snapshot": {
     "best_ask": 0.19,
     "best_bid": 0.18,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 483.4
   },
@@ -16196,10 +16373,10 @@
    "join": {
     "ask": 0.81,
     "ask_ahead": 421.91999999999996,
-    "ask_depth": 489.96,
+    "ask_depth": 780.0,
     "bid": 0.8,
     "bid_ahead": 428.86,
-    "bid_depth": 774.86
+    "bid_depth": 1261.88
    },
    "last_trade_ts": "2026-12-01T05:45:18.856305Z",
    "player": "Gavin Young",
@@ -16211,7 +16388,7 @@
    "snapshot": {
     "best_ask": 0.81,
     "best_bid": 0.8,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 262.13
   },
@@ -16221,12 +16398,12 @@
    "join": {
     "ask": 0.48,
     "ask_ahead": 0.0,
-    "ask_depth": 7058.2,
+    "ask_depth": 2586.0,
     "bid": 0.47,
     "bid_ahead": 56.51,
-    "bid_depth": 1186.77
+    "bid_depth": 1940.0
    },
-   "last_trade_ts": "2026-12-01T07:13:45.657522Z",
+   "last_trade_ts": "2026-12-01T07:35:47.543869Z",
    "player": "Leo Borg",
    "pos": {
     "0.03": 0.0,
@@ -16236,9 +16413,9 @@
    "snapshot": {
     "best_ask": 0.48,
     "best_bid": 0.47,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 13183.39
+   "volume": 13406.41
   },
   "KXATPCHALLENGERMATCH-26DEC01SZYBOR-SZY": {
    "cutoff": "2026-12-01T11:19:00+00:00",
@@ -16246,10 +16423,10 @@
    "join": {
     "ask": 0.53,
     "ask_ahead": 920.51,
-    "ask_depth": 2084.11,
+    "ask_depth": 2585.0,
     "bid": 0.52,
     "bid_ahead": 0.09,
-    "bid_depth": 5695.84
+    "bid_depth": 1117.09
    },
    "last_trade_ts": "2026-12-01T03:58:33.212475Z",
    "player": "Kacper Szymkowiak",
@@ -16261,7 +16438,7 @@
    "snapshot": {
     "best_ask": 0.53,
     "best_bid": 0.52,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 1220.17
   },
@@ -16270,11 +16447,11 @@
    "event": "KXATPCHALLENGERMATCH-26DEC01TENDEV",
    "join": {
     "ask": 0.93,
-    "ask_ahead": 3.0,
-    "ask_depth": 3.0,
-    "bid": 0.89,
-    "bid_ahead": 157.0,
-    "bid_depth": 157.0
+    "ask_ahead": 1.0,
+    "ask_depth": 78.0,
+    "bid": 0.91,
+    "bid_ahead": 5.58,
+    "bid_depth": 20.51
    },
    "last_trade_ts": "2026-12-01T05:21:24.077933Z",
    "player": "Murkel Dellien",
@@ -16285,23 +16462,23 @@
    },
    "snapshot": {
     "best_ask": 0.93,
-    "best_bid": 0.89,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.91,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 0.02
+   "volume": 0.12
   },
   "KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN": {
    "cutoff": "2026-12-01T14:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01TENDEV",
    "join": {
     "ask": 0.08,
-    "ask_ahead": 56.15,
-    "ask_depth": 129.0,
+    "ask_ahead": 15.85,
+    "ask_depth": 15.85,
     "bid": 0.06,
     "bid_ahead": 2.0,
-    "bid_depth": 2.0
+    "bid_depth": 47.0
    },
-   "last_trade_ts": "2026-12-01T07:01:22.436606Z",
+   "last_trade_ts": "2026-12-01T08:18:47.746192Z",
    "player": "Fermin Tenti",
    "pos": {
     "0.03": 0.0,
@@ -16311,45 +16488,45 @@
    "snapshot": {
     "best_ask": 0.08,
     "best_bid": 0.06,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1090.85
+   "volume": 1122.85
   },
   "KXATPCHALLENGERMATCH-26DEC01TORRAT-RAT": {
    "cutoff": "2026-12-01T16:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01TORRAT",
    "join": {
     "ask": 0.76,
-    "ask_ahead": 36.0,
-    "ask_depth": 36.0,
-    "bid": 0.73,
-    "bid_ahead": 5.0,
-    "bid_depth": 5.0
+    "ask_ahead": 17.0,
+    "ask_depth": 17.0,
+    "bid": 0.74,
+    "bid_ahead": 14.0,
+    "bid_depth": 14.0
    },
-   "last_trade_ts": "2026-12-01T05:21:18.640274Z",
+   "last_trade_ts": "2026-12-01T07:30:58.048188Z",
    "player": "Lucio Ratti",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": -46.0
    },
    "snapshot": {
     "best_ask": 0.76,
-    "best_bid": 0.73,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_bid": 0.74,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 109.46
+   "volume": 271.52
   },
   "KXATPCHALLENGERMATCH-26DEC01TORRAT-TOR": {
    "cutoff": "2026-12-01T16:09:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01TORRAT",
    "join": {
-    "ask": 0.26,
-    "ask_ahead": 32.0,
-    "ask_depth": 33.0,
+    "ask": 0.25,
+    "ask_ahead": 26.63,
+    "ask_depth": 26.63,
     "bid": 0.22,
-    "bid_ahead": 36.0,
-    "bid_depth": 80.0
+    "bid_ahead": 17.0,
+    "bid_depth": 17.0
    },
    "last_trade_ts": null,
    "player": "Benjamin Torrealba",
@@ -16359,9 +16536,9 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.26,
+    "best_ask": 0.25,
     "best_bid": 0.22,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 0.0
   },
@@ -16369,114 +16546,114 @@
    "cutoff": "2026-12-01T17:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01TURCHE",
    "join": {
-    "ask": 0.51,
-    "ask_ahead": 9.0,
-    "ask_depth": 37.27,
-    "bid": 0.48,
-    "bid_ahead": 16.0,
-    "bid_depth": 16.0
+    "ask": 0.49,
+    "ask_ahead": 172.0,
+    "ask_depth": 172.0,
+    "bid": 0.47,
+    "bid_ahead": 5.0,
+    "bid_depth": 5.0
    },
-   "last_trade_ts": "2026-12-01T06:42:03.589141Z",
+   "last_trade_ts": "2026-12-01T08:11:01.45919Z",
    "player": "Andrey Chepelev",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": 0.0
+    "join": -46.29
    },
    "snapshot": {
-    "best_ask": 0.51,
-    "best_bid": 0.48,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.49,
+    "best_bid": 0.47,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 81.84
+   "volume": 575.81
   },
   "KXATPCHALLENGERMATCH-26DEC01TURCHE-TUR": {
    "cutoff": "2026-12-01T17:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01TURCHE",
    "join": {
-    "ask": 0.51,
-    "ask_ahead": 63.0,
-    "ask_depth": 63.0,
-    "bid": 0.48,
-    "bid_ahead": 3412.33,
-    "bid_depth": 3417.33
+    "ask": 0.53,
+    "ask_ahead": 198.39,
+    "ask_depth": 426.54,
+    "bid": 0.52,
+    "bid_ahead": 42.07,
+    "bid_depth": 42.07
    },
-   "last_trade_ts": "2026-12-01T07:00:56.262651Z",
+   "last_trade_ts": "2026-12-01T07:37:20.906004Z",
    "player": "Radu David Turcanu",
    "pos": {
-    "0.03": 0.0,
-    "0.05": 0.0,
-    "join": 0.0
+    "0.03": -10.0,
+    "0.05": -10.0,
+    "join": -10.17
    },
    "snapshot": {
-    "best_ask": 0.51,
-    "best_bid": 0.48,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.53,
+    "best_bid": 0.52,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 211.0
+   "volume": 945.01
   },
   "KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU": {
    "cutoff": "2026-12-01T12:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01URSBAU",
    "join": {
     "ask": 0.43,
-    "ask_ahead": 1.0,
-    "ask_depth": 12.0,
+    "ask_ahead": 18.0,
+    "ask_depth": 18.0,
     "bid": 0.42,
-    "bid_ahead": 1.12,
-    "bid_depth": 1.12
+    "bid_ahead": 4.0,
+    "bid_depth": 123.0
    },
-   "last_trade_ts": "2026-12-01T06:52:32.194506Z",
+   "last_trade_ts": "2026-12-01T08:06:53.877857Z",
    "player": "Stepan Baum",
    "pos": {
     "0.03": -59.0,
     "0.05": -10.0,
-    "join": -89.0
+    "join": -94.88
    },
    "snapshot": {
     "best_ask": 0.43,
     "best_bid": 0.42,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1474.16
+   "volume": 1824.98
   },
   "KXATPCHALLENGERMATCH-26DEC01URSBAU-URS": {
    "cutoff": "2026-12-01T12:19:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01URSBAU",
    "join": {
-    "ask": 0.56,
-    "ask_ahead": 9.27,
-    "ask_depth": 9.27,
+    "ask": 0.57,
+    "ask_ahead": 129.0,
+    "ask_depth": 192.0,
     "bid": 0.55,
-    "bid_ahead": 12.0,
-    "bid_depth": 517.0
+    "bid_ahead": 770.0,
+    "bid_depth": 770.0
    },
-   "last_trade_ts": "2026-12-01T04:59:27.556737Z",
+   "last_trade_ts": "2026-12-01T07:56:51.963002Z",
    "player": "Vadym Ursu",
    "pos": {
     "0.03": 1.69,
     "0.05": 1.69,
-    "join": 15.110000000000001
+    "join": 5.840000000000002
    },
    "snapshot": {
-    "best_ask": 0.56,
+    "best_ask": 0.57,
     "best_bid": 0.55,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 222.34
+   "volume": 231.61
   },
   "KXATPCHALLENGERMATCH-26DEC01VASMAR-MAR": {
    "cutoff": "2026-12-01T09:14:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01VASMAR",
    "join": {
     "ask": 0.82,
-    "ask_ahead": 1147.6,
-    "ask_depth": 1398.8,
+    "ask_ahead": 1145.4599999999998,
+    "ask_depth": 1213.66,
     "bid": 0.81,
-    "bid_ahead": 1510.84,
-    "bid_depth": 1868.84
+    "bid_ahead": 372.78,
+    "bid_depth": 372.78
    },
-   "last_trade_ts": "2026-12-01T06:33:55.697838Z",
+   "last_trade_ts": "2026-12-01T07:46:25.654056Z",
    "player": "Andres Martin",
    "pos": {
     "0.03": 0.0,
@@ -16486,22 +16663,22 @@
    "snapshot": {
     "best_ask": 0.82,
     "best_bid": 0.81,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 1966.8
+   "volume": 1980.94
   },
   "KXATPCHALLENGERMATCH-26DEC01VASMAR-VAS": {
    "cutoff": "2026-12-01T09:14:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01VASMAR",
    "join": {
     "ask": 0.18,
-    "ask_ahead": 472.0,
-    "ask_depth": 472.0,
+    "ask_ahead": 117.0,
+    "ask_depth": 304.0,
     "bid": 0.17,
     "bid_ahead": 1090.0,
-    "bid_depth": 2239.0
+    "bid_depth": 2695.63
    },
-   "last_trade_ts": "2026-12-01T06:01:45.787103Z",
+   "last_trade_ts": "2026-12-01T08:18:48.916485Z",
    "player": "Alexander Vasilev",
    "pos": {
     "0.03": 0.0,
@@ -16511,9 +16688,9 @@
    "snapshot": {
     "best_ask": 0.18,
     "best_bid": 0.17,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 733.53
+   "volume": 741.53
   },
   "KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU": {
    "cutoff": "2026-12-01T16:09:00+00:00",
@@ -16521,7 +16698,7 @@
    "join": {
     "ask": 0.29,
     "ask_ahead": 1.0,
-    "ask_depth": 1.0,
+    "ask_depth": 174.0,
     "bid": 0.27,
     "bid_ahead": 1.0,
     "bid_depth": 5.0
@@ -16536,7 +16713,7 @@
    "snapshot": {
     "best_ask": 0.29,
     "best_bid": 0.27,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 5.36
   },
@@ -16546,7 +16723,7 @@
    "join": {
     "ask": 0.73,
     "ask_ahead": 77.0,
-    "ask_depth": 77.0,
+    "ask_depth": 206.0,
     "bid": 0.71,
     "bid_ahead": 5.0,
     "bid_depth": 5.0
@@ -16561,7 +16738,7 @@
    "snapshot": {
     "best_ask": 0.73,
     "best_bid": 0.71,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 121.68
   },
@@ -16571,37 +16748,37 @@
    "join": {
     "ask": 0.56,
     "ask_ahead": 0.0,
-    "ask_depth": 803.0,
+    "ask_depth": 2117.43,
     "bid": 0.55,
     "bid_ahead": 322.04,
-    "bid_depth": 1262.63
+    "bid_depth": 1913.28
    },
-   "last_trade_ts": "2026-12-01T07:05:02.903128Z",
+   "last_trade_ts": "2026-12-01T07:22:16.887574Z",
    "player": "Kai Wehnelt",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -217.32
+    "join": -226.32
    },
    "snapshot": {
     "best_ask": 0.56,
     "best_bid": 0.55,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 3320.78
+   "volume": 3329.78
   },
   "KXATPCHALLENGERMATCH-26DEC01WEHWES-WES": {
    "cutoff": "2026-12-01T10:49:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01WEHWES",
    "join": {
     "ask": 0.45,
-    "ask_ahead": 1151.73,
-    "ask_depth": 2132.27,
+    "ask_ahead": 1014.8900000000001,
+    "ask_depth": 2239.03,
     "bid": 0.44,
     "bid_ahead": 11.0,
-    "bid_depth": 959.0
+    "bid_depth": 1872.72
    },
-   "last_trade_ts": "2026-12-01T06:40:15.711399Z",
+   "last_trade_ts": "2026-12-01T08:01:45.662022Z",
    "player": "Louis Wessels",
    "pos": {
     "0.03": 0.0,
@@ -16611,47 +16788,47 @@
    "snapshot": {
     "best_ask": 0.45,
     "best_bid": 0.44,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 912.95
+   "volume": 1691.75
   },
   "KXATPCHALLENGERMATCH-26DEC01WISREC-REC": {
    "cutoff": "2026-12-01T09:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01WISREC",
    "join": {
-    "ask": 0.28,
-    "ask_ahead": 1.6,
-    "ask_depth": 26.6,
-    "bid": 0.27,
-    "bid_ahead": 27.93,
-    "bid_depth": 13658.1
+    "ask": 0.29,
+    "ask_ahead": 11.07,
+    "ask_depth": 11.07,
+    "bid": 0.28,
+    "bid_ahead": 7723.46,
+    "bid_depth": 7863.29
    },
-   "last_trade_ts": "2026-12-01T04:03:30.443203Z",
+   "last_trade_ts": "2026-12-01T08:31:23.242095Z",
    "player": "Dominik Recek",
    "pos": {
     "0.03": 0.0,
     "0.05": 0.0,
-    "join": -23.25
+    "join": -38.25
    },
    "snapshot": {
-    "best_ask": 0.28,
-    "best_bid": 0.27,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.29,
+    "best_bid": 0.28,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 135.5
+   "volume": 162.1
   },
   "KXATPCHALLENGERMATCH-26DEC01WISREC-WIS": {
    "cutoff": "2026-12-01T09:59:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01WISREC",
    "join": {
-    "ask": 0.72,
-    "ask_ahead": 484.56,
-    "ask_depth": 1434.0,
-    "bid": 0.71,
-    "bid_ahead": 438.0,
-    "bid_depth": 438.0
+    "ask": 0.71,
+    "ask_ahead": 229.0,
+    "ask_depth": 229.0,
+    "bid": 0.7,
+    "bid_ahead": 1703.0,
+    "bid_depth": 1703.0
    },
-   "last_trade_ts": "2026-12-01T06:00:11.172288Z",
+   "last_trade_ts": "2026-12-01T08:02:46.26493Z",
    "player": "Max Wiskandt",
    "pos": {
     "0.03": 0.0,
@@ -16659,24 +16836,24 @@
     "join": 0.0
    },
    "snapshot": {
-    "best_ask": 0.72,
-    "best_bid": 0.71,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "best_ask": 0.71,
+    "best_bid": 0.7,
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 49.49
+   "volume": 62.49
   },
   "KXATPCHALLENGERMATCH-26DEC01YILARZ-ARZ": {
    "cutoff": "2026-12-01T12:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01YILARZ",
    "join": {
     "ask": 0.76,
-    "ask_ahead": 530.0,
-    "ask_depth": 530.0,
+    "ask_ahead": 482.67999999999995,
+    "ask_depth": 506.34,
     "bid": 0.75,
     "bid_ahead": 706.0,
-    "bid_depth": 1211.0
+    "bid_depth": 1170.17
    },
-   "last_trade_ts": null,
+   "last_trade_ts": "2026-12-01T07:55:54.396292Z",
    "player": "Anton Arzhankin",
    "pos": {
     "0.03": 0.0,
@@ -16686,20 +16863,20 @@
    "snapshot": {
     "best_ask": 0.76,
     "best_bid": 0.75,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
-   "volume": 0.0
+   "volume": 47.32
   },
   "KXATPCHALLENGERMATCH-26DEC01YILARZ-YIL": {
    "cutoff": "2026-12-01T12:29:00+00:00",
    "event": "KXATPCHALLENGERMATCH-26DEC01YILARZ",
    "join": {
     "ask": 0.24,
-    "ask_ahead": 39.0,
-    "ask_depth": 179.0,
+    "ask_ahead": 15.0,
+    "ask_depth": 139.0,
     "bid": 0.23,
     "bid_ahead": 478.21,
-    "bid_depth": 1574.21
+    "bid_depth": 1504.04
    },
    "last_trade_ts": "2026-12-01T00:42:03.300351Z",
    "player": "Kerem Yilmaz",
@@ -16711,7 +16888,7 @@
    "snapshot": {
     "best_ask": 0.24,
     "best_bid": 0.23,
-    "polled_utc": "2026-12-01T07:14:37+00:00"
+    "polled_utc": "2026-12-01T08:49:27+00:00"
    },
    "volume": 79.33
   },
@@ -83497,7 +83674,7 @@
     "best_bid": 0.67,
     "polled_utc": "2026-11-30T07:58:44+00:00"
    },
-   "volume": 219738.49
+   "volume": 227568.55
   },
   "KXATPCHALLENGERMATCH-26NOV30CASKOU-KOU": {
    "cutoff": "2026-11-30T07:59:00+00:00",
@@ -83522,7 +83699,7 @@
     "best_bid": 0.32,
     "polled_utc": "2026-11-30T07:58:44+00:00"
    },
-   "volume": 247654.67
+   "volume": 249926.13
   },
   "KXATPCHALLENGERMATCH-26NOV30CATBAR-BAR": {
    "cutoff": "2026-11-30T14:09:00+00:00",
@@ -83847,7 +84024,7 @@
     "best_bid": 0.46,
     "polled_utc": "2026-11-30T18:08:31+00:00"
    },
-   "volume": 4086.41
+   "volume": 4492.62
   },
   "KXATPCHALLENGERMATCH-26NOV30DEMXIL-XIL": {
    "cutoff": "2026-11-30T18:09:00+00:00",
@@ -83872,7 +84049,7 @@
     "best_bid": 0.51,
     "polled_utc": "2026-11-30T18:08:31+00:00"
    },
-   "volume": 871.42
+   "volume": 919.49
   },
   "KXATPCHALLENGERMATCH-26NOV30DUTKUH-DUT": {
    "cutoff": "2026-11-30T18:29:00+00:00",
@@ -84447,7 +84624,7 @@
     "best_bid": 0.92,
     "polled_utc": "2026-11-30T19:18:31+00:00"
    },
-   "volume": 774.69
+   "volume": 774.79
   },
   "KXATPCHALLENGERMATCH-26NOV30HENTSI-TSI": {
    "cutoff": "2026-11-30T19:19:00+00:00",
@@ -84472,7 +84649,7 @@
     "best_bid": 0.03,
     "polled_utc": "2026-11-30T19:18:31+00:00"
    },
-   "volume": 1913.2
+   "volume": 2447.63
   },
   "KXATPCHALLENGERMATCH-26NOV30ILKFRY-FRY": {
    "cutoff": "2026-11-30T09:39:00+00:00",
@@ -84597,7 +84774,7 @@
     "best_bid": 0.57,
     "polled_utc": "2026-11-30T10:57:37+00:00"
    },
-   "volume": 63472.92
+   "volume": 63647.83
   },
   "KXATPCHALLENGERMATCH-26NOV30KRAPEN-PEN": {
    "cutoff": "2026-11-30T10:59:00+00:00",
@@ -84622,7 +84799,7 @@
     "best_bid": 0.42,
     "polled_utc": "2026-11-30T10:57:37+00:00"
    },
-   "volume": 18287.94
+   "volume": 18364.97
   },
   "KXATPCHALLENGERMATCH-26NOV30KRUARN-ARN": {
    "cutoff": "2026-11-30T10:59:00+00:00",
@@ -84647,7 +84824,7 @@
     "best_bid": 0.2,
     "polled_utc": "2026-11-30T10:57:37+00:00"
    },
-   "volume": 23343.53
+   "volume": 23345.1
   },
   "KXATPCHALLENGERMATCH-26NOV30KRUARN-KRU": {
    "cutoff": "2026-11-30T10:59:00+00:00",
@@ -84897,7 +85074,7 @@
     "best_bid": 0.22,
     "polled_utc": "2026-11-30T12:08:07+00:00"
    },
-   "volume": 5596.67
+   "volume": 5658.55
   },
   "KXATPCHALLENGERMATCH-26NOV30MARROT-ROT": {
    "cutoff": "2026-11-30T12:09:00+00:00",
@@ -84922,7 +85099,7 @@
     "best_bid": 0.77,
     "polled_utc": "2026-11-30T12:08:07+00:00"
    },
-   "volume": 24261.03
+   "volume": 24734.86
   },
   "KXATPCHALLENGERMATCH-26NOV30MASBAS-BAS": {
    "cutoff": "2026-11-30T18:09:00+00:00",
@@ -85347,7 +85524,7 @@
     "best_bid": 0.22,
     "polled_utc": "2026-11-30T09:07:46+00:00"
    },
-   "volume": 256522.41
+   "volume": 265724.82
   },
   "KXATPCHALLENGERMATCH-26NOV30PIECUR-PIE": {
    "cutoff": "2026-11-30T09:09:00+00:00",
@@ -85372,7 +85549,7 @@
     "best_bid": 0.76,
     "polled_utc": "2026-11-30T09:07:46+00:00"
    },
-   "volume": 89891.54
+   "volume": 93625.1
   },
   "KXATPCHALLENGERMATCH-26NOV30POKKAR-KAR": {
    "cutoff": "2026-11-30T12:59:00+00:00",
@@ -85447,7 +85624,7 @@
     "best_bid": 0.17,
     "polled_utc": "2026-11-30T09:07:46+00:00"
    },
-   "volume": 117825.81
+   "volume": 127600.55
   },
   "KXATPCHALLENGERMATCH-26NOV30RAQPUJ-RAQ": {
    "cutoff": "2026-11-30T09:09:00+00:00",
@@ -85472,7 +85649,7 @@
     "best_bid": 0.82,
     "polled_utc": "2026-11-30T09:07:46+00:00"
    },
-   "volume": 92252.22
+   "volume": 95203.9
   },
   "KXATPCHALLENGERMATCH-26NOV30ROTMEL-MEL": {
    "cutoff": "2026-11-30T08:29:00+00:00",
