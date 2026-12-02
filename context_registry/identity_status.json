@@ -1,27 +1,31 @@
 {
-  "generated_utc": "2026-11-30T18:38:56+00:00",
-  "as_of": "2026-11-30",
+  "generated_utc": "2026-12-02T01:32:05+00:00",
+  "as_of": "2026-12-02",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
-    "confirmed": 701,
-    "auto": 73,
-    "review": 18,
+    "confirmed": 705,
+    "auto": 71,
+    "review": 19,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
-    "confirmed": 1099,
-    "no_history": 968,
-    "auto": 653,
+    "confirmed": 1101,
+    "no_history": 958,
+    "auto": 668,
     "placeholder": 30,
     "user": 15,
-    "review": 9,
+    "review": 10,
     "rejected": 5
   },
   "flags": [
+    {
+      "flag": "SCHEDULE_MISSING",
+      "detail": "master_schedule_2027.csv is needed by January 1"
+    },
     {
       "flag": "UPCOMING_UNMATCHED",
       "detail": "WTA 125K Angers, France Women Singles from 2026-11-30: unmatched",
@@ -98,15 +102,19 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3039@2026-11-30 SOMABAY OPEN 2: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|soma-bay|soma-bay (3 shared matches)"
+      "detail": "tournament tennismylife 2026-3039@2026-11-30 SOMABAY OPEN 2: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|soma-bay|soma-bay (5 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30)"
+      "detail": "tournament tennismylife 2026-3041@2026-11-30 Challenger Seguros del Estado: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|bogota-los-lagartos|bogota (16 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "10 player questions"
+      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|chisinau-2|chisinau (3 shared matches)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "11 player questions"
     }
   ]
 }
