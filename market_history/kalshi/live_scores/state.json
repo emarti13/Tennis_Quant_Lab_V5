@@ -494,7 +494,8 @@
     "id": "6a792a9f-8c48-44b6-8fe5-18a25ad0d74b",
     "start_date": "2026-12-02T09:10:00Z",
     "type": "tennis_tournament_singles"
-   }
+   },
+   "not_started_checked_utc": "2026-12-02T09:02:13+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC02BENMIS": {
    "finished": false,
@@ -592,13 +593,22 @@
     "type": "tennis_tournament_singles"
    }
   },
+  "KXATPCHALLENGERMATCH-26DEC02JARMON": {
+   "finished": false,
+   "milestone": {
+    "id": "6b08d915-0779-40ee-9cae-9fc76ec12f1a",
+    "start_date": "2026-12-02T20:00:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
   "KXATPCHALLENGERMATCH-26DEC02LOPSAN": {
    "finished": false,
    "milestone": {
     "id": "a48527f2-9537-44f0-b5e2-b3b6be1fadc3",
     "start_date": "2026-12-02T09:10:00Z",
     "type": "tennis_tournament_singles"
-   }
+   },
+   "not_started_checked_utc": "2026-12-02T09:02:13+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC02MAGMEL": {
    "finished": false,
@@ -13302,6 +13312,14 @@
     "type": "tennis_tournament_singles"
    }
   },
+  "KXWTACHALLENGERMATCH-26DEC02PRIPIG": {
+   "finished": false,
+   "milestone": {
+    "id": "5275e952-fdc6-45cd-8df2-2708da03c3f6",
+    "start_date": "2026-12-02T19:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
   "KXWTACHALLENGERMATCH-26DEC02RIEALV": {
    "finished": false,
    "milestone": {
@@ -14944,5 +14962,5 @@
    }
   }
  },
- "last_prematch_utc": "2026-12-02T07:16:48+00:00"
+ "last_prematch_utc": "2026-12-02T09:02:13+00:00"
 }
