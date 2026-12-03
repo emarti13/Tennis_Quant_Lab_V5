@@ -1,18 +1,17 @@
 {
-  "run_utc": "2026-12-02T05:02:48+00:00",
-  "listed_not_done": 208,
-  "recent": 202,
+  "run_utc": "2026-12-03T09:34:06+00:00",
+  "listed_not_done": 78,
+  "recent": 76,
   "done": {
-    "ok:names": 192,
-    "deferred": 10,
-    "ok:unmatched": 6
+    "ok:names": 66,
+    "deferred": 12
   },
   "fixture_map": {
-    "names": 15018,
+    "names": 15084,
     "unmatched": 570,
     "ambiguous": 46
   },
-  "api_calls": 488,
-  "raw_file": "2026-12-02_0459.jsonl.gz",
-  "minutes": 3.7
+  "api_calls": 153,
+  "raw_file": "2026-12-03_0932.jsonl.gz",
+  "minutes": 1.9
 }
