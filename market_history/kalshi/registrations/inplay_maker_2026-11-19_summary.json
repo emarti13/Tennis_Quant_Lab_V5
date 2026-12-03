@@ -2,25 +2,25 @@
  "registration": "docs/registrations/2026-11-19-inplay-maker.md",
  "min_matches": 300,
  "window_end": "2027-06-30",
- "status": "running",
- "settled": 294,
- "dollars_per_match": -0.877,
+ "status": "FAIL",
+ "settled": 310,
+ "dollars_per_match": -0.83,
  "range_dollars_per_match": [
-  -1.764,
-  -0.044
+  -1.645,
+  -0.013
  ],
- "cents_per_contract": -1.552,
+ "cents_per_contract": -1.51,
  "range_cents": [
-  -3.121,
-  -0.078
+  -2.992,
+  -0.024
  ],
- "markout_60s_cents_per_contract": -0.947,
+ "markout_60s_cents_per_contract": -0.958,
  "reported, not scored (ATP / WTA, with maker fee)": {
   "matches": 2,
   "dollars_per_match": 0.956,
   "cents_per_contract": 6.372
  },
- "feed lag: share of the price move made before this feed shows the point": 0.321,
- "feed lag points": 48244,
- "note": "294 scored matches; -1.552c per contract"
+ "feed lag: share of the price move made before this feed shows the point": 0.325,
+ "feed lag points": 51218,
+ "note": "310 scored matches; -1.51c per contract"
 }
