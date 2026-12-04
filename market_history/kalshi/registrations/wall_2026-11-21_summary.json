@@ -1,23 +1,23 @@
 {
  "registration": "docs/registrations/2026-11-21-orderbook-wall.md",
- "bets": 75,
+ "bets": 84,
  "min_matches": 300,
  "window_end": "2027-06-30",
  "status": "running",
  "metric": "CLV cents per contract against the Kalshi close",
- "settled": 75,
- "cents_per_contract": -1.046,
+ "settled": 84,
+ "cents_per_contract": -0.966,
  "range_cents": [
-  -1.683,
-  -0.342
+  -1.569,
+  -0.285
  ],
- "beat_the_close": 0.48,
- "pnl_cents_per_contract": 2.534,
+ "beat_the_close": 0.5,
+ "pnl_cents_per_contract": 2.034,
  "by_series": {
-  "KXATPCHALLENGERMATCH": 55,
-  "KXWTACHALLENGERMATCH": 18,
+  "KXATPCHALLENGERMATCH": 61,
+  "KXWTACHALLENGERMATCH": 21,
   "KXATPGSPREAD": 1,
   "KXATPGTOTAL": 1
  },
- "note": "beat the close 0.48; P&L 2.534c"
+ "note": "beat the close 0.5; P&L 2.034c"
 }

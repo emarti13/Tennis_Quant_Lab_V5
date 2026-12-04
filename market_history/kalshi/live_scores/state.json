@@ -487,7 +487,7 @@
     "start_date": "2026-12-02T08:00:00Z",
     "type": "tennis_tournament_singles"
    },
-   "not_started_checked_utc": "2026-12-04T07:16:06+00:00"
+   "not_started_checked_utc": "2026-12-04T09:07:32+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC02AZOBIL": {
    "finished": false,
@@ -496,7 +496,7 @@
     "start_date": "2026-12-02T09:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "not_started_checked_utc": "2026-12-04T07:16:06+00:00"
+   "not_started_checked_utc": "2026-12-04T09:07:32+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC02BENMIS": {
    "finished": true,
@@ -560,8 +560,7 @@
     "id": "68e96499-0717-49d5-8b29-972c854fbdad",
     "start_date": "2026-12-02T08:00:00Z",
     "type": "tennis_tournament_singles"
-   },
-   "not_started_checked_utc": "2026-12-04T07:16:26+00:00"
+   }
   },
   "KXATPCHALLENGERMATCH-26DEC02FERMAR": {
    "finished": true,
@@ -609,8 +608,7 @@
     "id": "a48527f2-9537-44f0-b5e2-b3b6be1fadc3",
     "start_date": "2026-12-02T09:10:00Z",
     "type": "tennis_tournament_singles"
-   },
-   "not_started_checked_utc": "2026-12-04T07:16:26+00:00"
+   }
   },
   "KXATPCHALLENGERMATCH-26DEC02MAGMEL": {
    "finished": true,
@@ -658,8 +656,7 @@
     "id": "944c4355-919e-45c1-a5b8-542928ac8802",
     "start_date": "2026-12-02T08:00:00Z",
     "type": "tennis_tournament_singles"
-   },
-   "not_started_checked_utc": "2026-12-04T07:16:26+00:00"
+   }
   },
   "KXATPCHALLENGERMATCH-26DEC02PLAPUR": {
    "finished": true,
@@ -821,7 +818,7 @@
     "start_date": "2026-12-03T09:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "not_started_checked_utc": "2026-12-04T07:16:16+00:00"
+   "not_started_checked_utc": "2026-12-04T09:07:44+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC03MAXURS": {
    "finished": true,
@@ -870,7 +867,7 @@
     "start_date": "2026-12-03T09:10:00Z",
     "type": "tennis_tournament_singles"
    },
-   "not_started_checked_utc": "2026-12-04T07:16:16+00:00"
+   "not_started_checked_utc": "2026-12-04T09:07:44+00:00"
   },
   "KXATPCHALLENGERMATCH-26DEC03RAQKOU": {
    "finished": false,
@@ -878,8 +875,7 @@
     "id": "50d1d885-7c98-47ee-8a25-545b7307f82b",
     "start_date": "2026-12-03T16:00:00Z",
     "type": "tennis_tournament_singles"
-   },
-   "not_started_checked_utc": "2026-12-04T07:16:36+00:00"
+   }
   },
   "KXATPCHALLENGERMATCH-26DEC03SANRIN": {
    "finished": true,
@@ -961,11 +957,27 @@
     "type": "tennis_tournament_singles"
    }
   },
+  "KXATPCHALLENGERMATCH-26DEC04HAIKOZ": {
+   "finished": false,
+   "milestone": {
+    "id": "485eb7fd-3d5d-4220-a41c-1c4815a6c4f8",
+    "start_date": "2026-12-04T20:40:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
   "KXATPCHALLENGERMATCH-26DEC04IVAWIS": {
    "finished": false,
    "milestone": {
     "id": "14b7eb49-d65d-470e-8b84-452b07cbced1",
     "start_date": "2026-12-04T11:10:00Z",
+    "type": "tennis_tournament_singles"
+   }
+  },
+  "KXATPCHALLENGERMATCH-26DEC04JARMEL": {
+   "finished": false,
+   "milestone": {
+    "id": "08b7c3e2-14c7-4bb0-aadb-992b1a8d2fe0",
+    "start_date": "2026-12-04T19:30:00Z",
     "type": "tennis_tournament_singles"
    }
   },
@@ -15425,5 +15437,5 @@
    }
   }
  },
- "last_prematch_utc": "2026-12-04T07:13:36+00:00"
+ "last_prematch_utc": "2026-12-04T09:03:43+00:00"
 }
