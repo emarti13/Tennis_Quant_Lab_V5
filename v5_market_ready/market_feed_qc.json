@@ -1,18 +1,24 @@
 {
-  "normalized_rows": 390,
-  "fixtures_with_any_market": 18,
+  "normalized_rows": 1049,
+  "fixtures_with_any_market": 55,
   "books": [
+    "betrivers",
     "pinnacle"
   ],
   "coverage_by_book": {
+    "betrivers": {
+      "moneyline": 44,
+      "game_spread": 6,
+      "total_games": 8
+    },
     "pinnacle": {
-      "moneyline": 18,
-      "game_spread": 18,
-      "total_games": 18
+      "moneyline": 52,
+      "game_spread": 51,
+      "total_games": 41
     }
   },
-  "best_price_rows": 390,
-  "all_book_price_rows": 390,
+  "best_price_rows": 910,
+  "all_book_price_rows": 1049,
   "paired_market_integrity": "verified upstream: each market_id had 2 outcomes in uploaded snapshot",
   "integration_status": "READY_FOR_V5_PREDICTION_JOIN"
 }
