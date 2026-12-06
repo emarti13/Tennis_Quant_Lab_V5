@@ -6,26 +6,26 @@
       "Clay": 0.6038733421037568,
       "Grass": 0.6545235247982056
     },
-    "matches": 154355,
-    "holdout_matches": 22334,
+    "matches": 154365,
+    "holdout_matches": 22344,
     "players": 4425,
     "volatility_calibration": {
       "Hard": {
-        "prior_volatility": 0.17329153881271697,
+        "prior_volatility": 0.17322645143208834,
         "q05": 0.1180041669391673,
         "q95": 0.20717894986342325,
         "reference_n": 1882
       },
       "Clay": {
-        "prior_volatility": 0.17015688210975502,
+        "prior_volatility": 0.17013599079643482,
         "q05": 0.11448823222594208,
-        "q95": 0.20439630097780237,
+        "q95": 0.20441538938954584,
         "reference_n": 1882
       },
       "Grass": {
-        "prior_volatility": 0.15673974501800345,
+        "prior_volatility": 0.15679900982718725,
         "q05": 0.10638522907007274,
-        "q95": 0.1938644881206573,
+        "q95": 0.19390725367281414,
         "reference_n": 1882
       }
     }
