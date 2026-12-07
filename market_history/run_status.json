@@ -1,41 +1,41 @@
 {
   "quota_before": {
     "limit": 250,
-    "used": 26,
-    "remaining": 224,
+    "used": 30,
+    "remaining": 220,
     "valid_from": "2026-08-26T14:33:08.55076+00:00",
     "valid_until": null
   },
   "quota_after": {
     "limit": 250,
-    "used": 27,
-    "remaining": 223,
+    "used": 31,
+    "remaining": 219,
     "valid_from": "2026-08-26T14:33:08.55076+00:00",
     "valid_until": null
   },
   "discovery": {
     "windows": 1,
-    "relevant_seen": 427,
-    "inserted": 8,
-    "updated": 419,
-    "registry_rows": 22554,
+    "relevant_seen": 478,
+    "inserted": 9,
+    "updated": 469,
+    "registry_rows": 22612,
     "path": "/home/runner/work/Tennis_Quant_Lab_V5/Tennis_Quant_Lab_V5/oddspapi_registry/fixtures.csv"
   },
   "queued": {
-    "daily": 37,
-    "backfill": 84,
-    "bet365_backfill": 5169,
+    "daily": 87,
+    "backfill": 75,
+    "bet365_backfill": 4917,
     "expired_by_probe": 0
   },
   "done": {
-    "backfill:not_found": 7,
-    "backfill:ok": 2,
-    "bet365_backfill:not_found": 8,
-    "bet365_backfill:ok": 244,
+    "backfill:ok": 1,
+    "bet365_backfill:not_found": 6,
+    "bet365_backfill:ok": 201,
     "daily:error": 1,
-    "daily:ok": 36
+    "daily:not_found": 2,
+    "daily:ok": 84
   },
-  "raw_file": "2026-12-06_1624.jsonl.gz",
-  "minutes": 27.0,
-  "run_utc": "2026-12-06T16:51:49+00:00"
+  "raw_file": "2026-12-07_2048.jsonl.gz",
+  "minutes": 27.1,
+  "run_utc": "2026-12-07T21:15:16+00:00"
 }
