@@ -1,21 +1,21 @@
 {
-  "generated_utc": "2026-12-06T15:23:39+00:00",
-  "as_of": "2026-12-06",
+  "generated_utc": "2026-12-07T18:44:00+00:00",
+  "as_of": "2026-12-07",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
-    "confirmed": 705,
-    "auto": 76,
-    "review": 20,
+    "confirmed": 707,
+    "auto": 74,
+    "review": 24,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
     "confirmed": 1109,
-    "no_history": 972,
-    "auto": 666,
+    "no_history": 976,
+    "auto": 668,
     "placeholder": 30,
     "user": 15,
     "review": 11,
@@ -89,6 +89,10 @@
     },
     {
       "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 53980@2026-12-06 ATP Challenger Trnava 2, Slovakia Men Singles: results point to unmatched:2026-3201@2026-12-07 (2 shared matches vs 0)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
       "detail": "tournament tennismylife 2026-3191@2026-11-02 Taranto: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02)"
     },
     {
@@ -105,11 +109,23 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3041@2026-11-30 Challenger Seguros del Estado: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|bogota-los-lagartos|bogota (29 shared matches)"
+      "detail": "tournament tennismylife 2026-3041@2026-11-30 Challenger Seguros del Estado: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|bogota-los-lagartos|bogota (31 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|chisinau-2|chisinau (30 shared matches)"
+      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|chisinau-2|chisinau (31 shared matches)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament tennismylife 2026-2801@2026-12-07 Bangkok Open 3: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament tennismylife 2026-3201@2026-12-07 EMPIRE TRNAVA OPEN 2: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
       "flag": "REVIEW_OPEN",
