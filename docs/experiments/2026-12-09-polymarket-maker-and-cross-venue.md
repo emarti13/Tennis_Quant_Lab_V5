@@ -4,6 +4,52 @@
 ("design"). Matches starting **Oct 1 – Oct 31** were held back ("holdout") and checked **once**, for
 the one rule picked from the design results. Nothing after Nov 1 was read for these tests.
 
+## Update (same day): all history, scored by tournament instead of by month
+
+The Sep/Oct split below is superseded. Every test was rerun on all the history we hold, and scored
+by **grouped cross-validation over tournaments** (key = tour, league, ISO week):
+- 5 folds × 20 random assignments of tournaments to folds.
+- In each split, the best version is picked on 4 folds and scored on the 5th.
+- For each version we also report a 95% range resampled by tournament, and the share of
+  tournaments where it made money.
+
+Coverage: 16,882 Polymarket matches, Nov 2025 – Dec 9 2026 (`cv_rows_stream.py`).
+- **A and D** use all of it.
+- **B1** needs Pinnacle checkpoints linked through `opticOddsFixtureId`: Jul 6 – Dec 8 2026,
+  368 tournaments.
+- **C** needs Kalshi 1-minute candles: Sep 1 – Nov 4 2026, 189 tournaments.
+
+| Test | Versions | Tournaments | Pick-on-4 / score-on-1 (mean of 20 splits) | Range over splits | Versions with range above 0 |
+|---|---|---|---|---|---|
+| A, underdog resting bid plus exit (P&L) | 120 | 1,260 | −2.93c | −4.42..−1.39 | 0 |
+| B1, bid below Pinnacle fair (CLV) | 75 | 368 | **+1.97c** | **+1.32..+2.09** | **17 of 70** |
+| B1, bid below Pinnacle fair (P&L) | 75 | 368 | +3.43c | −4.70..+5.97 | 0 |
+| C, take Polymarket below the Kalshi mid (P&L) | 48 | 189 | +5.60c | +0.62..+6.09 | 0 |
+| D, follow big bets (P&L) | 36 | 1,310 | −0.96c | −2.06..−0.11 | 0 |
+
+By chance, about 2.5% of versions would show a range above zero (about 2 of 70).
+
+**B1 CLV holds up.** The out-of-sample result was positive in all 20 splits, and the same version
+was picked 95% of the time. Best versions (CLV in cents, tournament-clustered range, share of
+tournaments positive):
+
+| Version | Bets | Tournaments | CLV | Range | Tournaments positive |
+|---|---|---|---|---|---|
+| Challenger, 5c below fair, from 1h | 140 | 88 | +2.09 | +1.22..+2.92 | 78% |
+| ATP, 3c, 1h | 104 | 46 | +1.72 | +1.30..+2.17 | 80% |
+| Challenger, 3c, 1h | 361 | 147 | +1.11 | +0.59..+1.59 | 70% |
+| All tours, 2c, 1h | 1,357 | 323 | +0.59 | +0.36..+0.80 | 70% |
+
+- **B1 P&L** points the same way: Challenger 5c/1h is +5.97c (−1.77..+13.63; 61% of tournaments
+  positive). It is too few bets to prove.
+- **C P&L:** Challenger pre-match 2c is +6.09c (−0.81..+13.20). It is limited by the two months
+  of Kalshi candles.
+- **A and D** have no version better than about zero anywhere in the history.
+
+**Next:** a forward paper test of B1 (Challenger and ATP, 3–5c below the Pinnacle fair, resting
+from T−1h), scored on CLV first. It needs a Pinnacle price at T−1h at fetch time, which is what
+`pull_live_prices.py` stores.
+
 **Data:**
 - **Polymarket:** every trade on every ATP and WTA match-winner market starting Sep 1 or later
   (`research_tests/polymarket/scan.py`, public APIs, no key). In Sep–Oct that is 4,345 matches and
