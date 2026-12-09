@@ -261,7 +261,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 111767,W,"Nepliy, Elina",,no_history,no candidate in our history,0,,,2026-10-13
 1118225,M,"Zarate, Carlos Maria",M-001850,confirmed,same match,9,,,2026-10-13
 1118227,M,"Martins, Eric",,no_history,no candidate in our history,0,,,2026-10-13
-1118303,M,"Talajka, Tomas",,no_history,no candidate in our history,0,,,2026-11-29
+1118303,M,"Talajka, Tomas",M-006143,auto,"exact name, unique in tour",0,,,2026-12-09
 111837,M,"Harris, Billy",M-000510,confirmed,same match,44,,,2026-10-13
 111857,M,"Ursu, Vadym",M-001434,confirmed,same match,9,,,2026-10-13
 1119733,W,"Petkovic, Ana",,no_history,no candidate in our history,0,,,2026-10-13
@@ -405,7 +405,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 1204673,M,"Zavalaga Uculmana, Fabio Manuel",M-006083,auto,same match,1,,,2026-11-11
 1204741,W,Emanuela Lares,,no_history,no candidate in our history,0,,,2026-10-13
 1206465,M,"Marino, Paolo Gabriele",,no_history,no candidate in our history,0,,,2026-10-13
-1206641,M,"Cunha, Joao Cunha",,no_history,no candidate in our history,0,,,2026-11-22
+1206641,M,"Cunha, Joao Cunha",,review,partial name or suffix,0,M-006141,,2026-12-09
 1206665,M,"Lee, Jordan",M-003629,confirmed,same match,3,,,2026-10-13
 120722,W,"Alhussein Abdel Aziz, Lamis",W-002783,auto,"exact name, unique in tour",0,,,2026-11-02
 1207489,M,"Mendez Montiel, Diego Eloy",,no_history,no candidate in our history,0,,,2026-10-13
@@ -546,7 +546,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 1291391,W,"Wu, Ru Xi",,no_history,no candidate in our history,0,,,2026-10-13
 1292313,M,"Chetouane, Mahmoud",,no_history,no candidate in our history,0,,,2026-10-13
 1293033,W,"Bielinska, Sofiia",,no_history,no candidate in our history,0,,,2026-10-17
-1293665,M,"Lino, Carlos Eduardo",,no_history,no candidate in our history,0,,,2026-11-23
+1293665,M,"Lino, Carlos Eduardo",M-006142,auto,"exact name, unique in tour",0,,,2026-12-09
 1293675,M,"Storck Franca, Leonardo",M-005651,confirmed,same match,2,,,2026-11-30
 1293737,M,"Wang, Zicong",,no_history,no candidate in our history,0,,,2026-10-13
 129430,W,"Cervino Ruiz, Celia",,no_history,no candidate in our history,0,,,2026-10-13
@@ -1458,8 +1458,8 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 375546,M,"Gima, Sebastian",M-001824,confirmed,same match,7,,,2026-10-13
 375550,M,"Zakaria, Faris",M-002303,confirmed,draw order,3,,,2026-10-13
 376178,M,"Lingua Lavallen, Alejo Lorenzo",M-001735,auto,"exact name, unique in tour",0,,,2026-11-01
-37637,M,"Zeballos, Federico",M-001673,auto,"exact name, unique in tour",0,,,2026-10-13
-376372,M,"Perez, Brandon",M-003138,auto,same match,1,,,2026-10-13
+37637,M,"Zeballos, Federico",M-001673,auto,same match,1,,,2026-10-13
+376372,M,"Perez, Brandon",M-003138,confirmed,same match,2,,,2026-12-09
 378144,W,"Karatancheva, Lia",W-003099,auto,same match,1,,,2026-10-13
 378174,M,"Manzano Lapuerta, Pablo",,no_history,no candidate in our history,0,,,2026-10-13
 378220,M,"Huertas Del Pino Cordova, Arklon",M-001598,confirmed,same match,3,,,2026-10-13
@@ -1784,7 +1784,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 517028,M,"Barrena, Alex",M-000904,confirmed,same match,48,,,2026-10-13
 517274,W,"Rajecki, Amelia",W-005881,auto,"exact name, unique in tour",0,,,2026-10-13
 517296,W,"Falei, Aliona",W-003877,auto,same match,1,,,2026-10-13
-517398,M,"Bini, Victor",,no_history,no candidate in our history,0,,,2026-12-07
+517398,M,"Bini, Victor",M-006137,confirmed,same match,2,,,2026-12-09
 51839,W,"Alves, Carolina",W-002063,auto,"exact name, unique in tour",0,,,2026-10-13
 518802,M,"Cigarran, Thiago",M-002356,confirmed,same match,9,,,2026-10-13
 51943,W,"Strakhova, Valeriya",W-004467,auto,"exact name, unique in tour",0,,,2026-10-13
@@ -1831,7 +1831,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 54477,M,"Leite, Wilson",M-001179,confirmed,same match,5,,,2026-10-13
 545583,W,"Tian, Fangran",W-005871,auto,"exact name, unique in tour",0,,,2026-10-13
 54573,M,"Coria, Federico",M-000177,confirmed,same match,17,,,2026-10-13
-54609,M,"Arias, Boris",M-002991,auto,same match,1,,,2026-10-13
+54609,M,"Arias, Boris",M-002991,confirmed,same match,2,,,2026-12-09
 548169,M,"Yuzuki, Takeru",M-004388,auto,same match,1,,,2026-10-13
 54955,M,"Coppejans, Kimmer",M-000116,confirmed,same match,49,,,2026-10-13
 54975,M,"Casanova, Hernan",M-000665,confirmed,same match,27,,,2026-10-13
@@ -1999,7 +1999,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 652044,W,"Cirpanli, Defne",,no_history,no candidate in our history,0,,,2026-10-13
 652052,W,"Popa, Maria Sara",,no_history,no candidate in our history,0,,,2026-10-13
 652072,M,"Castagnola, Luca",M-002736,confirmed,same match,2,,,2026-12-04
-652076,M,"Piatti, Rocco",,no_history,no candidate in our history,0,,,2026-12-08
+652076,M,"Piatti, Rocco",M-006140,auto,same match,1,,,2026-12-09
 652092,M,"Cassone, Murphy",M-000947,confirmed,same match,34,,,2026-10-13
 652196,M,"Mares, Vojtech",,no_history,no candidate in our history,0,,,2026-10-13
 652284,M,"Browning, Tauheed",,no_history,no candidate in our history,0,,,2026-10-13
@@ -2074,7 +2074,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 682911,M,"Faria, Jaime",M-000724,confirmed,same match,66,,,2026-10-13
 682913,M,"Rocha, Henrique",M-000705,confirmed,same match,52,,,2026-10-13
 684579,M,"Rodenas, Pedro",M-005561,auto,"exact name, unique in tour",0,,,2026-10-13
-684615,M,"Hollender, Nicolas",,no_history,no candidate in our history,0,,,2026-10-13
+684615,M,"Hollender, Nicolas",M-006139,auto,same match,1,,,2026-12-09
 684671,M,"Koenig, Luc",M-003638,confirmed,same match,3,,,2026-10-13
 68478,M,"Bogo, Enrique",M-003766,auto,"exact name, unique in tour",0,,,2026-10-13
 684953,M,"Slocombe, Stephen",M-004733,auto,"exact name, unique in tour",0,,,2026-11-22
@@ -2211,7 +2211,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 784898,W,"Giovannini, Luisina",,no_history,no candidate in our history,0,,,2026-10-13
 78551,W,"Mertens, Elise",W-000151,confirmed,same match,47,,,2026-10-13
 785966,M,"Tailleu, Pierre Antoine",,no_history,no candidate in our history,0,,,2026-10-13
-785968,M,"de Dios, Felipe",,no_history,no candidate in our history,0,,,2026-10-13
+785968,M,"de Dios, Felipe",M-006138,auto,"exact name, unique in tour",0,,,2026-12-09
 785970,M,"Dreycopp, Ivan",M-006073,confirmed,same match,2,,,2026-12-02
 785974,M,"La Serna, Juan Manuel",M-001280,confirmed,same match,35,,,2026-10-13
 786006,M,"Goity Zapico, Segundo",M-003344,confirmed,same match,4,,,2026-10-13
@@ -2464,7 +2464,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 871583,W,"Andreeva, Mirra",W-000691,confirmed,same match,58,,,2026-10-13
 871807,M,"Searle, Henry",M-001251,confirmed,same match,25,,,2026-10-13
 871833,M,"Stearns, Preston",M-005638,auto,"exact name, unique in tour",0,,,2026-10-13
-871853,M,"Ganesan, Adhithya",M-002628,auto,same match,1,,,2026-10-13
+871853,M,"Ganesan, Adhithya",M-002628,confirmed,same match,3,,,2026-12-09
 871857,M,"Matsuoka, Shu",,no_history,no candidate in our history,0,,,2026-10-13
 872245,M,"Munk Mesa, Bernardo",M-006012,confirmed,same match,2,,,2026-10-17
 872497,M,"Basavareddy, Nishesh",M-000769,confirmed,draw order + same match,37,,,2026-10-13
@@ -2638,7 +2638,7 @@ participant_id,tour,names,player_id,status,method,shared_matches,candidates,note
 930403,M,"Rejchtman Vinciguerra, William",M-003141,confirmed,same match,2,,,2026-10-13
 930583,M,"Villalon Valdes, Nicolas",M-002066,confirmed,same match,6,,,2026-10-13
 930853,M,"Guna, Robert",M-006102,auto,"exact name, unique in tour",0,,,2026-11-24
-931437,M,"Voelzke, Gray",M-005974,auto,same match,1,,,2026-10-13
+931437,M,"Voelzke, Gray",M-005974,confirmed,same match,2,,,2026-12-09
 932727,M,"Jeong, Yeonsu",,no_history,no candidate in our history,0,,,2026-10-25
 932795,M,"Beraldo, Lorenzo",,no_history,no candidate in our history,0,,,2026-10-17
 932821,W,"Monteleone, Giulia Alessia",,no_history,no candidate in our history,0,,,2026-10-13

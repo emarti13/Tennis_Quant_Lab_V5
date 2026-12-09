@@ -1,8 +1,8 @@
 {
-  "started_utc": "2026-12-08T17:49:30.245428+00:00",
+  "started_utc": "2026-12-09T20:10:05.679889+00:00",
   "year": 2026,
   "status": "SUCCESS",
-  "last_successful_utc": "2026-12-08T17:49:49.682273+00:00",
+  "last_successful_utc": "2026-12-09T20:10:35.590353+00:00",
   "files": {
     "2026.csv": {
       "source_name": "2026.csv",
@@ -62,9 +62,9 @@
     "challenger_ongoing_tourneys.csv": {
       "source_name": "challenger_ongoing_tourneys.csv",
       "prior_rows": null,
-      "size_bytes": 13224,
-      "sha256": "7fe3c81e0e4e3e1e0e9ce9a23ff6783cf66b86db0d651e526b8d6b6b7cbe0a89",
-      "rows": 61,
+      "size_bytes": 25235,
+      "sha256": "e46ad2f78d5798a250b5820af2fa52a4691795dd7cbc0bd6d26dd27d59d0a326",
+      "rows": 118,
       "columns": 50,
       "missing_required_columns": [],
       "warnings": [],
@@ -84,20 +84,20 @@
   },
   "build": {
     "returncode": 0,
-    "stdout_tail": "==========================================================\nTENNIS QUANT LAB V5 \u2014 CALIBRATED STATE BUILD\n==========================================================\n\n[1/3] Loading MEN source files...\n      Reading ATP.csv (11.4 MB)...\n      ATP.csv: 45,616 rows loaded in 0.1s\n      Reading ATPQualifiers.csv (5.7 MB)...\n      ATPQualifiers.csv: 23,459 rows loaded in 0.0s\n      Reading Challenger.csv (17.6 MB)...\n      Challenger.csv: 73,376 rows loaded in 0.1s\n      Reading 2026.csv (0.6 MB)...\n      2026.csv: 2,816 rows loaded in 0.0s\n      Reading 2026_atp_quali.csv (0.3 MB)...\n      2026_atp_quali.csv: 1,282 rows loaded in 0.0s\n      Reading 2026_challenger.csv (1.5 MB)...\n      2026_challenger.csv: 7,811 rows loaded in 0.0s\n      Reading ongoing_tourneys.csv (0.0 MB)...\n      ongoing_tourneys.csv: 14 rows loaded in 0.0s\n      Reading challenger_ongoing_tourneys.csv (0.0 MB)...\n      challenger_ongoing_tourneys.csv: 61 rows loaded in 0.0s\n      De-duplication: 154,435 -> 154,432\n      MEN combined rows: 154,432\n      Building MEN chronological states from 154,432 matches...\n        10,000/154,432 matches (6%) | 14,019 matches/s | ~0.2 min remaining\n        20,000/154,432 matches (13%) | 15,237 matches/s | ~0.1 min remaining\n        30,000/154,432 matches (19%) | 15,718 matches/s | ~0.1 min remaining\n        40,000/154,432 matches (26%) | 15,992 matches/s | ~0.1 min remaining\n        50,000/154,432 matches (32%) | 15,984 matches/s | ~0.1 min remaining\n        60,000/154,432 matches (39%) | 16,147 matches/s | ~0.1 min remaining\n        70,000/154,432 matches (45%) | 16,181 matches/s | ~0.1 min remaining\n        80,000/154,432 matches (52%) | 16,219 matches/s | ~0.1 min remaining\n        90,000/154,432 matches (58%) | 16,277 matches/s | ~0.1 min remaining\n        100,000/154,432 matches (65%) | 16,279 matches/s | ~0.1 min remaining\n        110,000/154,432 matches (71%) | 16,293 matches/s | ~0.0 min remaining\n        120,000/154,432 matches (78%) | 16,316 matches/s | ~0.0 min remaining\n        130,000/154,432 matches (84%) | 16,324 matches/s | ~0.0 min remaining\n        140,000/154,432 matches (91%) | 16,222 matches/s | ~0.0 min remaining\n        150,000/154,432 matches (97%) | 16,106 matches/s | ~0.0 min remaining\n        154,432/154,432 matches (100%) | 16,064 matches/s | ~0.0 min remaining\n      MEN match processing complete.\n      Writing current states for 4,428 MEN players...\n\n[2/3] Loading WTA source files...\n      Reading WTA.csv (10.1 MB)...\n      WTA.csv: 42,394 rows loaded in 0.1s\n      Reading 2026_wta.csv (0.5 MB)...\n      2026_wta.csv: 2,591 rows loaded in 0.0s\n      Reading wta_ongoing_tourneys.csv (0.0 MB)...\n      wta_ongoing_tourneys.csv: 0 rows loaded in 0.0s\n      De-duplication: 44,985 -> 44,985\n      WTA combined rows: 44,985\n      Building WTA chronological states from 44,985 matches...\n        10,000/44,985 matches (22%) | 17,439 matches/s | ~0.0 min remaining\n        20,000/44,985 matches (44%) | 17,387 matches/s | ~0.0 min remaining\n        30,000/44,985 matches (67%) | 17,278 matches/s | ~0.0 min remaining\n        40,000/44,985 matches (89%) | 17,272 matches/s | ~0.0 min remaining\n        44,985/44,985 matches (100%) | 17,045 matches/s | ~0.0 min remaining\n      WTA match processing complete.\n      Writing current states for 1,697 WTA players...\n\n[3/3] Saving build summary...\n\n[3/3] COMPLETE\nCurrent V5 rating states and walk-forward files written.\n",
+    "stdout_tail": "==========================================================\nTENNIS QUANT LAB V5 \u2014 CALIBRATED STATE BUILD\n==========================================================\n\n[1/3] Loading MEN source files...\n      Reading ATP.csv (11.4 MB)...\n      ATP.csv: 45,616 rows loaded in 0.1s\n      Reading ATPQualifiers.csv (5.7 MB)...\n      ATPQualifiers.csv: 23,459 rows loaded in 0.0s\n      Reading Challenger.csv (17.6 MB)...\n      Challenger.csv: 73,376 rows loaded in 0.1s\n      Reading 2026.csv (0.6 MB)...\n      2026.csv: 2,816 rows loaded in 0.0s\n      Reading 2026_atp_quali.csv (0.3 MB)...\n      2026_atp_quali.csv: 1,282 rows loaded in 0.0s\n      Reading 2026_challenger.csv (1.5 MB)...\n      2026_challenger.csv: 7,811 rows loaded in 0.0s\n      Reading ongoing_tourneys.csv (0.0 MB)...\n      ongoing_tourneys.csv: 14 rows loaded in 0.0s\n      Reading challenger_ongoing_tourneys.csv (0.0 MB)...\n      challenger_ongoing_tourneys.csv: 118 rows loaded in 0.0s\n      De-duplication: 154,492 -> 154,489\n      MEN combined rows: 154,489\n      Building MEN chronological states from 154,489 matches...\n        10,000/154,489 matches (6%) | 8,517 matches/s | ~0.3 min remaining\n        20,000/154,489 matches (13%) | 9,448 matches/s | ~0.2 min remaining\n        30,000/154,489 matches (19%) | 9,783 matches/s | ~0.2 min remaining\n        40,000/154,489 matches (26%) | 9,916 matches/s | ~0.2 min remaining\n        50,000/154,489 matches (32%) | 9,941 matches/s | ~0.2 min remaining\n        60,000/154,489 matches (39%) | 9,976 matches/s | ~0.2 min remaining\n        70,000/154,489 matches (45%) | 9,944 matches/s | ~0.1 min remaining\n        80,000/154,489 matches (52%) | 9,954 matches/s | ~0.1 min remaining\n        90,000/154,489 matches (58%) | 9,988 matches/s | ~0.1 min remaining\n        100,000/154,489 matches (65%) | 10,020 matches/s | ~0.1 min remaining\n        110,000/154,489 matches (71%) | 10,041 matches/s | ~0.1 min remaining\n        120,000/154,489 matches (78%) | 10,063 matches/s | ~0.1 min remaining\n        130,000/154,489 matches (84%) | 10,052 matches/s | ~0.0 min remaining\n        140,000/154,489 matches (91%) | 9,998 matches/s | ~0.0 min remaining\n        150,000/154,489 matches (97%) | 9,923 matches/s | ~0.0 min remaining\n        154,489/154,489 matches (100%) | 9,889 matches/s | ~0.0 min remaining\n      MEN match processing complete.\n      Writing current states for 4,435 MEN players...\n\n[2/3] Loading WTA source files...\n      Reading WTA.csv (10.1 MB)...\n      WTA.csv: 42,394 rows loaded in 0.1s\n      Reading 2026_wta.csv (0.5 MB)...\n      2026_wta.csv: 2,591 rows loaded in 0.0s\n      Reading wta_ongoing_tourneys.csv (0.0 MB)...\n      wta_ongoing_tourneys.csv: 0 rows loaded in 0.0s\n      De-duplication: 44,985 -> 44,985\n      WTA combined rows: 44,985\n      Building WTA chronological states from 44,985 matches...\n        10,000/44,985 matches (22%) | 10,454 matches/s | ~0.1 min remaining\n        20,000/44,985 matches (44%) | 10,498 matches/s | ~0.0 min remaining\n        30,000/44,985 matches (67%) | 10,458 matches/s | ~0.0 min remaining\n        40,000/44,985 matches (89%) | 10,438 matches/s | ~0.0 min remaining\n        44,985/44,985 matches (100%) | 10,290 matches/s | ~0.0 min remaining\n      WTA match processing complete.\n      Writing current states for 1,697 WTA players...\n\n[3/3] Saving build summary...\n\n[3/3] COMPLETE\nCurrent V5 rating states and walk-forward files written.\n",
     "stderr_tail": ""
   },
   "outputs": {
     "v5_men_ratings.csv": {
-      "rows": 13284,
-      "size_bytes": 4092909,
-      "sha256": "59a595b8ae0cc734096f2bfd2323ce9a0ef9558e996880b1f3e7671436ac5518"
+      "rows": 13305,
+      "size_bytes": 4098167,
+      "sha256": "441f47ee04736b843edaeb3b323944ac3dcfed38e6853a4fbbe2d3026663542a"
     },
     "v5_wta_ratings.csv": {
       "rows": 5091,
       "size_bytes": 1494630,
-      "sha256": "60902abb1b86c3a74a579aef6481922234abfbd054ff15175fb61d820e2d2d19"
+      "sha256": "ad2fb8e749e2bf03705dab440815f42166abb5b4e00350c1d00ad028b604cdee"
     }
   },
-  "finished_utc": "2026-12-08T17:49:49.682273+00:00"
+  "finished_utc": "2026-12-09T20:10:35.590353+00:00"
 }

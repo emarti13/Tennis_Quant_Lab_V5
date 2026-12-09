@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-08T17:49:50+00:00",
-  "as_of": "2026-12-08",
+  "generated_utc": "2026-12-09T20:10:36+00:00",
+  "as_of": "2026-12-09",
   "season": 2026,
   "schedule_years": [
     2026
@@ -8,17 +8,17 @@
   "tournament_mappings": {
     "confirmed": 709,
     "auto": 73,
-    "review": 25,
+    "review": 26,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
-    "confirmed": 1109,
-    "no_history": 976,
-    "auto": 670,
+    "confirmed": 1114,
+    "no_history": 969,
+    "auto": 671,
     "placeholder": 30,
     "user": 15,
-    "review": 11,
+    "review": 12,
     "rejected": 5
   },
   "flags": [
@@ -28,8 +28,8 @@
     },
     {
       "flag": "UPCOMING_UNMATCHED",
-      "detail": "ATP Challenger Nonthaburi 3, Thailand Men Singles from 2026-12-06: unmatched",
-      "candidates": "Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+      "detail": "Next Gen ATP Finals Men Singles from 2026-12-09: unmatched",
+      "candidates": ""
     },
     {
       "flag": "REVIEW_OPEN",
@@ -89,7 +89,11 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament oddspapi 53980@2026-12-06 ATP Challenger Trnava 2, Slovakia Men Singles: results point to unmatched:2026-3201@2026-12-07 (8 shared matches vs 0)"
+      "detail": "tournament oddspapi 53980@2026-12-06 ATP Challenger Trnava 2, Slovakia Men Singles: results point to unmatched:2026-3201@2026-12-07 (20 shared matches vs 0)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 14754@2026-12-09 Next Gen ATP Finals Men Singles: unmatched"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -121,11 +125,11 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|copenhagen|copenhagen (9 shared matches)"
+      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|copenhagen|copenhagen (19 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3181@2026-12-07 Corcovado Tennis Open: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|rio-de-janeiro|rio-de-janeiro (7 shared matches)"
+      "detail": "tournament tennismylife 2026-3181@2026-12-07 Corcovado Tennis Open: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|rio-de-janeiro|rio-de-janeiro (19 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -133,7 +137,7 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "12 player questions"
+      "detail": "13 player questions"
     }
   ]
 }
