@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-12T21:45:47+00:00",
-  "as_of": "2026-12-12",
+  "generated_utc": "2026-12-13T21:02:32+00:00",
+  "as_of": "2026-12-13",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
     "confirmed": 709,
-    "auto": 73,
-    "review": 28,
+    "auto": 74,
+    "review": 31,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
     "confirmed": 1116,
-    "no_history": 970,
+    "no_history": 979,
     "auto": 669,
     "placeholder": 30,
     "user": 15,
@@ -28,7 +28,22 @@
     },
     {
       "flag": "UPCOMING_UNMATCHED",
+      "detail": "ATP Challenger Blumenau, Brazil Men Singles from 2026-12-13: unmatched",
+      "candidates": "Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "UPCOMING_UNMATCHED",
+      "detail": "WTA 125K Limoges, France Women Singles from 2026-12-13: unmatched",
+      "candidates": ""
+    },
+    {
+      "flag": "UPCOMING_UNMATCHED",
       "detail": "ATP Challenger Nonthaburi 4, Thailand Men Singles from 2026-12-13: unmatched",
+      "candidates": "Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "UPCOMING_UNMATCHED",
+      "detail": "ATP Challenger Guanzate, Italy Men Singles from 2026-12-13: unmatched",
       "candidates": "Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
@@ -89,7 +104,7 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament oddspapi 53980@2026-12-06 ATP Challenger Trnava 2, Slovakia Men Singles: results point to unmatched:2026-3201@2026-12-07 (29 shared matches vs 0)"
+      "detail": "tournament oddspapi 53980@2026-12-06 ATP Challenger Trnava 2, Slovakia Men Singles: results point to unmatched:2026-3201@2026-12-07 (30 shared matches vs 0)"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -97,7 +112,19 @@
     },
     {
       "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 12063@2026-12-13 WTA 125K Limoges, France Women Singles: unmatched"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 3431@2026-12-13 ATP Challenger Blumenau, Brazil Men Singles: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
       "detail": "tournament oddspapi 43211@2026-12-13 ATP Challenger Nonthaburi 4, Thailand Men Singles: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 53534@2026-12-13 ATP Challenger Guanzate, Italy Men Singles: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -129,11 +156,11 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|copenhagen|copenhagen (29 shared matches)"
+      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|copenhagen|copenhagen (31 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3181@2026-12-07 Corcovado Tennis Open: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|rio-de-janeiro|rio-de-janeiro (29 shared matches)"
+      "detail": "tournament tennismylife 2026-3181@2026-12-07 Corcovado Tennis Open: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|rio-de-janeiro|rio-de-janeiro (30 shared matches)"
     },
     {
       "flag": "REVIEW_OPEN",
