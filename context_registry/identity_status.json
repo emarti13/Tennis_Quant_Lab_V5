@@ -1,24 +1,24 @@
 {
-  "generated_utc": "2026-12-13T21:02:32+00:00",
-  "as_of": "2026-12-13",
+  "generated_utc": "2026-12-15T00:52:51+00:00",
+  "as_of": "2026-12-15",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
-    "confirmed": 709,
-    "auto": 74,
-    "review": 31,
+    "confirmed": 719,
+    "auto": 68,
+    "review": 30,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
-    "confirmed": 1116,
+    "confirmed": 1134,
     "no_history": 979,
-    "auto": 669,
+    "auto": 652,
     "placeholder": 30,
     "user": 15,
-    "review": 13,
+    "review": 12,
     "rejected": 5
   },
   "flags": [
@@ -124,6 +124,10 @@
     },
     {
       "flag": "REVIEW_OPEN",
+      "detail": "tournament oddspapi 53528@2026-12-13 ATP Challenger La Paz 2, Bolivia Men Singles: results point to unmatched:2026-3196@2026-12-14 (4 shared matches vs 0)"
+    },
+    {
+      "flag": "REVIEW_OPEN",
       "detail": "tournament oddspapi 53534@2026-12-13 ATP Challenger Guanzate, Italy Men Singles: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
@@ -140,31 +144,11 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3039@2026-11-30 SOMABAY OPEN 2: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|soma-bay|soma-bay (29 shared matches)"
+      "detail": "tournament tennismylife 2026-2801@2026-12-07 Nonthaburi 3: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3041@2026-11-30 Challenger Seguros del Estado: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|bogota-los-lagartos|bogota (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3145@2026-11-30 Satul German Open: unmatched; candidates: Bogotá (Los Lagartos) (Bogota, 2026-11-30) | Temuco (Temuco, 2026-11-30) | Chisinau 2 (Chisinau, 2026-11-30) | Hersonissos 5 (Hersonissos, 2026-11-30) | Soma Bay (Soma Bay, 2026-11-30) | Trnava (Trnava, 2026-11-30) | suggested by results: CHALLENGER|2026-11-30|chisinau-2|chisinau (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-2801@2026-12-07 Bangkok Open 3: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3179@2026-12-07 KJOBENHAVN OPEN: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|copenhagen|copenhagen (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3181@2026-12-07 Corcovado Tennis Open: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07) | suggested by results: CHALLENGER|2026-12-07|rio-de-janeiro|rio-de-janeiro (30 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-3201@2026-12-07 EMPIRE TRNAVA OPEN 2: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
+      "detail": "tournament tennismylife 2026-3201@2026-12-07 Trnava 2: unmatched; candidates: Copenhagen (Copenhagen, 2026-12-07) | La Paz (La Paz, 2026-12-07) | Monastir 3 (Monastir, 2026-12-07) | Rio de Janeiro (Rio de Janeiro, 2026-12-07)"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -172,7 +156,19 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "14 player questions"
+      "detail": "tournament tennismylife 2026-2939@2026-12-14 Bangkok Challenger: unmatched"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament tennismylife 2026-3193@2026-12-14 Guanzate: unmatched"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "tournament tennismylife 2026-3196@2026-12-14 La Paz 2: unmatched"
+    },
+    {
+      "flag": "REVIEW_OPEN",
+      "detail": "13 player questions"
     }
   ]
 }
