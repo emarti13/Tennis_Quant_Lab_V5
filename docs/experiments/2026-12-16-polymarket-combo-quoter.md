@@ -76,3 +76,40 @@ Quoting itself needs the maker role and real orders, which is the user's decisio
 - `catalog.py`: combo market catalog.
 - `tech_break.py`: P&L by month, tennis share and leg count.
 - `tech_legs.py`, `tech_optic.py`, `tech_pin.py`, `tech_eval.py`: the Pinnacle test.
+
+## Update: where the wallet's profit comes from (no Pinnacle)
+
+**Data:**
+- All 71,863 resolved combos ($27.8M staked, +$417k).
+- Leg start times from gamma.
+- A stratified sample of 980 combos with Polymarket's own last traded price for every leg
+  before the fill (median 3 minutes old; `tech_legprice2.py`). `prices-history` keeps fine
+  detail only for recent weeks, and combo leg ids differ from CLOB token ids, so leg prices come
+  from each leg's trades.
+
+**How it prices:**
+- Its price matches Polymarket's own leg prices multiplied together, minus a margin. The median
+  is **2.3c per share** (mean 5.4c; the mean is pulled up by stale last trades).
+- Realized profit per share matched that margin: **+0.8c ± 1.2c** above it.
+- No outside reference is needed for the part that works.
+
+**Where it wins and loses (all combos; 95% ranges by day):**
+
+| Slice | Staked | P&L | ROI |
+|---|---|---|---|
+| Tickets under $5k | $22.0M | +$789k | +3–4% in every size band, every range above 0 |
+| Tickets over $5k (626) | $5.8M | −$372k | −6.4% (−14.2..+0.6) |
+| Over $5k, from requesters with lifetime P&L above +$10k (98) | $1.16M | −$382k | −33% |
+| 3-leg combos | $6.1M | +$265k | +4.3% (+1.2..+7.6) |
+| 2-leg combos | $10.1M | −$44k | −0.4% |
+| Every leg already live at the fill | $7.4M | +$13k | +0.2%; sample: realized 6.8c ± 2.5c below the margin charged |
+
+**What it means:**
+- The edge is a ~2c margin on small, mostly pre-match or part-live combos from losing retail
+  wallets.
+- Losses come from big tickets by winning wallets, and from all-live combos where last-trade
+  leg prices are stale.
+- A copy would quote small tickets, cap the size per ticket, and price live legs from the live
+  order book.
+- Caveat: requester skill is their lifetime P&L measured now, which includes these bets
+  (look-ahead). The docs do not confirm that quoters see the requester's address.
