@@ -88,7 +88,7 @@ conflict: the other source's results point to a different tournament, so the map
 
 | source | source_id | source_name | edition_key | confirmation | pairs_same_edition | pairs_best_other | best_other |
 |---|---|---|---|---|---|---|---|
-| oddspapi | 53528@2026-12-13 | ATP Challenger La Paz 2, Bolivia Men Singles | CHALLENGER/2026-12-07/la-paz/la-paz | conflict | 0 | 8 | unmatched:2026-3196@2026-12-14 |
+| oddspapi | 53528@2026-12-13 | ATP Challenger La Paz 2, Bolivia Men Singles | CHALLENGER/2026-12-07/la-paz/la-paz | conflict | 1 | 12 | unmatched:2026-3196@2026-12-14 |
 | oddspapi | 53980@2026-12-06 | ATP Challenger Trnava 2, Slovakia Men Singles | CHALLENGER/2026-11-30/trnava/trnava | conflict | 0 | 30 | unmatched:2026-3201@2026-12-07 |
 
 ### Stored mappings the fresh run would change
