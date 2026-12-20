@@ -6,12 +6,12 @@
       "Clay": 0.6038733421037568,
       "Grass": 0.6545235247982056
     },
-    "matches": 154686,
-    "holdout_matches": 22665,
+    "matches": 154693,
+    "holdout_matches": 22672,
     "players": 4444,
     "volatility_calibration": {
       "Hard": {
-        "prior_volatility": 0.17315560913411848,
+        "prior_volatility": 0.1731557593013521,
         "q05": 0.11888211678252235,
         "q95": 0.20739742930692717,
         "reference_n": 1895
@@ -23,7 +23,7 @@
         "reference_n": 1895
       },
       "Grass": {
-        "prior_volatility": 0.1565728175706031,
+        "prior_volatility": 0.156542675142396,
         "q05": 0.10676685821615833,
         "q95": 0.1938559942808742,
         "reference_n": 1895
@@ -37,20 +37,20 @@
       "Clay": 0.552999353211016,
       "Grass": 0.5884295913148093
     },
-    "matches": 44985,
-    "holdout_matches": 5110,
+    "matches": 44986,
+    "holdout_matches": 5111,
     "players": 1697,
     "volatility_calibration": {
       "Hard": {
         "prior_volatility": 0.17031210475450828,
         "q05": 0.12407334362179992,
-        "q95": 0.20107960504041514,
+        "q95": 0.20108004430236853,
         "reference_n": 647
       },
       "Clay": {
-        "prior_volatility": 0.1670869948078097,
+        "prior_volatility": 0.1670858807456556,
         "q05": 0.11957204651870129,
-        "q95": 0.19786633466326453,
+        "q95": 0.1978674382258886,
         "reference_n": 647
       },
       "Grass": {
