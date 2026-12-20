@@ -1,12 +1,12 @@
 {
   "stage": "repricing",
-  "run_timestamp": "2026-12-19T04:05:26.396468+00:00",
-  "source_version": "2026-12-19T04:05:23.381461+00:00",
+  "run_timestamp": "2026-12-20T03:52:54.244156+00:00",
+  "source_version": "2026-12-20T03:52:49.171630+00:00",
   "state": "blocked",
   "rows": 0,
-  "fixtures": 10,
+  "fixtures": 5,
   "freshness": "STALE_FORECAST",
-  "error": "no frozen model forecast for production date 2026-12-18",
+  "error": "no frozen model forecast for production date 2026-12-19",
   "available_forecast_dates": [
     "2026-10-16"
   ]
