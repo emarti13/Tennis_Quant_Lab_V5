@@ -1,24 +1,24 @@
 {
-  "generated_utc": "2026-12-28T15:49:12+00:00",
-  "as_of": "2026-12-28",
+  "generated_utc": "2026-12-29T14:42:43+00:00",
+  "as_of": "2026-12-29",
   "season": 2026,
   "schedule_years": [
     2026
   ],
   "tournament_mappings": {
-    "confirmed": 758,
-    "auto": 68,
-    "review": 32,
+    "confirmed": 759,
+    "auto": 69,
+    "review": 31,
     "user": 14,
     "rejected": 2
   },
   "oddspapi_players": {
     "confirmed": 1134,
     "no_history": 975,
-    "auto": 657,
+    "auto": 658,
     "placeholder": 30,
-    "review": 15,
     "user": 15,
+    "review": 14,
     "rejected": 5
   },
   "flags": [
@@ -112,10 +112,6 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "tournament tennismylife 2026-2987@2026-04-01 Ciutadella: unmatched; candidates: Menorca (Menorca, 2026-03-30) | Barletta (Barletta, 2026-03-30) | San Luis Potosi (San Luis Potosi, 2026-03-30) | Sao Leopoldo (Sao Leopoldo, 2026-03-30) | Miyazaki (Miyazaki, 2026-03-30) | suggested by results: CHALLENGER|2026-03-30|menorca|menorca (31 shared matches)"
-    },
-    {
-      "flag": "REVIEW_OPEN",
       "detail": "tournament tennismylife 2026-3191@2026-11-03 Taranto: unmatched; candidates: Costa do Sauipe (Costa do Sauipe, 2026-11-02) | Bratislava 2 (Bratislava, 2026-11-02) | Taipei (Taipei, 2026-11-02) | Charlottesville (Charlottesville, 2026-11-02) | Villa Maria (Villa Maria, 2026-11-02)"
     },
     {
@@ -156,7 +152,7 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "16 player questions"
+      "detail": "15 player questions"
     }
   ]
 }
