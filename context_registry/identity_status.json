@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-31T14:01:24+00:00",
-  "as_of": "2026-12-31",
-  "season": 2026,
+  "generated_utc": "2027-01-01T14:41:24+00:00",
+  "as_of": "2027-01-01",
+  "season": 2027,
   "schedule_years": [
     2026
   ],
@@ -14,17 +14,17 @@
   },
   "oddspapi_players": {
     "confirmed": 1134,
-    "no_history": 975,
-    "auto": 658,
+    "no_history": 968,
+    "auto": 663,
     "placeholder": 30,
+    "review": 16,
     "user": 15,
-    "review": 14,
     "rejected": 5
   },
   "flags": [
     {
       "flag": "SCHEDULE_MISSING",
-      "detail": "master_schedule_2027.csv is needed by January 1"
+      "detail": "no master_schedule_2027.csv: fixtures in 2027 get no price"
     },
     {
       "flag": "REVIEW_OPEN",
@@ -152,7 +152,7 @@
     },
     {
       "flag": "REVIEW_OPEN",
-      "detail": "15 player questions"
+      "detail": "50 player questions"
     }
   ]
 }

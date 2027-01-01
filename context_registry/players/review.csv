@@ -1,10 +1,46 @@
 kind,tour,subject,names,reason,candidates
-tennismylife_ids,W,267382 / 266854,Nauhany Vitoria Leme Da Silva / Nauhany Vitoria Leme Da Silva,"same name and country, no usable age, careers more than 90 days apart",
+tennismylife_ids,M,K926,Mikhail Kukushkin / Kryce-Didier Momo-Kassa,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,SL28,Jan-Lennard Struff / Dinko Dinev,2 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,GB93,Norbert Gombos / Taym Al Azmeh,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,BI23,Liam Broady / Dinko Dinev,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,Z419,Bernabe Zapata Miralles / Pedro Araujo,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,KI48,Ergi Kirkin / Pedro Araujo,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,P0CT,Francesco Passaro / Adam Jilly,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,K0A3,Patrick Kypson / Hoyoung Roh,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,M0SE,Maxim Mrva / Taym Al Azmeh,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,M0IF,Francesco Maestrelli / Nicholas Alan Van Aken,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,C0BH,Clement Chidekh / Taym Al Azmeh,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,G09C,Marek Gengel / Pedro Araujo,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,V0DG,Quinn Vandecasteele / Hoyoung Roh,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,B0LN,Dinko Dinev / Adrien Burdet,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,K0K5,Jonas Kucera / Adam Jilly,1 row(s) under another name for this id; the rows may belong to another player,
+tennismylife_ids,M,SL28 / BI23,Jan-Lennard Struff / Liam Broady,"same name, different country (GER vs GBR); born 1990 and 1994",
+tennismylife_ids,M,SL28 / D0HS,Jan-Lennard Struff / Dinko Dinev,"same name, different country (GER vs BUL); born 1990 and 2004",
+tennismylife_ids,M,SL28 / B0LN,Jan-Lennard Struff / Dinko Dinev,"same name, different country (GER vs SUI); born 1990 and 2003",
+tennismylife_ids,M,BI23 / D0HS,Liam Broady / Dinko Dinev,"same name, different country (GBR vs BUL); born 1994 and 2004",
+tennismylife_ids,M,BI23 / B0LN,Liam Broady / Dinko Dinev,"same name, different country (GBR vs SUI); born 1994 and 2003",
+tennismylife_ids,M,D0HS / B0LN,Dinko Dinev / Dinko Dinev,"same name, different country (BUL vs SUI); born 2004 and 2003",
+tennismylife_ids,M,GB93 / M0SE,Norbert Gombos / Maxim Mrva,"same name, different country (SVK vs CZE); born 1991 and 2008",
+tennismylife_ids,M,GB93 / C0BH,Norbert Gombos / Clement Chidekh,"same name, different country (SVK vs FRA); born 1991 and 2001",
+tennismylife_ids,M,M0SE / C0BH,Maxim Mrva / Clement Chidekh,"same name, different country (CZE vs FRA); born 2008 and 2001",
+tennismylife_ids,M,Z419 / KI48,Bernabe Zapata Miralles / Ergi Kirkin,"same name, different country (ESP vs TUR); born 1997 and 1999",
+tennismylife_ids,M,Z419 / A0ES,Bernabe Zapata Miralles / Pedro Araujo,"same name, different country (ESP vs POR); born 1997 and 2002",
+tennismylife_ids,M,Z419 / G09C,Bernabe Zapata Miralles / Marek Gengel,"same name, different country (ESP vs CZE/USA); born 1997 and 1996",
+tennismylife_ids,M,KI48 / A0ES,Ergi Kirkin / Pedro Araujo,"same name, different country (TUR vs POR); born 1999 and 2002",
+tennismylife_ids,M,KI48 / G09C,Ergi Kirkin / Marek Gengel,"same name, different country (TUR vs CZE/USA); born 1999 and 1996",
+tennismylife_ids,M,A0ES / G09C,Pedro Araujo / Marek Gengel,"same name, different country (POR vs CZE/USA); born 2002 and 1996",
+tennismylife_ids,M,P0CT / K0K5,Francesco Passaro / Jonas Kucera,"same name, different country (ITA vs CZE); born 2001 and 2007",
+kept_apart,M,P0CT / J0EI,Francesco Passaro / Adam Jilly,"same name, different events in the same week (2026-11-16/2026-11-22)",
+tennismylife_ids,M,K0K5 / J0EI,Jonas Kucera / Adam Jilly,"same name, birth dates 0.2 years apart",
+kept_apart,M,K0A3 / V0DG,Patrick Kypson / Quinn Vandecasteele,"same name, different events in the same week (2024-07-01/2024-07-07)",
+tennismylife_ids,M,K0A3 / R0J1,Patrick Kypson / Hoyoung Roh,"same name, different country (USA vs KOR); born 2000 and 2006",
+tennismylife_ids,M,V0DG / R0J1,Quinn Vandecasteele / Hoyoung Roh,"same name, different country (FRA/USA vs KOR); born 2003 and 2006",
 kept_apart,M,RB32 / RB04,Quentin Robert / Quentin Robert,"same name, born 1992 and 1995",
 kept_apart,M,R630 / RD02,Diogo Rocha / Diogo Rocha,"same name, born 1984 and 1995",
 kept_apart,M,W654 / W933,David Warren / David Warren,"same name, born 1989 and 1994",
 information,M,name:chatpatcharoen puriwat,Puriwat Chatpatcharoen,TennisMyLife rows without a player id; kept as their own player,M-006036
 information,M,name:jan simonsson,Jan Simonsson,TennisMyLife rows without a player id; kept as their own player,M-006078
+oddspapi_participant,M,1006373,"Roh, Hoyoung","exact name, several players","M-000689, M-001790, M-003162"
 oddspapi_participant,W,1024789,"Rodero Contreras, Camila",near spelling,W-002531
 oddspapi_participant,M,1039005,"Mroz, William Mroz",partial name or suffix,M-005602
 oddspapi_participant,M,1098331,"Munoz Navia, Diego Eduardo",partial name or suffix,M-006146
@@ -13,6 +49,7 @@ oddspapi_participant,M,1206641,"Cunha, Joao Cunha",partial name or suffix,M-0061
 oddspapi_participant,W,1404564,"Rico Sanchez, Maria Jose",partial name or suffix,W-002345
 oddspapi_participant,M,301822,"Fitriadi, M Rifqi",near spelling,M-002570
 oddspapi_participant,M,37918,"Serrano, Sebastian (1987)",partial name or suffix,M-002711
+oddspapi_participant,W,448121,"Rogers, Anna",partial name or suffix,W-006260
 oddspapi_participant,W,46084,"Melichar-Martinez, Nicole",partial name or suffix,W-005760
 oddspapi_participant,W,49682,"Kichenok, Nadiia",near spelling,W-001798
 oddspapi_participant,M,819558,"Viiala, Zachary",one match by draw order only,M-005564 (1)
