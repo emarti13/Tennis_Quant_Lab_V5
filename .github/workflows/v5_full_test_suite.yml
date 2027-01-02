@@ -33,7 +33,7 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
       - name: Install dependencies
-        run: pip install -r requirements.txt pytest
+        run: pip install -r requirements.txt pytest scikit-learn   # tests/test_research_kit.py needs sklearn
       - name: Run complete test suite
         shell: bash
         run: |
