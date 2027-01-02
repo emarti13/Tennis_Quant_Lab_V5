@@ -30,10 +30,10 @@ Spec: `docs/superpowers/specs/2027-01-02-standalone-winner-model-design.md`. Cod
 Every tour is better in both test periods (2026: ATP −0.011, Challenger −0.015, WTA −0.018).
 **Pass** under the spec's rule 4.
 
-Reference only (2026 to Oct 12, the 7,577 matches that also have a Pinnacle close, first version of
-the model before the side-neutral fix): model picked 66.3%, Pinnacle's favourite 66.5%, Elo 64.5%;
-log loss 0.615 / 0.605 / 0.628. Where the model and Pinnacle disagreed (998 matches) the model's
-pick won 48.9% against 43.5% implied by Pinnacle's price. One season; not a money claim.
+Reference only (2026 to Oct 12, the 7,577 matches that also have a Pinnacle close, de-vigged):
+model picked 66.45%, Pinnacle's favourite 66.54%, Elo 64.51%; log loss 0.614 / 0.605 / 0.628.
+Where the model and Pinnacle disagreed (995 matches) the model's pick won 49.6% against 43.6%
+implied by Pinnacle's price. One season; not a money claim.
 
 Calibration (tests 2023-2026): says 52.5/57.5/62.4/67.4/74.5/85.5%, won 53.8/57.0/62.3/66.1/74.7/86.5%.
 
